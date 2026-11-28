@@ -1,7 +1,115 @@
 {
- "updated": "2026-11-28T09:49:14Z",
+ "updated": "2026-11-28T18:00:31Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r00d9791b",
+   "claim": "F1 drivers could reportedly be given two laps to surrender a position after gaining an advantage off track, under a proposed one-lap rule.",
+   "people": [
+    "F1 drivers"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-11-28T16:39:05Z",
+   "last_seen": "2026-11-28T16:39:05Z",
+   "sources": [
+    {
+     "title": "F1 drivers face proposed new one-lap rule after stewards meeting",
+     "source": "PlanetF1",
+     "date": "2026-11-28T16:39:05Z",
+     "link": "https://www.planetf1.com/news/f1-one-lap-rule-stewards"
+    }
+   ],
+   "cards": [
+    "c8c82bbbf"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-28T18:00:31Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-11-28)",
+     "reason": "This is a new proposal about driver position-surrender rules, not covered by any known rumour.",
+     "card": "Proposed one-lap rule could give drivers two laps to surrender positions"
+    }
+   ]
+  },
+  {
+   "id": "r90fdf7e9",
+   "claim": "The FIA reportedly is exploring a return of DRS alongside a push-to-pass system for the V8 engines planned for F1.",
+   "people": [
+    "FIA"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-11-28T12:04:31Z",
+   "last_seen": "2026-11-28T15:56:50Z",
+   "sources": [
+    {
+     "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
+     "source": "Autosport",
+     "date": "2026-11-28T12:04:31Z",
+     "link": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+     "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
+     "source": "Motorsport.com",
+     "date": "2026-11-28T12:04:46Z",
+     "link": "https://www.motorsport.com/f1/news/fia-considering-return-of-drs-alongside-push-to-pass-for-f1-in-2030/10878475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Spotlight: Formula 1 could reintroduce DRS along with V8 turbo hybrids in 2030 | Brief",
+     "source": "RaceFans",
+     "date": "2026-11-28T15:56:50Z",
+     "link": "https://www.racefans.net/2026/11/28/spotlight-formula-1-could-reintroduce-drs-along-with-v8-turbo-hybrids-in-2030/"
+    }
+   ],
+   "cards": [
+    "ccd9f62ad"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-28T18:00:31Z",
+     "event": "created",
+     "detail": "First seen: Autosport (2026-11-28); Motorsport.com (2026-11-28); RaceFans (2026-11-28)",
+     "reason": "This is a DRS and push-to-pass proposal, which is not covered by any known rumour about the V8 engine rules or power unit supplier limits.",
+     "card": "FIA explores DRS return alongside push-to-pass for V8 engines"
+    }
+   ]
+  },
+  {
+   "id": "r099beff8",
+   "claim": "Pirelli could reportedly face competition from two rival tyre manufacturers for F1's next tyre supply contract, as its current deal expires at the end of 2028.",
+   "people": [
+    "Pirelli"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-11-28T13:40:00Z",
+   "last_seen": "2026-11-28T13:40:00Z",
+   "sources": [
+    {
+     "title": "F1 set for tyre supply battle as rival manufacturer emerges",
+     "source": "Crash.net",
+     "date": "2026-11-28T13:40:00Z",
+     "link": "https://www.crash.net/f1/news/1111208/1/f1-set-tyre-supply-battle-rival-manufacturer-emerges"
+    }
+   ],
+   "cards": [
+    "c1d54b754"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-28T18:00:31Z",
+     "event": "created",
+     "detail": "First seen: Crash.net (2026-11-28)",
+     "reason": "The rival manufacturers are not named, so this cannot be confirmed as the same specific claim as the known rumour about Hankook's bid.",
+     "card": "Rival tyre manufacturer emerges in F1 supply contract battle"
+    }
+   ]
+  },
   {
    "id": "rfede93e8",
    "claim": "Hankook reportedly is preparing a bid to become Formula 1's official tyre supplier from 2029.",
@@ -559,39 +667,6 @@
    ]
   },
   {
-   "id": "rf51d5acf",
-   "claim": "FIA president Mohammed Ben Sulayem is reportedly looking to make a controversial change to a key presidency rule.",
-   "people": [
-    "Mohammed Ben Sulayem",
-    "FIA"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-14T12:00:00Z",
-   "last_seen": "2026-11-14T12:00:00Z",
-   "sources": [
-    {
-     "title": "FIA boss looking to make controversial change to presidency rule",
-     "source": "Crash.net",
-     "date": "2026-11-14T12:00:00Z",
-     "link": "https://www.crash.net/f1/news/1110114/1/fia-boss-looking-make-controversial-change-presidency-rule"
-    }
-   ],
-   "cards": [
-    "c07c056d7"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-15T07:57:32Z",
-     "event": "created",
-     "detail": "First seen: Crash.net (2026-11-14)",
-     "reason": "No known rumours are on the list yet, so this report about a presidency rule change is recorded as a new rumour.",
-     "card": "FIA boss looks to make controversial presidency rule change"
-    }
-   ]
-  },
-  {
    "id": "r848d9a17",
    "claim": "Ugo Ugochukwu could reportedly make his F2 debut at the Qatar Grand Prix.",
    "people": [
@@ -660,7 +735,7 @@
     "Citroen"
    ],
    "status": "Confirmed",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-20T10:51:51Z",
    "last_seen": "2026-11-23T15:51:02Z",
    "sources": [
@@ -954,6 +1029,45 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "rf51d5acf",
+   "claim": "FIA president Mohammed Ben Sulayem is reportedly looking to make a controversial change to a key presidency rule.",
+   "people": [
+    "Mohammed Ben Sulayem",
+    "FIA"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-14T12:00:00Z",
+   "last_seen": "2026-11-14T12:00:00Z",
+   "sources": [
+    {
+     "title": "FIA boss looking to make controversial change to presidency rule",
+     "source": "Crash.net",
+     "date": "2026-11-14T12:00:00Z",
+     "link": "https://www.crash.net/f1/news/1110114/1/fia-boss-looking-make-controversial-change-presidency-rule"
+    }
+   ],
+   "cards": [
+    "c07c056d7"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-15T07:57:32Z",
+     "event": "created",
+     "detail": "First seen: Crash.net (2026-11-14)",
+     "reason": "No known rumours are on the list yet, so this report about a presidency rule change is recorded as a new rumour.",
+     "card": "FIA boss looks to make controversial presidency rule change"
+    },
+    {
+     "time": "2026-11-28T18:00:31Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -1479,7 +1593,7 @@
   "cb70f62e8": "1|Confirmed",
   "ce80b4860": "1|Reported",
   "cad3e7c80": "4|Reported",
-  "c05ce06a1": "2|Confirmed",
+  "c05ce06a1": "3|Confirmed",
   "c6f8e32b1": "1|Reported",
   "cffccc427": "1|Reported",
   "c5233bfb0": "1|Confirmed",
@@ -1487,7 +1601,7 @@
   "c33f9469d": "1|Reported",
   "c5d8b48fd": "3|Reported",
   "c6a686219": "2|Reported",
-  "c6c8fa886": "1|Reported",
+  "c6c8fa886": "2|Reported",
   "c886ec313": "2|Confirmed",
   "c6b1ebb23": "2|Confirmed",
   "ca5421596": "1|Reported",
@@ -1498,8 +1612,8 @@
   "cb04c6fc7": "1|Reported",
   "c0a52dd06": "1|Reported",
   "c853cd40a": "1|Reported",
-  "c7925357e": "1|Reported",
-  "c4deafcbf": "3|Reported",
+  "c7925357e": "3|Reported",
+  "c4deafcbf": "5|Confirmed",
   "c2d52a83e": "1|Reported",
   "ce7b2140f": "1|Reported",
   "c325ca965": "1|Confirmed",
@@ -1508,6 +1622,19 @@
   "c57113947": "1|Reported",
   "cf69232fc": "1|Reported",
   "caf5e84c1": "1|Reported",
-  "ce68ed84d": "1|Reported"
+  "ce68ed84d": "2|Reported",
+  "ccd9f62ad": "3|Rumour",
+  "c1d54b754": "1|Rumour",
+  "c8c82bbbf": "1|Rumour",
+  "c72bfb782": "1|Reported",
+  "c9a03c4b2": "1|Reported",
+  "c2560412f": "1|Reported",
+  "c17b41662": "1|Reported",
+  "c67a3b2b8": "5|Reported",
+  "c71cd63f1": "1|Reported",
+  "c1294f472": "14|Confirmed",
+  "c094e3103": "1|Confirmed",
+  "cd6f79492": "1|Reported",
+  "c2ee6dfda": "1|Reported"
  }
 }
