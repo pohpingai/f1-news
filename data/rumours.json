@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:30:28Z",
+ "updated": "2026-11-29T15:03:01Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -327,7 +327,7 @@
     "Freddie Slater"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-24T13:17:16Z",
    "last_seen": "2026-11-24T13:17:16Z",
    "sources": [
@@ -360,7 +360,7 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-24T07:14:00Z",
    "last_seen": "2026-11-24T07:14:00Z",
    "sources": [
@@ -711,38 +711,6 @@
      "detail": "1 new source(s): GPFans (2026-11-16)",
      "reason": "This card says Liam Lawson has been tipped as a McLaren option to replace Oscar Piastri if Piastri struggles in 2027, which is the same claim as the known rumour about Lawson joining McLaren.",
      "card": "Lawson tipped as possible McLaren option for 2027"
-    }
-   ]
-  },
-  {
-   "id": "r6b021c8e",
-   "claim": "Formula 1 as a whole could reportedly be sold imminently, according to a former Liberty Media boss.",
-   "people": [
-    "Liberty Media"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-15T12:23:39Z",
-   "last_seen": "2026-11-15T12:23:39Z",
-   "sources": [
-    {
-     "title": "F1 tipped for imminent sale by former Liberty Media boss",
-     "source": "PlanetF1",
-     "date": "2026-11-15T12:23:39Z",
-     "link": "https://www.planetf1.com/news/f1-tipped-for-imminent-sale-by-former-liberty-media-boss"
-    }
-   ],
-   "cards": [
-    "cbc435fa3"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-15T12:28:51Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-11-15)",
-     "reason": "This is a new claim about an imminent sale of F1 itself, which differs from the known rumours about the FIA presidency rule and the cost cap proposal.",
-     "card": "Former Liberty Media boss tips F1 for imminent sale"
     }
    ]
   },
@@ -1109,6 +1077,44 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "r6b021c8e",
+   "claim": "Formula 1 as a whole could reportedly be sold imminently, according to a former Liberty Media boss.",
+   "people": [
+    "Liberty Media"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-15T12:23:39Z",
+   "last_seen": "2026-11-15T12:23:39Z",
+   "sources": [
+    {
+     "title": "F1 tipped for imminent sale by former Liberty Media boss",
+     "source": "PlanetF1",
+     "date": "2026-11-15T12:23:39Z",
+     "link": "https://www.planetf1.com/news/f1-tipped-for-imminent-sale-by-former-liberty-media-boss"
+    }
+   ],
+   "cards": [
+    "cbc435fa3"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-15T12:28:51Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-11-15)",
+     "reason": "This is a new claim about an imminent sale of F1 itself, which differs from the known rumours about the FIA presidency rule and the cost cap proposal.",
+     "card": "Former Liberty Media boss tips F1 for imminent sale"
+    },
+    {
+     "time": "2026-11-29T15:03:01Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
