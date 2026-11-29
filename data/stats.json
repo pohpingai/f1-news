@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-24T00:13:50+00:00",
+ "updated_at": "2026-11-29T07:51:29+00:00",
  "source": "Jolpica F1 API (api.jolpi.ca), Ergast-compatible",
  "note": "Standings points include sprint races. 'races' lists Grand Prix results only (no sprints, no qualifying), so adding up race points can be less than the standings.",
  "season": "2026",
- "after_round": 21,
+ "after_round": 22,
  "last_race": "Las Vegas Grand Prix",
  "driver_standings": [
   {
@@ -7268,6 +7268,19 @@
    "session": "Q3",
    "time": "1:33.893",
    "seconds": 93.893
+  },
+  {
+   "season": "2026",
+   "round": 22,
+   "race": "Qatar Grand Prix",
+   "circuit_id": "losail",
+   "circuit": "Lusail International Circuit",
+   "driver": "George Russell",
+   "code": "RUS",
+   "team": "Mercedes",
+   "session": null,
+   "time": null,
+   "seconds": null
   }
  ],
  "next_race": {
