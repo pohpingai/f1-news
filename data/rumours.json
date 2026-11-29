@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:28:46Z",
+ "updated": "2026-11-29T05:30:28Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -235,6 +235,124 @@
    ]
   },
   {
+   "id": "r7eec877a",
+   "claim": "Lewis Hamilton and Charles Leclerc reportedly face potential sanctions from Ferrari after their clash at the Las Vegas Grand Prix.",
+   "people": [
+    "Lewis Hamilton",
+    "Charles Leclerc",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-11-25T07:11:35Z",
+   "last_seen": "2026-11-25T07:11:35Z",
+   "sources": [
+    {
+     "title": "Lewis Hamilton and Charles Leclerc face potential Ferrari sanctions – reports",
+     "source": "PlanetF1",
+     "date": "2026-11-25T07:11:35Z",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-ferrari-punishment"
+    }
+   ],
+   "cards": [
+    "c18b1d3dc"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-29T05:30:28Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-11-25)",
+     "reason": "The known rumours cover Hamilton's growing influence and Ferrari's choice of lead driver, but none mention sanctions against the two drivers, so this is a new claim.",
+     "card": "Hamilton and Leclerc face potential Ferrari sanctions, reports say"
+    }
+   ]
+  },
+  {
+   "id": "r90231289",
+   "claim": "F1 reportedly plans to limit each manufacturer to two power unit suppliers under the 2030 rules, which could reduce the number of customer teams, including Mercedes' three current customers.",
+   "people": [
+    "Mercedes"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-11-22T20:26:49Z",
+   "last_seen": "2026-11-24T18:45:00Z",
+   "sources": [
+    {
+     "title": "F1 set to reduce customer teams as key 2030 details emerge",
+     "source": "Motorsport.com",
+     "date": "2026-11-22T20:26:49Z",
+     "link": "https://www.motorsport.com/f1/news/f1-set-to-reduce-customer-teams-as-key-2030-details-emerge/10877055/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "F1 plans two-team engine supply limit under 2030 V8 rules",
+     "source": "Autosport",
+     "date": "2026-11-22T20:32:03Z",
+     "link": "https://www.autosport.com/f1/news/f1-set-to-reduce-customer-teams-as-key-2030-details-emerge/10877058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+     "title": "Mercedes dealt major F1 blow as FIA prepare controversial rule change",
+     "source": "GPFans",
+     "date": "2026-11-24T18:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093336/f1-engine-suppliers-rules-mercedes-mclaren-alpine-williams-2030/"
+    }
+   ],
+   "cards": [
+    "c320dcec0",
+    "c6e99a441"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-22T20:41:49Z",
+     "event": "created",
+     "detail": "First seen: Motorsport.com (2026-11-22); Autosport (2026-11-22)",
+     "reason": "This is a specific detail about supplier limits under the 2030 engine rules, which is a different claim from the known rumour about the V8 engine return and the manufacturers backing new regulations.",
+     "card": "F1 plans two power unit suppliers per manufacturer under 2030 rules"
+    },
+    {
+     "time": "2026-11-29T05:30:28Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-11-24)",
+     "reason": "It describes the same plan to cap how many customer teams each manufacturer can supply with power units, which is the known rumour about limiting manufacturers to two supply teams under the 2030 rules.",
+     "card": "FIA prepares rule to cap power unit customer teams"
+    }
+   ]
+  },
+  {
+   "id": "ra6c2dac6",
+   "claim": "Freddie Slater could reportedly make his F2 debut at the Qatar Grand Prix.",
+   "people": [
+    "Freddie Slater"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-11-24T13:17:16Z",
+   "last_seen": "2026-11-24T13:17:16Z",
+   "sources": [
+    {
+     "title": "Freddie Slater set for imminent F2 debut in Qatar GP announcement",
+     "source": "PlanetF1",
+     "date": "2026-11-24T13:17:16Z",
+     "link": "https://www.planetf1.com/news/freddie-slater-formula-2-qatar-grand-prix"
+    }
+   ],
+   "cards": [
+    "cc0aec636"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-29T05:30:28Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-11-24)",
+     "reason": "The known rumour about an F2 Qatar debut concerns Ugo Ugochukwu, not Freddie Slater, so this is a different claim.",
+     "card": "Freddie Slater set for imminent F2 debut in Qatar"
+    }
+   ]
+  },
+  {
    "id": "rf4fa9f80",
    "claim": "Ollie Bearman's future at Ferrari is reportedly unclear while his contract remains delayed.",
    "people": [
@@ -298,44 +416,6 @@
      "detail": "First seen: GPFans (2026-11-23)",
      "reason": "The known rumour about Bearman concerns his Ferrari future while his contract is delayed, whereas this card describes talks with a rival team for 2027, which is a different claim.",
      "card": "Ollie Bearman reportedly in talks with rival team for 2027"
-    }
-   ]
-  },
-  {
-   "id": "r90231289",
-   "claim": "F1 reportedly plans to limit each manufacturer to two power unit suppliers under the 2030 rules, which could reduce the number of customer teams, including Mercedes' three current customers.",
-   "people": [
-    "Mercedes"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-22T20:26:49Z",
-   "last_seen": "2026-11-22T20:32:03Z",
-   "sources": [
-    {
-     "title": "F1 set to reduce customer teams as key 2030 details emerge",
-     "source": "Motorsport.com",
-     "date": "2026-11-22T20:26:49Z",
-     "link": "https://www.motorsport.com/f1/news/f1-set-to-reduce-customer-teams-as-key-2030-details-emerge/10877055/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-    },
-    {
-     "title": "F1 plans two-team engine supply limit under 2030 V8 rules",
-     "source": "Autosport",
-     "date": "2026-11-22T20:32:03Z",
-     "link": "https://www.autosport.com/f1/news/f1-set-to-reduce-customer-teams-as-key-2030-details-emerge/10877058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    }
-   ],
-   "cards": [
-    "c320dcec0"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-22T20:41:49Z",
-     "event": "created",
-     "detail": "First seen: Motorsport.com (2026-11-22); Autosport (2026-11-22)",
-     "reason": "This is a specific detail about supplier limits under the 2030 engine rules, which is a different claim from the known rumour about the V8 engine return and the manufacturers backing new regulations.",
-     "card": "F1 plans two power unit suppliers per manufacturer under 2030 rules"
     }
    ]
   },
@@ -1573,7 +1653,7 @@
   "c2be954b8": "1|Reported",
   "cb44d9266": "1|Reported",
   "c7c485108": "1|Reported",
-  "c2cbf76e7": "5|Confirmed",
+  "c2cbf76e7": "6|Confirmed",
   "c3b4ccbe8": "3|Reported",
   "cb12f047c": "6|Confirmed",
   "c10fe2ea9": "1|Confirmed",
@@ -1658,6 +1738,35 @@
   "c40a3d3e5": "1|Reported",
   "ced79b970": "1|Reported",
   "cb7453804": "1|Reported",
-  "c3c64d622": "1|Reported"
+  "c3c64d622": "1|Reported",
+  "cc0aec636": "1|Rumour",
+  "c6e99a441": "1|Rumour",
+  "c18b1d3dc": "1|Rumour",
+  "c19f5ad04": "1|Reported",
+  "c12b8b6d5": "1|Reported",
+  "c1d9750d5": "1|Reported",
+  "ccd111d92": "1|Reported",
+  "c000f5818": "1|Reported",
+  "c4e6a77bd": "1|Reported",
+  "c2a863c26": "2|Reported",
+  "c98399ac4": "1|Reported",
+  "c47190508": "1|Confirmed",
+  "ce2e56228": "1|Reported",
+  "c74269445": "1|Reported",
+  "cd905a825": "1|Reported",
+  "ce32f7fb1": "1|Confirmed",
+  "cc0d6e0e4": "1|Reported",
+  "c505f47c1": "1|Reported",
+  "c0afd4a29": "1|Reported",
+  "ccaf3f8c9": "1|Confirmed",
+  "cbfc49c5e": "1|Reported",
+  "c9383614e": "1|Reported",
+  "c3acddcdf": "1|Reported",
+  "c8405d891": "1|Reported",
+  "c579732df": "1|Reported",
+  "c8f89e2d7": "2|Reported",
+  "c83db6ce8": "1|Reported",
+  "c25215368": "1|Reported",
+  "cae79a50d": "1|Confirmed"
  }
 }
