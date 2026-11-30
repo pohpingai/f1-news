@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:03:20Z",
+ "updated": "2026-11-30T19:02:28Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -41,7 +41,7 @@
     "FIA"
    ],
    "status": "Active",
-   "trend": "rising",
+   "trend": "steady",
    "first_seen": "2026-11-28T12:04:31Z",
    "last_seen": "2026-11-28T15:56:50Z",
    "sources": [
@@ -117,7 +117,7 @@
     "Hankook"
    ],
    "status": "Active",
-   "trend": "rising",
+   "trend": "steady",
    "first_seen": "2026-11-28T08:00:03Z",
    "last_seen": "2026-11-28T08:00:44Z",
    "sources": [
@@ -151,6 +151,39 @@
      "detail": "First seen: Autosport (2026-11-28); Motorsport.com (2026-11-28); The Race (2026-11-28)",
      "reason": "No known rumour covers a Hankook bid for the F1 tyre supply contract, so this is a new rumour.",
      "card": "Hankook reportedly preparing bid for F1 tyre supply contract"
+    }
+   ]
+  },
+  {
+   "id": "r42c77922",
+   "claim": "Charles Leclerc could reportedly be set for a move to Aston Martin, reportedly worth €70m a year.",
+   "people": [
+    "Charles Leclerc",
+    "Aston Martin"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-11-27T07:58:00Z",
+   "last_seen": "2026-11-27T07:58:00Z",
+   "sources": [
+    {
+     "title": "Charles Leclerc linked with shock Aston Martin move with '€70m a year on the table'",
+     "source": "GPFans",
+     "date": "2026-11-27T07:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093401/f1-charles-leclerc-aston-martin-ferrari-lewis-hamilton-70m-year-adrian-newey/"
+    }
+   ],
+   "cards": [
+    "c8fd45f48"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-30T19:02:28Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-27)",
+     "reason": "The known rumours about Leclerc concern Ferrari tensions and Ferrari's lead-driver choice, not a move to Aston Martin.",
+     "card": "Leclerc linked with Aston Martin move reportedly worth €70m a year"
     }
    ]
   },
@@ -243,7 +276,7 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-25T07:11:35Z",
    "last_seen": "2026-11-25T07:11:35Z",
    "sources": [
@@ -386,36 +419,34 @@
    ]
   },
   {
-   "id": "r2ea081b5",
-   "claim": "Ollie Bearman could reportedly be in talks with a rival F1 team to race for them in 2027.",
+   "id": "r8cc65c6c",
+   "claim": "Aston Martin could reportedly announce the return of a former F1 driver in an upcoming driver announcement.",
    "people": [
-    "Ollie Bearman",
-    "Ferrari",
-    "Haas"
+    "Aston Martin"
    ],
    "status": "Active",
    "trend": "fading",
-   "first_seen": "2026-11-23T08:44:00Z",
-   "last_seen": "2026-11-23T08:44:00Z",
+   "first_seen": "2026-11-21T12:57:00Z",
+   "last_seen": "2026-11-21T12:57:00Z",
    "sources": [
     {
-     "title": "Ollie Bearman 'in talks' with rival F1 team to race NEXT year as Ferrari and Haas saga rumbles on",
+     "title": "Aston Martin 'set to announce F1 driver return'",
      "source": "GPFans",
-     "date": "2026-11-23T08:44:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093206/f1-ollie-bearman-haas-ferrari-alpine-contract-2027-grid-flavio-briatore-talks/"
+     "date": "2026-11-21T12:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093148/f1-aston-martin-esteban-ocon-signed-abu-dhabi-test/"
     }
    ],
    "cards": [
-    "c184f8b4c"
+    "c439176ac"
    ],
    "proof": null,
    "history": [
     {
-     "time": "2026-11-26T13:35:41Z",
+     "time": "2026-11-30T19:02:28Z",
      "event": "created",
-     "detail": "First seen: GPFans (2026-11-23)",
-     "reason": "The known rumour about Bearman concerns his Ferrari future while his contract is delayed, whereas this card describes talks with a rival team for 2027, which is a different claim.",
-     "card": "Ollie Bearman reportedly in talks with rival team for 2027"
+     "detail": "First seen: GPFans (2026-11-21)",
+     "reason": "No known rumour covers an Aston Martin driver announcement or a return of an F1 star to that team.",
+     "card": "Aston Martin reportedly set to announce F1 driver return"
     }
    ]
   },
@@ -666,55 +697,6 @@
    ]
   },
   {
-   "id": "r4925ce69",
-   "claim": "Liam Lawson could reportedly be available to join McLaren, which could affect Oscar Piastri's position.",
-   "people": [
-    "Liam Lawson",
-    "McLaren",
-    "Oscar Piastri",
-    "Steiner"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-15T19:01:48Z",
-   "last_seen": "2026-11-16T07:15:00Z",
-   "sources": [
-    {
-     "title": "Liam Lawson to McLaren tease as Oscar Piastri warned by Steiner",
-     "source": "PlanetF1",
-     "date": "2026-11-15T19:01:48Z",
-     "link": "https://www.planetf1.com/news/liam-lawson-mclaren-oscar-piastri-guenther-steiner"
-    },
-    {
-     "title": "Liam Lawson a potential McLaren option if Piastri struggles again in 2027",
-     "source": "GPFans",
-     "date": "2026-11-16T07:15:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1092934/piastri-out-lawson-to-mclaren-guenther-steiner-f1-driver-market/"
-    }
-   ],
-   "cards": [
-    "c84bd951d",
-    "c3a6011a1"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-15T19:33:07Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-11-15)",
-     "reason": "No known rumour covers a Lawson move to McLaren, so this is a new claim, framed as a tease rather than a confirmed move.",
-     "card": "Lawson McLaren tease as Steiner warns Piastri"
-    },
-    {
-     "time": "2026-11-16T14:41:36Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-11-16)",
-     "reason": "This card says Liam Lawson has been tipped as a McLaren option to replace Oscar Piastri if Piastri struggles in 2027, which is the same claim as the known rumour about Lawson joining McLaren.",
-     "card": "Lawson tipped as possible McLaren option for 2027"
-    }
-   ]
-  },
-  {
    "id": "r848d9a17",
    "claim": "Ugo Ugochukwu could reportedly make his F2 debut at the Qatar Grand Prix.",
    "people": [
@@ -771,6 +753,68 @@
      "detail": "Proof: \"F3 champion Ugochukwu takes pole on F2 debut in Qatar\" (Formula1.com (2026-11-27))",
      "reason": "The official Formula1.com report confirms that Ugo Ugochukwu is making his Formula 2 debut in Qatar, which matches the rumour that he could make his F2 debut at the Qatar Grand Prix.",
      "card": "Ugochukwu takes pole on F2 debut in Qatar"
+    }
+   ]
+  },
+  {
+   "id": "r2ea081b5",
+   "claim": "Ollie Bearman could reportedly be in talks with a rival F1 team to race for them in 2027.",
+   "people": [
+    "Ollie Bearman",
+    "Ferrari",
+    "Haas"
+   ],
+   "status": "Confirmed",
+   "trend": "steady",
+   "first_seen": "2026-11-23T08:44:00Z",
+   "last_seen": "2026-11-27T16:24:00Z",
+   "sources": [
+    {
+     "title": "Ollie Bearman 'in talks' with rival F1 team to race NEXT year as Ferrari and Haas saga rumbles on",
+     "source": "GPFans",
+     "date": "2026-11-23T08:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093206/f1-ollie-bearman-haas-ferrari-alpine-contract-2027-grid-flavio-briatore-talks/"
+    },
+    {
+     "title": "F1 - 2026 Qatar Grand Prix - Friday Press Conference Transcript",
+     "source": "FIA",
+     "date": "2026-11-27T16:24:00Z",
+     "link": "https://www.fia.com/news/f1-2026-qatar-grand-prix-friday-press-conference-transcript"
+    }
+   ],
+   "cards": [
+    "c184f8b4c",
+    "c9b6d2259"
+   ],
+   "proof": {
+    "status": "Confirmed",
+    "card": "Team representatives discuss Qatar GP at Friday press conference",
+    "evidence": "You've announced Ollie for…",
+    "reason": "The Haas team representative's question in an official FIA press conference transcript indicates Haas has officially announced Ollie Bearman, which matches the rumour that he was in talks with a rival team (Haas) to race for them in 2027; the snippet is truncated, so the 2027 detail is not fully visible.",
+    "time": "2026-11-30T19:02:28Z",
+    "links": [
+     {
+      "title": "F1 - 2026 Qatar Grand Prix - Friday Press Conference Transcript",
+      "source": "FIA",
+      "date": "2026-11-27T16:24:00Z",
+      "link": "https://www.fia.com/news/f1-2026-qatar-grand-prix-friday-press-conference-transcript"
+     }
+    ]
+   },
+   "history": [
+    {
+     "time": "2026-11-26T13:35:41Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-23)",
+     "reason": "The known rumour about Bearman concerns his Ferrari future while his contract is delayed, whereas this card describes talks with a rival team for 2027, which is a different claim.",
+     "card": "Ollie Bearman reportedly in talks with rival team for 2027"
+    },
+    {
+     "time": "2026-11-30T19:02:28Z",
+     "event": "confirmed",
+     "detail": "Proof: \"You've announced Ollie for…\" (FIA (2026-11-27))",
+     "reason": "The Haas team representative's question in an official FIA press conference transcript indicates Haas has officially announced Ollie Bearman, which matches the rumour that he was in talks with a rival team (Haas) to race for them in 2027; the snippet is truncated, so the 2027 detail is not fully visible.",
+     "card": "Team representatives discuss Qatar GP at Friday press conference"
     }
    ]
   },
@@ -1077,6 +1121,61 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "r4925ce69",
+   "claim": "Liam Lawson could reportedly be available to join McLaren, which could affect Oscar Piastri's position.",
+   "people": [
+    "Liam Lawson",
+    "McLaren",
+    "Oscar Piastri",
+    "Steiner"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-15T19:01:48Z",
+   "last_seen": "2026-11-16T07:15:00Z",
+   "sources": [
+    {
+     "title": "Liam Lawson to McLaren tease as Oscar Piastri warned by Steiner",
+     "source": "PlanetF1",
+     "date": "2026-11-15T19:01:48Z",
+     "link": "https://www.planetf1.com/news/liam-lawson-mclaren-oscar-piastri-guenther-steiner"
+    },
+    {
+     "title": "Liam Lawson a potential McLaren option if Piastri struggles again in 2027",
+     "source": "GPFans",
+     "date": "2026-11-16T07:15:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1092934/piastri-out-lawson-to-mclaren-guenther-steiner-f1-driver-market/"
+    }
+   ],
+   "cards": [
+    "c84bd951d",
+    "c3a6011a1"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-15T19:33:07Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-11-15)",
+     "reason": "No known rumour covers a Lawson move to McLaren, so this is a new claim, framed as a tease rather than a confirmed move.",
+     "card": "Lawson McLaren tease as Steiner warns Piastri"
+    },
+    {
+     "time": "2026-11-16T14:41:36Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-11-16)",
+     "reason": "This card says Liam Lawson has been tipped as a McLaren option to replace Oscar Piastri if Piastri struggles in 2027, which is the same claim as the known rumour about Lawson joining McLaren.",
+     "card": "Lawson tipped as possible McLaren option for 2027"
+    },
+    {
+     "time": "2026-11-30T19:02:28Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -1687,7 +1786,7 @@
   "c33f9469d": "1|Reported",
   "c5d8b48fd": "3|Reported",
   "c6a686219": "2|Reported",
-  "c6c8fa886": "3|Reported",
+  "c6c8fa886": "4|Reported",
   "c886ec313": "3|Confirmed",
   "c6b1ebb23": "3|Confirmed",
   "ca5421596": "1|Reported",
@@ -1708,7 +1807,7 @@
   "c57113947": "1|Reported",
   "cf69232fc": "1|Reported",
   "caf5e84c1": "1|Reported",
-  "ce68ed84d": "7|Reported",
+  "ce68ed84d": "8|Reported",
   "ccd9f62ad": "3|Rumour",
   "c1d54b754": "1|Rumour",
   "c8c82bbbf": "1|Rumour",
@@ -1788,10 +1887,69 @@
   "cece1c829": "7|Reported",
   "c0da8f845": "1|Confirmed",
   "c91b9f603": "4|Reported",
-  "c2bfe757c": "1|Reported",
+  "c2bfe757c": "2|Confirmed",
   "cfb309dfd": "1|Reported",
   "c7adc9b89": "1|Confirmed",
   "cc0499158": "1|Reported",
-  "c3ddb7ba9": "1|Reported"
+  "c3ddb7ba9": "1|Reported",
+  "c439176ac": "1|Rumour",
+  "c8fd45f48": "1|Rumour",
+  "c613364f9": "4|Reported",
+  "cca9ac0e4": "1|Reported",
+  "c9a30583c": "4|Reported",
+  "cc93d4c7b": "2|Reported",
+  "cfa431f3e": "6|Reported",
+  "c95dfea79": "1|Reported",
+  "c4e92beb1": "2|Reported",
+  "cf0d0e023": "2|Reported",
+  "cfb63dd21": "3|Confirmed",
+  "c967da401": "1|Reported",
+  "c3ac5c75f": "2|Reported",
+  "ce61db8d7": "1|Reported",
+  "c60c3f160": "1|Reported",
+  "c4b79f22c": "1|Reported",
+  "cad15137f": "1|Reported",
+  "caa0419ff": "1|Reported",
+  "cce2d16d1": "1|Confirmed",
+  "cc91dc640": "1|Confirmed",
+  "c52a3f63f": "1|Reported",
+  "cb0fe5efd": "1|Reported",
+  "c020f9ec7": "1|Reported",
+  "c0c952f25": "1|Reported",
+  "cc7669f1c": "1|Reported",
+  "ceaa6ced0": "1|Reported",
+  "c6641dc55": "1|Reported",
+  "cc42bfcf8": "1|Reported",
+  "cda824459": "1|Confirmed",
+  "c2ce4c55d": "2|Reported",
+  "c9ae51dab": "1|Reported",
+  "c52dae281": "1|Reported",
+  "c1376b25b": "2|Reported",
+  "c42dfd05e": "1|Confirmed",
+  "cab73b7e9": "2|Reported",
+  "c840d132a": "2|Reported",
+  "c15df66b5": "1|Reported",
+  "c4c3229a1": "1|Confirmed",
+  "c1edb926a": "2|Reported",
+  "c02b90a02": "2|Reported",
+  "cd38d09d9": "1|Reported",
+  "ce5d856dc": "11|Confirmed",
+  "c732f505e": "2|Reported",
+  "c5495a30c": "4|Confirmed",
+  "c86d656b8": "1|Reported",
+  "c1d7b54e5": "1|Confirmed",
+  "cc41bdfe1": "1|Reported",
+  "c52292c62": "1|Confirmed",
+  "cca857408": "1|Reported",
+  "c9b6d2259": "1|Confirmed",
+  "ca6a80162": "1|Reported",
+  "c0d4e410f": "2|Confirmed",
+  "ce624a16f": "1|Reported",
+  "caa468892": "1|Reported",
+  "cd1b25899": "1|Reported",
+  "c37f17104": "1|Reported",
+  "cd6adbe00": "1|Reported",
+  "c03223ac2": "1|Confirmed",
+  "cf10238e7": "1|Reported"
  }
 }
