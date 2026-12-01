@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:02:28Z",
+ "updated": "2026-12-01T09:17:01Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -597,106 +597,6 @@
    ]
   },
   {
-   "id": "r2d7f992f",
-   "claim": "Ferrari could reportedly choose a lead driver for 2027 as tension between Lewis Hamilton and Charles Leclerc continues.",
-   "people": [
-    "Ferrari",
-    "Lewis Hamilton",
-    "Charles Leclerc"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-16T07:59:00Z",
-   "last_seen": "2026-11-17T06:30:00Z",
-   "sources": [
-    {
-     "title": "Ferrari consider major Hamilton and Leclerc shake-up for 2027",
-     "source": "GPFans",
-     "date": "2026-11-16T07:59:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1092929/ferrari-f1-shakeup-2027-lewis-hamilton-charles-leclerc/"
-    },
-    {
-     "title": "Ferrari consider Hamilton-Leclerc choice, Brown lifts lid on 'toxic' McLaren - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-11-17T06:30:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1092972/f1-news-today-ferrari-hamilton-leclerc-shakeup-zak-brown-toxic-mclaren/"
-    }
-   ],
-   "cards": [
-    "c417d9865"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-16T14:41:36Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-11-16)",
-     "reason": "No known rumour covers Ferrari choosing a lead driver or the Hamilton and Leclerc tension.",
-     "card": "Ferrari reportedly considering a lead driver for 2027"
-    },
-    {
-     "time": "2026-11-17T07:15:02Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-11-17)",
-     "reason": "The card reports that Ferrari are considering choosing a lead driver for 2027 amid the Hamilton and Leclerc tension, which is the same claim as the known Ferrari lead-driver rumour.",
-     "card": "Ferrari reportedly considering a lead driver for 2027"
-    }
-   ]
-  },
-  {
-   "id": "ra67150ae",
-   "claim": "Fenway Sports Group could reportedly buy Cadillac's F1 operation for about $3bn, though a NASCAR-related obstacle could complicate the deal.",
-   "people": [
-    "Fenway Sports Group (FSG)",
-    "John Henry",
-    "Cadillac"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-14T19:55:00Z",
-   "last_seen": "2026-11-16T19:45:00Z",
-   "sources": [
-    {
-     "title": "FSG’s $3bn Cadillac F1 move faces unexpected NASCAR blocker",
-     "source": "GPFans",
-     "date": "2026-11-14T19:55:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1092919/f1-cadillac-sale-blockage-fsg-nascar-brad-keselowski-ownership/"
-    },
-    {
-     "title": "Christian Horner frozen out as $3bn Cadillac deal faces unexpected blocker - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-11-15T06:30:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1092921/f1-news-today-christian-horner-frozen-out-cadillac-sale-blocker/"
-    },
-    {
-     "title": "Christian Horner responds to Cadillac question amid $3bn return rumours",
-     "source": "GPFans",
-     "date": "2026-11-16T19:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1092949/f1-christian-horner-cadillac-question-takeover-bid-winners/"
-    }
-   ],
-   "cards": [
-    "cb529d5b5"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-15T12:28:51Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-11-14); GPFans (2026-11-15)",
-     "reason": "This is a new sale story about Cadillac's F1 operation and FSG, which is not covered by the known rumours about the FIA presidency rule or the cost cap proposal.",
-     "card": "Cadillac F1 sale faces NASCAR blocker as FSG linked"
-    },
-    {
-     "time": "2026-11-16T23:58:32Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-11-16)",
-     "reason": "The card covers the same claim as the known rumour about Fenway Sports Group buying Cadillac's F1 operation for about $3bn and the NASCAR-related obstacle, with Christian Horner's response added as context.",
-     "card": "FSG linked with $3bn Cadillac F1 deal, Horner responds"
-    }
-   ]
-  },
-  {
    "id": "r848d9a17",
    "claim": "Ugo Ugochukwu could reportedly make his F2 debut at the Qatar Grand Prix.",
    "people": [
@@ -1121,6 +1021,118 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "r2d7f992f",
+   "claim": "Ferrari could reportedly choose a lead driver for 2027 as tension between Lewis Hamilton and Charles Leclerc continues.",
+   "people": [
+    "Ferrari",
+    "Lewis Hamilton",
+    "Charles Leclerc"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-16T07:59:00Z",
+   "last_seen": "2026-11-17T06:30:00Z",
+   "sources": [
+    {
+     "title": "Ferrari consider major Hamilton and Leclerc shake-up for 2027",
+     "source": "GPFans",
+     "date": "2026-11-16T07:59:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1092929/ferrari-f1-shakeup-2027-lewis-hamilton-charles-leclerc/"
+    },
+    {
+     "title": "Ferrari consider Hamilton-Leclerc choice, Brown lifts lid on 'toxic' McLaren - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-11-17T06:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1092972/f1-news-today-ferrari-hamilton-leclerc-shakeup-zak-brown-toxic-mclaren/"
+    }
+   ],
+   "cards": [
+    "c417d9865"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-16T14:41:36Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-16)",
+     "reason": "No known rumour covers Ferrari choosing a lead driver or the Hamilton and Leclerc tension.",
+     "card": "Ferrari reportedly considering a lead driver for 2027"
+    },
+    {
+     "time": "2026-11-17T07:15:02Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-11-17)",
+     "reason": "The card reports that Ferrari are considering choosing a lead driver for 2027 amid the Hamilton and Leclerc tension, which is the same claim as the known Ferrari lead-driver rumour.",
+     "card": "Ferrari reportedly considering a lead driver for 2027"
+    },
+    {
+     "time": "2026-12-01T09:17:01Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "id": "ra67150ae",
+   "claim": "Fenway Sports Group could reportedly buy Cadillac's F1 operation for about $3bn, though a NASCAR-related obstacle could complicate the deal.",
+   "people": [
+    "Fenway Sports Group (FSG)",
+    "John Henry",
+    "Cadillac"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-14T19:55:00Z",
+   "last_seen": "2026-11-16T19:45:00Z",
+   "sources": [
+    {
+     "title": "FSG’s $3bn Cadillac F1 move faces unexpected NASCAR blocker",
+     "source": "GPFans",
+     "date": "2026-11-14T19:55:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1092919/f1-cadillac-sale-blockage-fsg-nascar-brad-keselowski-ownership/"
+    },
+    {
+     "title": "Christian Horner frozen out as $3bn Cadillac deal faces unexpected blocker - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-11-15T06:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1092921/f1-news-today-christian-horner-frozen-out-cadillac-sale-blocker/"
+    },
+    {
+     "title": "Christian Horner responds to Cadillac question amid $3bn return rumours",
+     "source": "GPFans",
+     "date": "2026-11-16T19:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1092949/f1-christian-horner-cadillac-question-takeover-bid-winners/"
+    }
+   ],
+   "cards": [
+    "cb529d5b5"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-15T12:28:51Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-14); GPFans (2026-11-15)",
+     "reason": "This is a new sale story about Cadillac's F1 operation and FSG, which is not covered by the known rumours about the FIA presidency rule or the cost cap proposal.",
+     "card": "Cadillac F1 sale faces NASCAR blocker as FSG linked"
+    },
+    {
+     "time": "2026-11-16T23:58:32Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-11-16)",
+     "reason": "The card covers the same claim as the known rumour about Fenway Sports Group buying Cadillac's F1 operation for about $3bn and the NASCAR-related obstacle, with Christian Horner's response added as context.",
+     "card": "FSG linked with $3bn Cadillac F1 deal, Horner responds"
+    },
+    {
+     "time": "2026-12-01T09:17:01Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -1786,7 +1798,7 @@
   "c33f9469d": "1|Reported",
   "c5d8b48fd": "3|Reported",
   "c6a686219": "2|Reported",
-  "c6c8fa886": "4|Reported",
+  "c6c8fa886": "5|Reported",
   "c886ec313": "3|Confirmed",
   "c6b1ebb23": "3|Confirmed",
   "ca5421596": "1|Reported",
@@ -1873,17 +1885,17 @@
   "c83db6ce8": "1|Reported",
   "c25215368": "1|Reported",
   "cae79a50d": "1|Confirmed",
-  "cbcedb710": "16|Confirmed",
+  "cbcedb710": "17|Confirmed",
   "c0ac45804": "3|Confirmed",
-  "c8653ad1d": "12|Reported",
+  "c8653ad1d": "13|Reported",
   "ca41af64e": "7|Reported",
   "cc839befb": "3|Reported",
-  "c73d4939a": "1|Reported",
+  "c73d4939a": "2|Reported",
   "c82f593bd": "1|Reported",
   "cbe02d95a": "1|Reported",
   "c5bca3d3d": "1|Reported",
   "ced83f896": "4|Reported",
-  "c34390d3c": "1|Reported",
+  "c34390d3c": "2|Reported",
   "cece1c829": "7|Reported",
   "c0da8f845": "1|Confirmed",
   "c91b9f603": "4|Reported",
@@ -1950,6 +1962,35 @@
   "c37f17104": "1|Reported",
   "cd6adbe00": "1|Reported",
   "c03223ac2": "1|Confirmed",
-  "cf10238e7": "1|Reported"
+  "cf10238e7": "1|Reported",
+  "cc961cbac": "4|Reported",
+  "ce7ccd95a": "1|Confirmed",
+  "c0f407331": "1|Reported",
+  "ce6e23662": "1|Confirmed",
+  "cbb01268a": "6|Confirmed",
+  "c67d47b6d": "5|Reported",
+  "c66490f04": "1|Confirmed",
+  "cd1794e3c": "2|Reported",
+  "cb8ee187b": "1|Reported",
+  "caf3e732f": "5|Confirmed",
+  "cb8238414": "5|Reported",
+  "cbdf6b0be": "1|Reported",
+  "cc8eeab0e": "1|Reported",
+  "ce30d7596": "1|Reported",
+  "ca3b0fd07": "4|Reported",
+  "ca65b1efa": "1|Confirmed",
+  "cb7183c78": "2|Reported",
+  "cd880a0a3": "3|Reported",
+  "c34a2fc70": "1|Reported",
+  "ca59d3b76": "2|Reported",
+  "c4193c70d": "1|Reported",
+  "c8dd8c5b2": "1|Reported",
+  "ca116265c": "1|Reported",
+  "cfdc0482b": "1|Reported",
+  "ce328fa08": "1|Reported",
+  "cbbd914fa": "1|Reported",
+  "c1267811b": "1|Reported",
+  "ced46e9ef": "1|Reported",
+  "cd64ab989": "1|Reported"
  }
 }

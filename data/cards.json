@@ -1,12 +1,375 @@
 {
- "updated": "2026-11-30T18:57:54Z",
+ "updated": "2026-12-01T09:14:19Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
   "date": "2026-12-01",
-  "text": "Lance Stroll's Abu Dhabi start is in doubt after a back injury forced his Qatar retirement, while McLaren admitted a clutch issue caused Lando Norris's poor start.",
-  "written": "2026-11-30T18:57:54Z"
+  "text": "Russell's Qatar hopes were ruined by debris damage he called \"unacceptable,\" while Lance Stroll's Abu Dhabi start is in doubt after a back injury forced his retirement.",
+  "written": "2026-12-01T09:14:19Z"
  },
  "cards": [
+  {
+   "id": "cd64ab989",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Red Bull makes admission over latest Isack Hadjar issue in Qatar",
+     "source": "PlanetF1",
+     "date": "2026-12-01T09:12:45Z",
+     "link": "https://www.planetf1.com/qatar-grand-prix/red-bull-isack-hadjar-qatar-issue-admission",
+     "snippet": "Isack Hadjar saw another strong result go begging in Qatar."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Red Bull admits latest Isack Hadjar issue in Qatar",
+   "summary": "Red Bull has made an admission about the latest Isack Hadjar issue in Qatar. Hadjar missed out on another strong result as a consequence.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cf4f448c6",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "F1 insider destroys Toto Wolff Mercedes claim in X-rated rant: 'Total b******s'",
+     "source": "GPFans",
+     "date": "2026-12-01T08:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093622/f1-insider-will-buxton-destroys-toto-wolff-mercedes-claim-x-rated-rant/",
+     "snippet": "F1 insider Will Buxton has destroyed Toto Wolff's claim that Mercedes would never ask their driver to give up a grand prix victory, branding it as 'boll***s'."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Will Buxton rejects Wolff's claim Mercedes would never ask for win",
+   "summary": "F1 insider Will Buxton has rejected Toto Wolff's claim that Mercedes would never ask a driver to give up a grand prix win. The criticism is Buxton's own opinion.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c34390d3c",
+   "created": "2026-11-29T22:27:36Z",
+   "stories": [
+    {
+     "title": "Wolff explains why he told Russell and Antonelli to stop racing each other | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-11-29T19:04:33Z",
+     "link": "https://www.racefans.net/2026/11/29/wolff-explains-why-he-told-russell-and-antonelli-to-stop-racing-each-other/",
+     "snippet": "Mercedes team principal Toto Wolff said the scrap between his drivers was too much for his \"wellbeing\"."
+    },
+    {
+     "title": "Kimi Antonelli issues Toto Wolff plea after Mercedes Qatar GP team orders",
+     "source": "PlanetF1",
+     "date": "2026-12-01T08:17:01Z",
+     "link": "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-plea-mercedes-qatar-gp-team-orders",
+     "snippet": "Toto Wolff called off Kimi Antonelli and George Russell's initial battle in Qatar."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-plea-mercedes-qatar-gp-team-orders"
+     ],
+     "joined_existing": true,
+     "reason": "Both stories cover Wolff's call-off of the Russell and Antonelli battle in Qatar."
+    }
+   ],
+   "title": "Wolff explains why he told Russell and Antonelli to stop racing",
+   "summary": "Toto Wolff said the battle between his drivers was too much for his wellbeing, so he called off their fight in Qatar. Kimi Antonelli has since made a plea to Wolff about the team orders.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cb33bcc2e",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Leclerc criticised for Qatar antics as Lewis Hamilton rival makes shocking admission - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-01T06:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093620/f1-news-today-fernando-alonso-shocked-retirement-announcement-lewis-hamilton-heartbreaking-admission/",
+     "snippet": "If Ferrari thought their newly-implemented 'rules of engagement' for Lewis Hamilton and Charles Leclerc would calm the troubled waters at Maranello, they got it wrong."
+    },
+    {
+     "title": "Leclerc called out over Lewis Hamilton disrespect: 'They won't be friends again'",
+     "source": "GPFans",
+     "date": "2026-12-01T07:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093623/charles-leclerc-lewis-hamilton-disrespect-claims-ralf-schumacher-ferrari-f1/",
+     "snippet": "If Ferrari thought their newly-implemented 'rules of engagement' for Lewis Hamilton and Charles Leclerc would calm the troubled waters at Maranello, they got it wrong."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.gpfans.com/en/f1-news/1093620/f1-news-today-fernando-alonso-shocked-retirement-announcement-lewis-hamilton-heartbreaking-admission/",
+      "https://www.gpfans.com/en/f1-news/1093623/charles-leclerc-lewis-hamilton-disrespect-claims-ralf-schumacher-ferrari-f1/"
+     ],
+     "joined_existing": false,
+     "reason": "Two GPFans articles cover the same Leclerc and Hamilton 'rules of engagement' story and its fallout after Qatar."
+    }
+   ],
+   "title": "Leclerc criticised over Qatar antics and Hamilton rules of engagement",
+   "summary": "GPFans reports that Ferrari's 'rules of engagement' for Hamilton and Leclerc have not calmed things, and Leclerc has been criticised for his Qatar antics. The article suggests the two drivers will not be friends again.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c37db9d1a",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
+     "source": "BBC Sport",
+     "date": "2026-12-01T07:35:39Z",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
+     "snippet": "BBC F1 correspondent Andrew Benson answers your latest questions after the Qatar Grand Prix."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "BBC F1 Q&A covers Mercedes rivals, Honda and penalties",
+   "summary": "Andrew Benson answers reader questions after the Qatar Grand Prix. Topics include Mercedes' rivals in 2027, Honda and penalties.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "ced46e9ef",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Fernando Alonso jokes Dakar machine ‘more robust’ than Aston Martin AMR26",
+     "source": "PlanetF1",
+     "date": "2026-12-01T07:22:56Z",
+     "link": "https://www.planetf1.com/news/fernando-alonso-dakar-robust-aston-martin",
+     "snippet": "Fernando Alonso recorded an eighth retirement of the F1 2026 season in Qatar."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Alonso jokes Dakar machine more robust than Aston Martin",
+   "summary": "Fernando Alonso joked that a Dakar machine is more robust than the Aston Martin AMR26. He recorded his eighth retirement of the 2026 season in Qatar.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c654c9283",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Max Verstappen and Gianpiero Lambiase F1 partnership is already over - Sky Sports star",
+     "source": "GPFans",
+     "date": "2026-12-01T07:15:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093619/sky-sports-f1-ted-kravitz-max-verstappen-gianpiero-lambiase-red-bull-partnership-already-over/",
+     "snippet": "Sky Sports F1 broadcaster Ted Kravitz thinks that Max Verstappen and Gianpiero Lambiase's working relationship at Red Bull could already be over."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Ted Kravitz thinks Verstappen-Lambiase partnership may be over",
+   "summary": "Sky Sports broadcaster Ted Kravitz believes the working relationship between Max Verstappen and Gianpiero Lambiase at Red Bull could already be over. This is his own view.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c1267811b",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Mercedes reveals George Russell talks over Max Verstappen spat",
+     "source": "PlanetF1",
+     "date": "2026-12-01T06:48:32Z",
+     "link": "https://www.planetf1.com/news/mercedes-george-russell-talks-max-verstappen-spat",
+     "snippet": "Mercedes has lifted the lid on its reaction after George Russell and Max Verstappen renewed tensions."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Mercedes reveals talks with Russell after Verstappen spat",
+   "summary": "Mercedes has lifted the lid on its reaction after George Russell and Max Verstappen renewed tensions. The report says Mercedes spoke with Russell about the spat.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cbbd914fa",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Hamilton reveals Ferrari power deficit to rivals",
+     "source": "Sky Sports",
+     "date": "2026-12-01T06:00:00Z",
+     "link": "https://www.skysports.com/f1/news/12433/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
+     "snippet": "Lewis Hamilton has revealed Ferrari face a deficit of 40 brake horsepower compared to Mercedes and Red Bull going into 2027."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Hamilton says Ferrari face 40bhp deficit heading into 2027",
+   "summary": "Lewis Hamilton has revealed that Ferrari face a 40 brake horsepower deficit compared with Mercedes and Red Bull. The comment looks ahead to the 2027 season.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "ce328fa08",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Toto Wolff tears into Cadillac owner over $3bn sale reports: 'All show, no substance'",
+     "source": "GPFans",
+     "date": "2026-11-30T21:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093609/toto-wolff-cadillac-f1-team-sale-reports-mark-walter-twg-global/",
+     "snippet": "Mercedes boss Toto Wolff has launched a scathing attack following reports that Mark Walter is looking to sell his stake in the Cadillac F1 team."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Wolff slams Cadillac owner over reported $3bn stake sale",
+   "summary": "Toto Wolff launched a scathing attack, calling it 'all show, no substance', after reports that Mark Walter is looking to sell his Cadillac F1 stake. The reports put the sale at $3bn.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cfdc0482b",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Honda left red-faced after Aston Martin suffer THIRD retirement from same F1 issue",
+     "source": "GPFans",
+     "date": "2026-11-30T20:55:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093614/honda-aston-martin-f1-retirement-qatar-grand-prix-battery-issue/",
+     "snippet": "Honda were left dealing with major embarrassment after Aston Martin were forced into an F1 retirement for the third time by a familiar problem."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Honda under fire as Aston Martin retire again from same issue",
+   "summary": "Aston Martin retired for the third time from the same familiar problem, which the report links to Honda. The report presents it as a major embarrassment for Honda.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c1a37bcb7",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Ferrari held ‘tough’ team orders talks as Russell reveals damage extent – round-up",
+     "source": "PlanetF1",
+     "date": "2026-11-30T20:08:43Z",
+     "link": "https://www.planetf1.com/news/f1-news-fia-aston-martin-punishment-lewis-hamilton-qatar-gp-changes",
+     "snippet": "Your post-Qatar Grand Prix news round-up is go, go, go!"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Post-Qatar round-up covers Ferrari team orders and Russell damage",
+   "summary": "A post-Qatar round-up gathers several updates, including Ferrari's team orders talks. It also reports how much damage Russell's car suffered.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cb8238414",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Lewis Hamilton rues familiar Ferrari flaw after nightmare Qatar qualifying",
+     "source": "PlanetF1",
+     "date": "2026-11-29T05:55:53Z",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-rues-ferrari-qatar-qualifying",
+     "snippet": "Lewis Hamilton and Ferrari had a qualifying to forget in Qatar."
+    },
+    {
+     "title": "Lewis Hamilton delivers shocking admission on Ferrari's pace at Qatar Grand Prix",
+     "source": "GPFans",
+     "date": "2026-11-29T11:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093542/lewis-hamilton-delivers-shocking-admission-ferrari-pace-qatar-grand-prix/",
+     "snippet": "A downbeat Lewis Hamilton issued a damning verdict on the pace of his Ferrari after an extremely disappointing qualifying ahead of Sunday's Qatar Grand Prix."
+    },
+    {
+     "title": "‘Year behind’ – Lewis Hamilton delivers damning Ferrari verdict after Qatar struggles",
+     "source": "PlanetF1",
+     "date": "2026-11-29T12:01:22Z",
+     "link": "https://www.planetf1.com/qatar-grand-prix/lewis-hamilton-ferrari-year-behind-rivals-qatar-qualifying",
+     "snippet": "\"But we're a year behind everybody...\""
+    },
+    {
+     "title": "Lewis Hamilton claims Ferrari is ‘a year behind everybody’ in major admission",
+     "source": "Crash.net",
+     "date": "2026-11-29T14:25:00Z",
+     "link": "https://www.crash.net/f1/news/1111435/1/lewis-hamilton-claims-ferrari-year-behind-everybody-major-admission",
+     "snippet": "Lewis Hamilton has raised concerns over Ferrari's ability to close the power unit performance gap to their Formula 1 rivals"
+    },
+    {
+     "title": "Lewis Hamilton makes most damning Ferrari admission yet",
+     "source": "GPFans",
+     "date": "2026-11-30T20:00:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093561/ferrari-one-year-behind-f1-rivals-lewis-hamilton-damning-admission-yet/",
+     "snippet": "Seven-time F1 world champion Lewis Hamilton might just have made his most damning Ferrari admission yet, claiming that the Italian team are more than one year behind their rivals when it comes to…"
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.planetf1.com/news/lewis-hamilton-rues-ferrari-qatar-qualifying",
+      "https://www.gpfans.com/en/f1-news/1093542/lewis-hamilton-delivers-shocking-admission-ferrari-pace-qatar-grand-prix/",
+      "https://www.planetf1.com/qatar-grand-prix/lewis-hamilton-ferrari-year-behind-rivals-qatar-qualifying",
+      "https://www.crash.net/f1/news/1111435/1/lewis-hamilton-claims-ferrari-year-behind-everybody-major-admission"
+     ],
+     "joined_existing": false,
+     "reason": "All report Hamilton's comments on Ferrari's pace and power unit gap after Qatar qualifying."
+    },
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.gpfans.com/en/f1-news/1093561/ferrari-one-year-behind-f1-rivals-lewis-hamilton-damning-admission-yet/"
+     ],
+     "joined_existing": true,
+     "reason": "The 'year behind' comment is the same Hamilton remark the existing card reports."
+    }
+   ],
+   "title": "Hamilton says Ferrari is a year behind rivals after Qatar",
+   "summary": "Lewis Hamilton said Ferrari are a year behind everybody after a disappointing Qatar qualifying. One report calls this his most damning Ferrari admission yet.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c73d4939a",
+   "created": "2026-11-29T22:27:36Z",
+   "stories": [
+    {
+     "title": "Oscar Piastri makes cheeky Lewis Hamilton-Nico Rosberg Mercedes jab after Qatar GP",
+     "source": "Crash.net",
+     "date": "2026-11-29T18:25:16Z",
+     "link": "https://www.crash.net/f1/news/1111543/1/oscar-piastri-makes-cheeky-lewis-hamilton-nico-rosberg-mercedes-jab-after-qatar",
+     "snippet": "Oscar Piastri poked fun at Mercedes after the Qatar Grand Prix."
+    },
+    {
+     "title": "Oscar Piastri asks Mercedes duo Rosberg-Hamilton question in cooldown room quip",
+     "source": "PlanetF1",
+     "date": "2026-11-30T19:12:17Z",
+     "link": "https://www.planetf1.com/news/oscar-piastri-hamilton-rosberg-joke-mercedes-question",
+     "snippet": "Oscar Piastri saw similarities to years gone by when a replay of Antonelli vs Russell was shown."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.planetf1.com/news/oscar-piastri-hamilton-rosberg-joke-mercedes-question"
+     ],
+     "joined_existing": true,
+     "reason": "The cooldown room quip is the same Piastri comment about Mercedes that the existing card reports."
+    }
+   ],
+   "title": "Piastri makes cheeky Hamilton-Rosberg jab at Mercedes after Qatar",
+   "summary": "Oscar Piastri poked fun at Mercedes after the Qatar Grand Prix, drawing a Hamilton-Rosberg comparison. He made the quip in the cooldown room while a replay of the Antonelli-Russell battle was shown.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
   {
    "id": "c37fdf63b",
    "created": "2026-11-30T18:57:54Z",
@@ -348,6 +711,235 @@
    "updated": "2026-11-30T18:57:54Z"
   },
   {
+   "id": "c3adc7ad1",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Everything we learned from F1's 2026 Qatar Grand Prix",
+     "source": "The Race",
+     "date": "2026-11-30T17:27:28Z",
+     "link": "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-everything-we-learned/",
+     "snippet": "Even this deep into the 2026 F1 season, the Qatar GP kept some unresolved storylines alive - and exposed what some teams desperately need to fix"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Everything we learned from the 2026 Qatar Grand Prix",
+   "summary": "The Race looks at the unresolved storylines the Qatar Grand Prix kept alive. It also highlights what some teams urgently need to fix.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c8653ad1d",
+   "created": "2026-11-29T22:27:36Z",
+   "stories": [
+    {
+     "title": "George Russell: Qatar GP debris \"unacceptable\" after costly floor damage",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T17:52:48Z",
+     "link": "https://www.motorsport.com/f1/news/george-russell-qatar-gp-debris-unacceptable-after-costly-floor-damage/10879149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Mercedes Formula 1 driver George Russell branded the debris that ruined his Qatar Grand Prix as \"pretty unacceptable\", and said that he could not believe the race was not at least neutralised with a…"
+    },
+    {
+     "title": "Debris left on track was “unacceptable” says Russell after damage ruins his race | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-11-29T17:57:24Z",
+     "link": "https://www.racefans.net/2026/11/29/debris-left-on-track-was-unacceptable-says-russell-after-damage-ruins-his-race/",
+     "snippet": "George Russell said it was \"unacceptable\" so much debris was left on-track after the start of the Qatar Grand Prix."
+    },
+    {
+     "title": "George Russell hits out at ‘unacceptable’ incident that cost him Qatar GP victory",
+     "source": "Crash.net",
+     "date": "2026-11-29T18:10:00Z",
+     "link": "https://www.crash.net/f1/news/1111541/1/george-russell-hits-out-unacceptable-incident-cost-him-qatar-gp-victory",
+     "snippet": "George Russell has questioned why a Virtual Safety Car was not deployed before he sustained damage on the second lap of the Qatar Grand Prix"
+    },
+    {
+     "title": "\"Unacceptable\" - George Russell questions lack of VSC as debris leads to Qatar F1 heartbreak",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T18:17:01Z",
+     "link": "https://www.motorsport.com/f1/news/unacceptable-george-russell-questions-lack-of-vsc-as-debris-leads-to-qatar-f1-heartbreak/10879161/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "George Russell's luckless 2026 season continued as car damage left him unable to convert his Qatar pole into a win, with world champion team-mate Kimi Antonelli collecting his 10th victory of the…"
+    },
+    {
+     "title": "George Russell rails against 'unacceptable' decision which caused Qatar disaster",
+     "source": "GPFans",
+     "date": "2026-11-29T18:27:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093573/f1-george-russell-unacceptable-decision-debris-qatar-grand-prix-damage/",
+     "snippet": "George Russell has called the circumstances leading to him losing the lead of Sunday's Qatar Grand Prix 'unacceptable', speaking after the race."
+    },
+    {
+     "title": "Toto Wolff reveals extent of George Russell's Qatar GP damage: \"Had no tools to fight back\"",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T18:17:38Z",
+     "link": "https://www.motorsport.com/f1/news/toto-wolff-reveals-extent-of-george-russells-qatar-gp-damage-had-no-tools-to-fight-back/10879164/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Mercedes Formula 1 team principal Toto Wolff has shared an insight into the extent of the damage to George Russell's machinery during the Qatar Grand Prix, explaining it could have been worth \"almost…"
+    },
+    {
+     "title": "Toto Wolff reveals full extent of George Russell’s race-wrecking damage at Qatar GP",
+     "source": "Crash.net",
+     "date": "2026-11-29T18:49:22Z",
+     "link": "https://www.crash.net/f1/news/1111545/1/toto-wolff-reveals-full-extent-george-russells-race-wrecking-damage-qatar-gp",
+     "snippet": "Toto Wolff sheds light on the damage that George Russell suffered at the Qatar Grand Prix."
+    },
+    {
+     "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T20:51:09Z",
+     "link": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position…"
+    },
+    {
+     "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
+     "source": "Autosport",
+     "date": "2026-11-29T20:49:15Z",
+     "link": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "snippet": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position…"
+    },
+    {
+     "title": "Qatar GP Analysis: Full cost of George Russell debris revealed",
+     "source": "PlanetF1",
+     "date": "2026-11-29T20:53:43Z",
+     "link": "https://www.planetf1.com/f1-data/qatar-gp-george-russell-debris-mercedes-telemetry-analysis",
+     "snippet": "Analysis has revealed exactly how wounded George Russell's Mercedes was in the Qatar GP."
+    },
+    {
+     "title": "Video: Russell shows the part of Lindblad’s wing which became stuck to his car | Brief",
+     "source": "RaceFans",
+     "date": "2026-11-29T21:59:25Z",
+     "link": "https://www.racefans.net/2026/11/29/video-russell-shows-the-part-of-lindblads-wing-which-became-stuck-to-his-car/",
+     "snippet": "Russell shows how Lindblad's wing stuck in his car"
+    },
+    {
+     "title": "Russell reacts to damage ruining Qatar GP victory chances",
+     "source": "Formula1.com",
+     "date": "2026-11-29T22:27:33Z",
+     "link": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB",
+     "snippet": "After leading in the early stages of the Qatar Grand Prix, George Russell saw his race come undone after picking up damage to his Mercedes."
+    },
+    {
+     "title": "Mercedes in ‘chainsaw’ quip over George Russell damage in Qatar GP",
+     "source": "PlanetF1",
+     "date": "2026-11-30T17:06:51Z",
+     "link": "https://www.planetf1.com/news/mercedes-reveals-george-russell-qatar-gp-damage",
+     "snippet": "George Russell was losing considerable time due to damage in the Qatar GP."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-11-29T22:27:36Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/george-russell-qatar-gp-debris-unacceptable-after-costly-floor-damage/10879149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.racefans.net/2026/11/29/debris-left-on-track-was-unacceptable-says-russell-after-damage-ruins-his-race/",
+      "https://www.crash.net/f1/news/1111541/1/george-russell-hits-out-unacceptable-incident-cost-him-qatar-gp-victory",
+      "https://www.motorsport.com/f1/news/unacceptable-george-russell-questions-lack-of-vsc-as-debris-leads-to-qatar-f1-heartbreak/10879161/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.gpfans.com/en/f1-news/1093573/f1-george-russell-unacceptable-decision-debris-qatar-grand-prix-damage/",
+      "https://www.motorsport.com/f1/news/toto-wolff-reveals-extent-of-george-russells-qatar-gp-damage-had-no-tools-to-fight-back/10879164/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.crash.net/f1/news/1111545/1/toto-wolff-reveals-full-extent-george-russells-race-wrecking-damage-qatar-gp",
+      "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "https://www.planetf1.com/f1-data/qatar-gp-george-russell-debris-mercedes-telemetry-analysis"
+     ],
+     "joined_existing": false,
+     "reason": "All these stories cover the same debris damage to George Russell's Mercedes in the Qatar Grand Prix and the reactions to it."
+    },
+    {
+     "time": "2026-11-29T22:27:36Z",
+     "added": [
+      "https://www.racefans.net/2026/11/29/video-russell-shows-the-part-of-lindblads-wing-which-became-stuck-to-his-car/",
+      "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB"
+     ],
+     "joined_existing": true,
+     "reason": "Russell's comments on debris damage and the separate video of Lindblad's wing stuck to his car concern the same damage that ended his Qatar win hopes."
+    },
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.planetf1.com/news/mercedes-reveals-george-russell-qatar-gp-damage"
+     ],
+     "joined_existing": true,
+     "reason": "The chainsaw quip is about the same Russell damage that the existing card covers."
+    }
+   ],
+   "title": "Russell calls Qatar debris 'unacceptable' after damage ruins win hopes",
+   "summary": "George Russell called the debris on track 'unacceptable' after damage ruined his Qatar Grand Prix win hopes. Mercedes made a 'chainsaw' quip about the damage that cost Russell considerable time.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c6c8fa886",
+   "created": "2026-11-28T01:02:09Z",
+   "stories": [
+    {
+     "title": "Social Media: Alonso pays tribute to retiring Moto GP champion Marquez | Brief",
+     "source": "RaceFans",
+     "date": "2026-11-27T17:59:18Z",
+     "link": "https://www.racefans.net/2026/11/27/social-media-alonso-pays-tribute-to-retiring-moto-gp-champion-marquez/",
+     "snippet": "\"I’m so lucky to have seen you race\": Alonso on Marquez quitting"
+    },
+    {
+     "title": "Fernando Alonso leads tributes after sudden Marc Marquez retirement announcement",
+     "source": "PlanetF1",
+     "date": "2026-11-28T13:52:44Z",
+     "link": "https://www.planetf1.com/news/fernando-alonso-marc-marquez-motogp-retirement",
+     "snippet": "\"It’s going to be hard for me to get used to Sundays without that.\""
+    },
+    {
+     "title": "F1 drivers pay tribute after Marc Marquez announces MotoGP retirement",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T17:14:22Z",
+     "link": "https://www.motorsport.com/f1/news/f1-drivers-pay-tribute-after-marc-marquez-announces-motogp-retirement/10879109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Eight-time MotoGP champion Marc Marquez revealed in Friday's first practice at Valencia that this weekend would be his last, five days after securing the 2026 title. Since his retirement…"
+    },
+    {
+     "title": "Fernando Alonso shares heartfelt tribute after Marc Marquez’s surprise retirement",
+     "source": "Crash.net",
+     "date": "2026-11-27T16:03:12Z",
+     "link": "https://www.crash.net/f1/news/1111079/1/fernando-alonso-shares-heartfelt-tribute-after-marc-marquezs-surprise-retirement",
+     "snippet": "Fernando Alonso has shared an emotional tribute to Marc Marquez following his shock MotoGP retirement."
+    },
+    {
+     "title": "Fernando Alonso admits AI doubts after retirement bombshell: 'I was shocked'",
+     "source": "GPFans",
+     "date": "2026-11-30T16:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093560/fernando-alonso-marc-marquez-retirement-ai-announcement-shock-motogp/",
+     "snippet": "Fernando Alonso has admitted that he was shocked by Marc Marquez announcing his retirement from MotoGP this weekend, even wondering at first if the announcement was AI-generated."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-11-30T05:59:32Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/f1-drivers-pay-tribute-after-marc-marquez-announces-motogp-retirement/10879109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+     ],
+     "joined_existing": true,
+     "reason": "Both report tributes to the same Marc Marquez retirement announcement."
+    },
+    {
+     "time": "2026-11-30T18:57:54Z",
+     "added": [
+      "https://www.crash.net/f1/news/1111079/1/fernando-alonso-shares-heartfelt-tribute-after-marc-marquezs-surprise-retirement"
+     ],
+     "joined_existing": true,
+     "reason": "Alonso's tribute to Marquez is another reaction to the same MotoGP retirement announcement."
+    },
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.gpfans.com/en/f1-news/1093560/fernando-alonso-marc-marquez-retirement-ai-announcement-shock-motogp/"
+     ],
+     "joined_existing": true,
+     "reason": "The Alonso story is about his reaction to the same Marquez retirement announcement covered by the existing tribute card."
+    }
+   ],
+   "title": "F1 figures pay tribute after Marc Marquez announces MotoGP retirement",
+   "summary": "Drivers including Fernando Alonso have paid tribute to Marc Marquez after his surprise MotoGP retirement. Alonso said he was shocked and at first wondered whether the announcement was AI-generated.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
    "id": "c6e6a22e0",
    "created": "2026-11-30T05:59:32Z",
    "stories": [
@@ -481,6 +1073,13 @@
      "date": "2026-11-29T23:03:49Z",
      "link": "https://www.espn.com/f1/story/_/id/50603982/kimi-antonelli-george-russell-mercedes-qatar-grand-prix-formula-1",
      "snippet": "George Russell's misery continued as a block of polystyrene stuck under his Mercedes handed victory at the Qatar Grand Prix to world champion Kimi Antonelli."
+    },
+    {
+     "title": "F1 Qatar Grand Prix as it happened",
+     "source": "Crash.net",
+     "date": "2026-11-29T15:00:00Z",
+     "link": "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole",
+     "snippet": "Follow all the action from the 2026 F1 Qatar Grand Prix."
     }
    ],
    "merge_reasons": [
@@ -513,13 +1112,21 @@
      ],
      "joined_existing": true,
      "reason": "All of these report the same Qatar Grand Prix race result and the same debris-damage story for Russell."
+    },
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole"
+     ],
+     "joined_existing": true,
+     "reason": "The live race coverage reports the same Qatar Grand Prix result."
     }
    ],
    "title": "Antonelli wins Qatar GP after debris damage hits Russell's Mercedes",
-   "summary": "Kimi Antonelli won the Qatar Grand Prix, his 10th victory of the 2026 season, ahead of Mercedes team-mate George Russell, whose car was damaged by debris. Oscar Piastri completed the podium for McLaren, according to the FIA report.",
+   "summary": "Kimi Antonelli won the Qatar Grand Prix, his 10th win of 2026, after debris damaged George Russell's Mercedes. Live coverage followed the race as Antonelli led Russell home.",
    "disagreement": "",
    "label": "Confirmed",
-   "updated": "2026-11-30T05:59:32Z"
+   "updated": "2026-12-01T09:14:19Z"
   },
   {
    "id": "c49ffb045",
@@ -539,129 +1146,6 @@
    "disagreement": "",
    "label": "Opinion",
    "updated": "2026-11-30T05:59:32Z"
-  },
-  {
-   "id": "c8653ad1d",
-   "created": "2026-11-29T22:27:36Z",
-   "stories": [
-    {
-     "title": "George Russell: Qatar GP debris \"unacceptable\" after costly floor damage",
-     "source": "Motorsport.com",
-     "date": "2026-11-29T17:52:48Z",
-     "link": "https://www.motorsport.com/f1/news/george-russell-qatar-gp-debris-unacceptable-after-costly-floor-damage/10879149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Mercedes Formula 1 driver George Russell branded the debris that ruined his Qatar Grand Prix as \"pretty unacceptable\", and said that he could not believe the race was not at least neutralised with a…"
-    },
-    {
-     "title": "Debris left on track was “unacceptable” says Russell after damage ruins his race | Formula 1",
-     "source": "RaceFans",
-     "date": "2026-11-29T17:57:24Z",
-     "link": "https://www.racefans.net/2026/11/29/debris-left-on-track-was-unacceptable-says-russell-after-damage-ruins-his-race/",
-     "snippet": "George Russell said it was \"unacceptable\" so much debris was left on-track after the start of the Qatar Grand Prix."
-    },
-    {
-     "title": "George Russell hits out at ‘unacceptable’ incident that cost him Qatar GP victory",
-     "source": "Crash.net",
-     "date": "2026-11-29T18:10:00Z",
-     "link": "https://www.crash.net/f1/news/1111541/1/george-russell-hits-out-unacceptable-incident-cost-him-qatar-gp-victory",
-     "snippet": "George Russell has questioned why a Virtual Safety Car was not deployed before he sustained damage on the second lap of the Qatar Grand Prix"
-    },
-    {
-     "title": "\"Unacceptable\" - George Russell questions lack of VSC as debris leads to Qatar F1 heartbreak",
-     "source": "Motorsport.com",
-     "date": "2026-11-29T18:17:01Z",
-     "link": "https://www.motorsport.com/f1/news/unacceptable-george-russell-questions-lack-of-vsc-as-debris-leads-to-qatar-f1-heartbreak/10879161/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "George Russell's luckless 2026 season continued as car damage left him unable to convert his Qatar pole into a win, with world champion team-mate Kimi Antonelli collecting his 10th victory of the…"
-    },
-    {
-     "title": "George Russell rails against 'unacceptable' decision which caused Qatar disaster",
-     "source": "GPFans",
-     "date": "2026-11-29T18:27:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093573/f1-george-russell-unacceptable-decision-debris-qatar-grand-prix-damage/",
-     "snippet": "George Russell has called the circumstances leading to him losing the lead of Sunday's Qatar Grand Prix 'unacceptable', speaking after the race."
-    },
-    {
-     "title": "Toto Wolff reveals extent of George Russell's Qatar GP damage: \"Had no tools to fight back\"",
-     "source": "Motorsport.com",
-     "date": "2026-11-29T18:17:38Z",
-     "link": "https://www.motorsport.com/f1/news/toto-wolff-reveals-extent-of-george-russells-qatar-gp-damage-had-no-tools-to-fight-back/10879164/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Mercedes Formula 1 team principal Toto Wolff has shared an insight into the extent of the damage to George Russell's machinery during the Qatar Grand Prix, explaining it could have been worth \"almost…"
-    },
-    {
-     "title": "Toto Wolff reveals full extent of George Russell’s race-wrecking damage at Qatar GP",
-     "source": "Crash.net",
-     "date": "2026-11-29T18:49:22Z",
-     "link": "https://www.crash.net/f1/news/1111545/1/toto-wolff-reveals-full-extent-george-russells-race-wrecking-damage-qatar-gp",
-     "snippet": "Toto Wolff sheds light on the damage that George Russell suffered at the Qatar Grand Prix."
-    },
-    {
-     "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
-     "source": "Motorsport.com",
-     "date": "2026-11-29T20:51:09Z",
-     "link": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position…"
-    },
-    {
-     "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
-     "source": "Autosport",
-     "date": "2026-11-29T20:49:15Z",
-     "link": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "snippet": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position…"
-    },
-    {
-     "title": "Qatar GP Analysis: Full cost of George Russell debris revealed",
-     "source": "PlanetF1",
-     "date": "2026-11-29T20:53:43Z",
-     "link": "https://www.planetf1.com/f1-data/qatar-gp-george-russell-debris-mercedes-telemetry-analysis",
-     "snippet": "Analysis has revealed exactly how wounded George Russell's Mercedes was in the Qatar GP."
-    },
-    {
-     "title": "Video: Russell shows the part of Lindblad’s wing which became stuck to his car | Brief",
-     "source": "RaceFans",
-     "date": "2026-11-29T21:59:25Z",
-     "link": "https://www.racefans.net/2026/11/29/video-russell-shows-the-part-of-lindblads-wing-which-became-stuck-to-his-car/",
-     "snippet": "Russell shows how Lindblad's wing stuck in his car"
-    },
-    {
-     "title": "Russell reacts to damage ruining Qatar GP victory chances",
-     "source": "Formula1.com",
-     "date": "2026-11-29T22:27:33Z",
-     "link": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB",
-     "snippet": "After leading in the early stages of the Qatar Grand Prix, George Russell saw his race come undone after picking up damage to his Mercedes."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-29T22:27:36Z",
-     "added": [
-      "https://www.motorsport.com/f1/news/george-russell-qatar-gp-debris-unacceptable-after-costly-floor-damage/10879149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.racefans.net/2026/11/29/debris-left-on-track-was-unacceptable-says-russell-after-damage-ruins-his-race/",
-      "https://www.crash.net/f1/news/1111541/1/george-russell-hits-out-unacceptable-incident-cost-him-qatar-gp-victory",
-      "https://www.motorsport.com/f1/news/unacceptable-george-russell-questions-lack-of-vsc-as-debris-leads-to-qatar-f1-heartbreak/10879161/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.gpfans.com/en/f1-news/1093573/f1-george-russell-unacceptable-decision-debris-qatar-grand-prix-damage/",
-      "https://www.motorsport.com/f1/news/toto-wolff-reveals-extent-of-george-russells-qatar-gp-damage-had-no-tools-to-fight-back/10879164/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.crash.net/f1/news/1111545/1/toto-wolff-reveals-full-extent-george-russells-race-wrecking-damage-qatar-gp",
-      "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "https://www.planetf1.com/f1-data/qatar-gp-george-russell-debris-mercedes-telemetry-analysis"
-     ],
-     "joined_existing": false,
-     "reason": "All these stories cover the same debris damage to George Russell's Mercedes in the Qatar Grand Prix and the reactions to it."
-    },
-    {
-     "time": "2026-11-29T22:27:36Z",
-     "added": [
-      "https://www.racefans.net/2026/11/29/video-russell-shows-the-part-of-lindblads-wing-which-became-stuck-to-his-car/",
-      "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB"
-     ],
-     "joined_existing": true,
-     "reason": "Russell's comments on debris damage and the separate video of Lindblad's wing stuck to his car concern the same damage that ended his Qatar win hopes."
-    }
-   ],
-   "title": "Russell calls Qatar debris 'unacceptable' after damage ruins win hopes",
-   "summary": "George Russell said the debris left on track was unacceptable and questioned why a Virtual Safety Car was not deployed before his car was damaged on lap two. A video shows part of Arvid Lindblad's wing stuck to his Mercedes, the debris behind the damage.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-29T22:27:36Z"
   },
   {
    "id": "ca41af64e",
@@ -1287,25 +1771,6 @@
    "updated": "2026-11-29T22:27:36Z"
   },
   {
-   "id": "c34390d3c",
-   "created": "2026-11-29T22:27:36Z",
-   "stories": [
-    {
-     "title": "Wolff explains why he told Russell and Antonelli to stop racing each other | Formula 1",
-     "source": "RaceFans",
-     "date": "2026-11-29T19:04:33Z",
-     "link": "https://www.racefans.net/2026/11/29/wolff-explains-why-he-told-russell-and-antonelli-to-stop-racing-each-other/",
-     "snippet": "Mercedes team principal Toto Wolff said the scrap between his drivers was too much for his \"wellbeing\"."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Wolff told Russell and Antonelli to stop racing each other",
-   "summary": "Toto Wolff said the scrap between his drivers was too much for his wellbeing. He explained why he asked them to stop racing each other.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-29T22:27:36Z"
-  },
-  {
    "id": "c5bca3d3d",
    "created": "2026-11-29T22:27:36Z",
    "stories": [
@@ -1358,25 +1823,6 @@
    "merge_reasons": [],
    "title": "Post-race press conference transcript from the Qatar Grand Prix",
    "summary": "The FIA published the transcript of the post-race press conference after the Qatar Grand Prix. Antonelli, Russell and Piastri were the top three drivers in the session.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-29T22:27:36Z"
-  },
-  {
-   "id": "c73d4939a",
-   "created": "2026-11-29T22:27:36Z",
-   "stories": [
-    {
-     "title": "Oscar Piastri makes cheeky Lewis Hamilton-Nico Rosberg Mercedes jab after Qatar GP",
-     "source": "Crash.net",
-     "date": "2026-11-29T18:25:16Z",
-     "link": "https://www.crash.net/f1/news/1111543/1/oscar-piastri-makes-cheeky-lewis-hamilton-nico-rosberg-mercedes-jab-after-qatar",
-     "snippet": "Oscar Piastri poked fun at Mercedes after the Qatar Grand Prix."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Piastri makes cheeky Hamilton-Rosberg jab at Mercedes after Qatar",
-   "summary": "Oscar Piastri poked fun at Mercedes after the Qatar Grand Prix. The jab referred to Lewis Hamilton and Nico Rosberg.",
    "disagreement": "",
    "label": "Reported",
    "updated": "2026-11-29T22:27:36Z"
@@ -1442,6 +1888,13 @@
      "date": "2026-11-27T08:50:00Z",
      "link": "https://www.gpfans.com/en/f1-news/1093394/f1-practice-today-2026-qatar-grand-prix-schedule-start-times-and-tv-channel/",
      "snippet": "F1 gets back to 'normal' after a wild weekend in Las Vegas with the schedule once again beginning on a Friday for the 2026 Qatar Grand Prix."
+    },
+    {
+     "title": "F1 Race Today: 2026 Qatar Grand Prix start time and TV channel",
+     "source": "GPFans",
+     "date": "2026-11-29T08:59:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093531/f1-race-today-2026-qatar-grand-prix-start-time-tv-channel/",
+     "snippet": "The penultimate F1 race of the 2026 season is upon us, as the teams and drivers prepare for Sunday's Qatar Grand Prix."
     }
    ],
    "merge_reasons": [
@@ -1452,13 +1905,21 @@
      ],
      "joined_existing": true,
      "reason": "Both stories give the start times and viewing details for the 2026 Qatar Grand Prix."
+    },
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.gpfans.com/en/f1-news/1093531/f1-race-today-2026-qatar-grand-prix-start-time-tv-channel/"
+     ],
+     "joined_existing": true,
+     "reason": "The preview covers the same Qatar schedule and broadcast information as the existing card."
     }
    ],
    "title": "Qatar Grand Prix 2026 start times, schedule and TV channels",
-   "summary": "The 2026 Qatar Grand Prix weekend returns to a Friday schedule after the Las Vegas event. GPFans lists start times and the TV channel for the weekend.",
+   "summary": "Previews set out the start time, schedule and TV channels for the penultimate race of the 2026 season. The Qatar Grand Prix is the second leg of the final triple header.",
    "disagreement": "",
    "label": "Opinion",
-   "updated": "2026-11-30T18:57:54Z"
+   "updated": "2026-12-01T09:14:19Z"
   },
   {
    "id": "c28c4624a",
@@ -1516,63 +1977,6 @@
    "disagreement": "",
    "label": "Opinion",
    "updated": "2026-11-30T05:59:32Z"
-  },
-  {
-   "id": "c6c8fa886",
-   "created": "2026-11-28T01:02:09Z",
-   "stories": [
-    {
-     "title": "Social Media: Alonso pays tribute to retiring Moto GP champion Marquez | Brief",
-     "source": "RaceFans",
-     "date": "2026-11-27T17:59:18Z",
-     "link": "https://www.racefans.net/2026/11/27/social-media-alonso-pays-tribute-to-retiring-moto-gp-champion-marquez/",
-     "snippet": "\"I’m so lucky to have seen you race\": Alonso on Marquez quitting"
-    },
-    {
-     "title": "Fernando Alonso leads tributes after sudden Marc Marquez retirement announcement",
-     "source": "PlanetF1",
-     "date": "2026-11-28T13:52:44Z",
-     "link": "https://www.planetf1.com/news/fernando-alonso-marc-marquez-motogp-retirement",
-     "snippet": "\"It’s going to be hard for me to get used to Sundays without that.\""
-    },
-    {
-     "title": "F1 drivers pay tribute after Marc Marquez announces MotoGP retirement",
-     "source": "Motorsport.com",
-     "date": "2026-11-29T17:14:22Z",
-     "link": "https://www.motorsport.com/f1/news/f1-drivers-pay-tribute-after-marc-marquez-announces-motogp-retirement/10879109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Eight-time MotoGP champion Marc Marquez revealed in Friday's first practice at Valencia that this weekend would be his last, five days after securing the 2026 title. Since his retirement…"
-    },
-    {
-     "title": "Fernando Alonso shares heartfelt tribute after Marc Marquez’s surprise retirement",
-     "source": "Crash.net",
-     "date": "2026-11-27T16:03:12Z",
-     "link": "https://www.crash.net/f1/news/1111079/1/fernando-alonso-shares-heartfelt-tribute-after-marc-marquezs-surprise-retirement",
-     "snippet": "Fernando Alonso has shared an emotional tribute to Marc Marquez following his shock MotoGP retirement."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-30T05:59:32Z",
-     "added": [
-      "https://www.motorsport.com/f1/news/f1-drivers-pay-tribute-after-marc-marquez-announces-motogp-retirement/10879109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-     ],
-     "joined_existing": true,
-     "reason": "Both report tributes to the same Marc Marquez retirement announcement."
-    },
-    {
-     "time": "2026-11-30T18:57:54Z",
-     "added": [
-      "https://www.crash.net/f1/news/1111079/1/fernando-alonso-shares-heartfelt-tribute-after-marc-marquezs-surprise-retirement"
-     ],
-     "joined_existing": true,
-     "reason": "Alonso's tribute to Marquez is another reaction to the same MotoGP retirement announcement."
-    }
-   ],
-   "title": "F1 figures pay tribute after Marc Marquez announces MotoGP retirement",
-   "summary": "Several F1 figures, including Fernando Alonso, have paid tribute after Marc Marquez announced his MotoGP retirement. Marquez revealed the decision in Friday's first practice at Valencia, five days after securing his 2026 title.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-30T18:57:54Z"
   },
   {
    "id": "c81e9ddaa",
@@ -1644,6 +2048,736 @@
    "updated": "2026-11-30T05:59:32Z"
   },
   {
+   "id": "ca59d3b76",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Oliver Bearman feels \"stupid\" for celebrating 11th in F1 Qatar GP qualifying",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T13:18:40Z",
+     "link": "https://www.motorsport.com/f1/news/oliver-bearman-feels-stupid-for-celebrating-11th-in-f1-qatar-gp-qualifying/10878999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Haas Formula 1 driver Oliver Bearman felt “stupid” for how he celebrated qualifying 11th at the Qatar Grand Prix - even though he reckons it was the “perfect lap”. The 21-year-old achieved his fourth…"
+    },
+    {
+     "title": "Bearman surprises Haas with 'perfect lap' to earn P11 in Qatar",
+     "source": "Formula1.com",
+     "date": "2026-11-29T14:59:32Z",
+     "link": "https://www.formula1.com/en/latest/article/i-pushed-it-to-the-absolute-limit-bearman-surprises-haas-with-perfect-lap-to-earn-p11-in-qatar.7mrKzD3EqU8aIASAyKYfWM",
+     "snippet": "Haas' Ollie Bearman executed a superb lap to qualify P11 for the Qatar Grand Prix."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/oliver-bearman-feels-stupid-for-celebrating-11th-in-f1-qatar-gp-qualifying/10878999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.formula1.com/en/latest/article/i-pushed-it-to-the-absolute-limit-bearman-surprises-haas-with-perfect-lap-to-earn-p11-in-qatar.7mrKzD3EqU8aIASAyKYfWM"
+     ],
+     "joined_existing": false,
+     "reason": "Both cover Bearman's 11th place in Qatar qualifying and his description of the lap."
+    }
+   ],
+   "title": "Bearman calls his P11 qualifying lap his perfect lap",
+   "summary": "Oliver Bearman qualified 11th for Haas at the Qatar Grand Prix. He said he felt stupid for celebrating the result, though he considered it a perfect lap.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cca1e1094",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Our final Qatar Grand Prix betting predictions",
+     "source": "Formula1.com",
+     "date": "2026-11-29T14:59:32Z",
+     "link": "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6",
+     "snippet": "Our expert betting writers bring you their final predictions and latest odds before the Qatar Grand Prix."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Final betting predictions and odds for Qatar Grand Prix",
+   "summary": "Formula1.com's betting writers give their final predictions and latest odds before the Qatar Grand Prix. The piece is aimed at readers planning their bets.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cc54874ec",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Our Qatar GP Bet Builder as Russell starts on pole",
+     "source": "Formula1.com",
+     "date": "2026-11-29T14:59:32Z",
+     "link": "https://www.formula1.com/en/latest/article/our-qatar-grand-prix-bet-builder-selections-after-george-russell-claims-pole-position.7wzHjoOmW9wT3vmNIKMDd8",
+     "snippet": "We have picked a five-leg Bet Builder for Qatar, including podium and top-six finish selections."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Five-leg Qatar Bet Builder with Russell starting on pole",
+   "summary": "Formula1.com has picked a five-leg Bet Builder for Qatar, including podium and top-six selections. The picks are made with Russell starting from pole.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "ca3b0fd07",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "'I teared up' - F1 drivers react to Marquez retirement bombshell",
+     "source": "The Race",
+     "date": "2026-11-29T09:05:00Z",
+     "link": "https://www.the-race.com/formula-1/i-teared-up-f1-drivers-react-marc-marquez-retirement/",
+     "snippet": "Max Verstappen and other F1 drivers paid tribute to retiring MotoGP rider Marc Marquez"
+    },
+    {
+     "title": "F1 drivers pay tribute to Marc Marquez: “The best athlete there is”",
+     "source": "Crash.net",
+     "date": "2026-11-29T14:42:56Z",
+     "link": "https://www.crash.net/f1/news/1111436/1/f1-drivers-pay-tribute-marc-marquez-best-athlete-there",
+     "snippet": "F1 drivers honour Marc Marquez after the legendary rider bows out of MotoGP."
+    },
+    {
+     "title": "A shocked Fernando Alonso assumed Marc Marquez retirement news was fake",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T14:43:02Z",
+     "link": "https://www.motorsport.com/f1/news/a-shocked-fernando-alonso-assumed-marc-marquez-retirement-news-was-fake/10879016/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Formula 1 world champion Fernando Alonso was so surprised by Marc Marquez’s sudden MotoGP retirement that he assumed it was fake - thanks to Artificial Intelligence. Marquez made the shock…"
+    },
+    {
+     "title": "F1 drivers pay tribute to retiring MotoGP legend Marquez",
+     "source": "Formula1.com",
+     "date": "2026-11-29T14:59:32Z",
+     "link": "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm",
+     "snippet": "Drivers have paid tribute to legendary motorcycle racer Marc Marquez, who recently announced his retirement after winning a record-equalling eighth MotoGP title."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.the-race.com/formula-1/i-teared-up-f1-drivers-react-marc-marquez-retirement/",
+      "https://www.crash.net/f1/news/1111436/1/f1-drivers-pay-tribute-marc-marquez-best-athlete-there",
+      "https://www.motorsport.com/f1/news/a-shocked-fernando-alonso-assumed-marc-marquez-retirement-news-was-fake/10879016/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm"
+     ],
+     "joined_existing": false,
+     "reason": "All report F1 drivers' reactions to Marc Marquez's MotoGP retirement announcement."
+    }
+   ],
+   "title": "F1 drivers pay tribute as Marc Marquez announces MotoGP retirement",
+   "summary": "F1 drivers including Max Verstappen and Fernando Alonso have paid tribute to Marc Marquez after his MotoGP retirement. Alonso admitted he initially assumed the news was fake.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "ca116265c",
+   "created": "2026-12-01T09:14:19Z",
+   "updated": "2026-12-01T09:14:19Z",
+   "title": "Gasly identifies where Alpine are lacking in Qatar",
+   "summary": "Pierre Gasly and Franco Colapinto reflected on a challenging Qualifying for the Qatar Grand Prix as Alpine struggled to replicate their impressive Las Vegas form.",
+   "disagreement": "",
+   "stories": [
+    {
+     "title": "Gasly identifies where Alpine are lacking in Qatar",
+     "source": "Formula1.com",
+     "date": "2026-11-29T14:59:32Z",
+     "link": "https://www.formula1.com/en/latest/article/gasly-identifies-where-alpine-are-lacking-in-qatar-as-he-reflects-on-challenging-weekend-so-far.3JndYziyDQgtdw8jVuBVqA",
+     "snippet": "Pierre Gasly and Franco Colapinto reflected on a challenging Qualifying for the Qatar Grand Prix as Alpine struggled to replicate their impressive Las Vegas form."
+    }
+   ],
+   "merge_reasons": [],
+   "ai_written": false,
+   "label": "Reported"
+  },
+  {
+   "id": "caf3e732f",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "“Substantially quicker” turn 12 approach causing “immense” tyre wear – Russell | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-11-28T21:39:52Z",
+     "link": "https://www.racefans.net/2026/11/28/substantially-quicker-turn-12-approach-causing-immense-tyre-wear-russell/",
+     "snippet": "Pirelli confirmed tyre wear is higher than expected at Losail but is not revising its maximum stint length of 27 laps."
+    },
+    {
+     "title": "Calls to shorten Qatar GP stint-length limits resisted",
+     "source": "The Race",
+     "date": "2026-11-29T11:09:47Z",
+     "link": "https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate/",
+     "snippet": "Pirelli is standing firm with its Qatar GP maximum stint length despite concerns from F1 teams that the 27-lap limit may be a step too far"
+    },
+    {
+     "title": "McLaren requests \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T11:26:12Z",
+     "link": "https://www.motorsport.com/f1/news/mclaren-pushes-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878970/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drivers are restricted…"
+    },
+    {
+     "title": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
+     "source": "Autosport",
+     "date": "2026-11-29T11:29:29Z",
+     "link": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "snippet": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drivers are restricted…"
+    },
+    {
+     "title": "Pirelli announce major Qatar Grand Prix decision after team concerns",
+     "source": "GPFans",
+     "date": "2026-11-29T14:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093557/f1-qatar-grand-prix-pirelli-stint-length-decision-team-concerns/",
+     "snippet": "Pirelli and Formula 1 have made a final decision regarding the maximum tyre stint length for the Qatar Grand Prix. The 27-lap limit at the Lusail International Circuit will remain unchanged."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.racefans.net/2026/11/28/substantially-quicker-turn-12-approach-causing-immense-tyre-wear-russell/",
+      "https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate/",
+      "https://www.motorsport.com/f1/news/mclaren-pushes-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878970/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "https://www.gpfans.com/en/f1-news/1093557/f1-qatar-grand-prix-pirelli-stint-length-decision-team-concerns/"
+     ],
+     "joined_existing": false,
+     "reason": "All cover Pirelli's decision to keep the 27-lap Qatar stint limit and the reaction to it."
+    }
+   ],
+   "title": "Pirelli keeps 27-lap stint limit for Qatar Grand Prix",
+   "summary": "Pirelli confirmed it will not lower the maximum stint length at Losail despite higher-than-expected tyre wear. McLaren's Andrea Stella asked for clear guidance, and Russell pointed to the turn 12 approach as a cause of the wear.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c8dd8c5b2",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Max Verstappen in FIA stewards admission after Lewis Hamilton frustration",
+     "source": "PlanetF1",
+     "date": "2026-11-29T14:20:24Z",
+     "link": "https://www.planetf1.com/news/max-verstappen-fia-stewards-2026-qatar-grand-prix-meeting",
+     "snippet": "Max Verstappen sees progress, but..."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Verstappen sees progress from FIA stewards after Hamilton clash",
+   "summary": "Max Verstappen said he sees progress from the FIA stewards, but added a caveat. His comments follow Lewis Hamilton's frustration.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cd1794e3c",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Video: Ben Sulayem asks drivers if Qatar is more dangerous than other F1 venues | Brief",
+     "source": "RaceFans",
+     "date": "2026-11-28T20:27:57Z",
+     "link": "https://www.racefans.net/2026/11/28/video-ben-sulayem-asks-drivers-if-qatar-is-more-dangerous-than-other-f1-venues/",
+     "snippet": "Qatar 'more dangerous than Mexico?' Ben Sulayem asks drivers"
+    },
+    {
+     "title": "FIA president comes in for heavy criticism after controversial comment on Mexico and Brazil",
+     "source": "GPFans",
+     "date": "2026-11-29T14:15:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093547/fia-president-mohammed-ben-sulayem-criticism-mexico-brazil-qatar-gp-comment-controversial/",
+     "snippet": "FIA president Mohammed Ben Sulaymen has come under heavy criticism after making a controversial comment regarding Mexico and Brazil at the Qatar Grand Prix."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.racefans.net/2026/11/28/video-ben-sulayem-asks-drivers-if-qatar-is-more-dangerous-than-other-f1-venues/",
+      "https://www.gpfans.com/en/f1-news/1093547/fia-president-mohammed-ben-sulayem-criticism-mexico-brazil-qatar-gp-comment-controversial/"
+     ],
+     "joined_existing": false,
+     "reason": "Both report the same comment by Ben Sulayem about Qatar and Mexico."
+    }
+   ],
+   "title": "Ben Sulayem's Qatar danger comparison with Mexico draws criticism",
+   "summary": "FIA president Mohammed Ben Sulayem asked drivers whether Qatar is more dangerous than Mexico. His comment has since drawn heavy criticism.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c4193c70d",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Max Verstappen expects \"tyres with no rubber left\" in Qatar, despite Pirelli simulations",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T14:08:47Z",
+     "link": "https://www.motorsport.com/f1/news/max-verstappen-expects-tyres-with-no-rubber-left-in-qatar-despite-pirelli-simulations/10879025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "As is the case every year, the extremely high tyre wear in Qatar is once again a major talking point in the Formula 1 paddock. Pirelli has again imposed a maximum stint length, with the limit set at…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Verstappen expects tyres with no rubber left in Qatar",
+   "summary": "Max Verstappen expects extremely high tyre wear at Qatar, despite Pirelli's simulations. He said he expects tyres to have no rubber left.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cbb01268a",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "2026 Qatar Grand Prix grid | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-11-28T19:02:19Z",
+     "link": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
+     "snippet": "George Russell has taken provisional pole position for the Qatar Grand Prix for Mercedes ahead of Andrea Kimi Antonelli and Lando Norris."
+    },
+    {
+     "title": "Russell beats frustrated Antonelli for pole as Mercedes dominate Losail qualifying | 2026 Qatar Grand Prix qualifying report",
+     "source": "RaceFans",
+     "date": "2026-11-28T19:11:19Z",
+     "link": "https://www.racefans.net/2026/11/28/russell-beats-frustrated-antonelli-for-pole-as-mercedes-dominate-losail-qualifying/",
+     "snippet": "George Russell claimed pole position for the sixth time this year but his team mate was unhappy with Mercedes' qualifying strategy."
+    },
+    {
+     "title": "Russell beats Merc teammate and new world champion Antonelli to Qatar GP pole",
+     "source": "ESPN",
+     "date": "2026-11-28T22:39:47Z",
+     "link": "https://www.espn.com/f1/story/_/id/50603973/george-russell-qualifying-qatar-grand-prix-formula-1",
+     "snippet": "George Russell took an imperious pole position for Mercedes at the Qatar Grand Prix after topping all three qualifying sessions."
+    },
+    {
+     "title": "Amended F1 2026 Qatar Grand Prix starting grid with all late FIA penalties applied",
+     "source": "GPFans",
+     "date": "2026-11-29T07:29:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093533/f1-2026-qatar-grand-prix-starting-grid-all-fia-penalties-applied/",
+     "snippet": "The FIA have confirmed the final starting grid for Sunday's Qatar Grand Prix after a fascinating qualifying session."
+    },
+    {
+     "title": "2026 F1 Qatar Grand Prix starting grid",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T07:30:27Z",
+     "link": "https://www.motorsport.com/f1/news/2026-f1-qatar-grand-prix-starting-grid/10878891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "1 George Russell(Mercedes) 2 Kimi Antonelli(Mercedes) 3 Lando Norris(McLaren) 4 Oscar ... Keep reading"
+    },
+    {
+     "title": "Qatar GP: Russell heads Antonelli on front row with Mercedes rivals in behind LIVE!",
+     "source": "Sky Sports",
+     "date": "2026-11-29T14:00:00Z",
+     "link": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
+     "snippet": ""
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
+      "https://www.racefans.net/2026/11/28/russell-beats-frustrated-antonelli-for-pole-as-mercedes-dominate-losail-qualifying/",
+      "https://www.espn.com/f1/story/_/id/50603973/george-russell-qualifying-qatar-grand-prix-formula-1",
+      "https://www.gpfans.com/en/f1-news/1093533/f1-2026-qatar-grand-prix-starting-grid-all-fia-penalties-applied/",
+      "https://www.motorsport.com/f1/news/2026-f1-qatar-grand-prix-starting-grid/10878891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha"
+     ],
+     "joined_existing": false,
+     "reason": "All report Russell's Qatar pole position and the resulting starting grid."
+    }
+   ],
+   "title": "Russell takes Qatar GP pole ahead of Antonelli and Norris",
+   "summary": "George Russell claimed pole for Mercedes, ahead of team-mate Kimi Antonelli and Lando Norris. The FIA then confirmed the final starting grid with all late penalties applied.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cb7183c78",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "George Russell: I need to convert Qatar GP pole into win after “pretty rubbish” performances",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T10:48:42Z",
+     "link": "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "George Russell admits he needs to turn his Qatar Grand Prix pole position into victory to build momentum, after some “pretty rubbish” race performances at the end of this Formula 1 season. The…"
+    },
+    {
+     "title": "George Russell determined to end ‘pretty rubbish’ run after Qatar GP pole",
+     "source": "Crash.net",
+     "date": "2026-11-29T13:40:00Z",
+     "link": "https://www.crash.net/f1/news/1111420/1/george-russell-determined-end-pretty-rubbish-run-after-qatar-gp-pole",
+     "snippet": "George Russell is looking to reverse his recent Sunday struggles after claiming pole position at the Qatar Grand Prix"
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.crash.net/f1/news/1111420/1/george-russell-determined-end-pretty-rubbish-run-after-qatar-gp-pole"
+     ],
+     "joined_existing": false,
+     "reason": "Both report Russell's comments about converting his Qatar pole into a win."
+    }
+   ],
+   "title": "Russell says he must turn Qatar pole into a win",
+   "summary": "George Russell said he needs to convert his Qatar pole position into a victory after some \"pretty rubbish\" recent race performances. He is determined to end that run.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c34a2fc70",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Ferrari legend calls for Fred Vasseur replacement in brutal Charles Leclerc verdict",
+     "source": "GPFans",
+     "date": "2026-11-29T13:03:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093496/ferrari-arturo-merzario-fred-vasseur-replacement-brutal-charles-leclerc-verdict/",
+     "snippet": "Former Ferrari F1 driver and sports car legend Arturo Merzario has called for a change of leadership at Maranello, arguing that Fred Vasseur is not the man to take the Scuderia forward."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Merzario calls for Vasseur to be replaced at Ferrari",
+   "summary": "Former Ferrari driver Arturo Merzario has called for a change of leadership at Maranello. He argued that Fred Vasseur is not the right man to take the team forward.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cd880a0a3",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Max Verstappen reveals silver lining to huge Red Bull deficit in Qatar",
+     "source": "PlanetF1",
+     "date": "2026-11-29T11:39:31Z",
+     "link": "https://www.planetf1.com/news/max-verstappen-qatar-gp-qualifying-silver-lining",
+     "snippet": "Max Verstappen has taken some solace from Red Bull's deficit in Qatar."
+    },
+    {
+     "title": "Why Max Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
+     "source": "Motorsport.com",
+     "date": "2026-11-29T12:33:35Z",
+     "link": "https://www.motorsport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10878994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored…"
+    },
+    {
+     "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
+     "source": "Autosport",
+     "date": "2026-11-29T12:35:32Z",
+     "link": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "snippet": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored…"
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.planetf1.com/news/max-verstappen-qatar-gp-qualifying-silver-lining",
+      "https://www.motorsport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10878994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+     ],
+     "joined_existing": false,
+     "reason": "All report Verstappen's comments on Red Bull's Qatar deficit and why he sees it as positive."
+    }
+   ],
+   "title": "Verstappen sees positives in Red Bull's Qatar reality check",
+   "summary": "Max Verstappen took some solace from Red Bull's deficit in Qatar. He said the reality check is positive for the team after an upward trend in recent weekends.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c81d217f2",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "‘Mercedes sent a message to the paddock’ with Qatar front row lock-out",
+     "source": "PlanetF1",
+     "date": "2026-11-29T11:03:44Z",
+     "link": "https://www.planetf1.com/news/mclaren-mercedes-qatar-pace-f1-rivals",
+     "snippet": "Camaras at the ready to capture the Mercedes W17's secrets..."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Mercedes front row lock-out sends message to paddock",
+   "summary": "PlanetF1 analyses Mercedes' front row lock-out in Qatar as a message to the paddock. The piece also looks at the W17's secrets.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c67d47b6d",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Wolff explains why Mercedes did not follow Antonelli’s request in qualifying | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-11-28T19:36:24Z",
+     "link": "https://www.racefans.net/2026/11/28/wolff-explains-why-mercedes-did-not-follow-antonellis-request-in-qualifying/",
+     "snippet": "Running last in qualifying helped Andrea Kimi Antonelli take pole position in Las Vegas but Mercedes did not let him do it again in Losail."
+    },
+    {
+     "title": "Mercedes' Antonelli calls for Qatar qualifying review as request denied",
+     "source": "ESPN",
+     "date": "2026-11-28T21:30:38Z",
+     "link": "https://www.espn.com/f1/story/_/id/50603974/kimi-antonelli-mercedes-george-russell-qatar-grand-prix-formula-1",
+     "snippet": "An unhappy Kimi Antonelli demanded answers from his Mercedes team following qualifying at the Qatar Grand Prix after his request not to be the first car on track for the final run in Q3 went…"
+    },
+    {
+     "title": "Kimi Antonelli demands Mercedes explanation as F1 star slapped with Qatar GP grid penalty - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-11-29T06:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093534/f1-news-today-kimi-antonelli-mercedes-rafael-camara-qatar-grand-prix-penalty/",
+     "snippet": "Kimi Antonelli was furious after qualifying at the Qatar Grand Prix on Saturday, letting his anger be known on the team radio."
+    },
+    {
+     "title": "Toto Wolff defends Mercedes’ ‘good reason’ despite Antonelli’s quali frustration",
+     "source": "PlanetF1",
+     "date": "2026-11-29T10:47:20Z",
+     "link": "https://www.planetf1.com/news/toto-wolff-mercedes-kimi-antonelli-qatar-qualifying-request",
+     "snippet": "Mercedes ignored Kimi Antonelli's quali request, but there was a \"good reason\"..."
+    },
+    {
+     "title": "Toto Wolff explains Mercedes decision that angered Kimi Antonelli as team-mate snatched Qatar pole",
+     "source": "GPFans",
+     "date": "2026-11-29T10:55:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093529/f1-mercedes-toto-wolff-kimi-antonelli-annoyed-qatar-grand-prix-qualifying/",
+     "snippet": "Mercedes team principal Toto Wolff has spoken about a team decision which angered Kimi Antonelli in Qatar Grand Prix qualifying."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.racefans.net/2026/11/28/wolff-explains-why-mercedes-did-not-follow-antonellis-request-in-qualifying/",
+      "https://www.espn.com/f1/story/_/id/50603974/kimi-antonelli-mercedes-george-russell-qatar-grand-prix-formula-1",
+      "https://www.gpfans.com/en/f1-news/1093534/f1-news-today-kimi-antonelli-mercedes-rafael-camara-qatar-grand-prix-penalty/",
+      "https://www.planetf1.com/news/toto-wolff-mercedes-kimi-antonelli-qatar-qualifying-request",
+      "https://www.gpfans.com/en/f1-news/1093529/f1-mercedes-toto-wolff-kimi-antonelli-annoyed-qatar-grand-prix-qualifying/"
+     ],
+     "joined_existing": false,
+     "reason": "All concern Mercedes rejecting Antonelli's Qatar qualifying request and the team's explanation for it."
+    }
+   ],
+   "title": "Mercedes ignored Antonelli's qualifying request; Wolff defends decision",
+   "summary": "Kimi Antonelli was frustrated after Mercedes did not follow his qualifying request and demanded answers from the team. Team principal Toto Wolff explained the decision and said Mercedes had a good reason.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c5edfb450",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Winners and losers from the 2026 Qatar Grand Prix Qualifying",
+     "source": "PlanetF1",
+     "date": "2026-11-29T10:07:06Z",
+     "link": "https://www.planetf1.com/features/winners-losers-2026-qatar-grand-prix-qualifying",
+     "snippet": "A win for pole-sitter George Russell, but who featured on the losers list?"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Winners and losers from Qatar Grand Prix qualifying",
+   "summary": "PlanetF1 lists the winners and losers from Qatar qualifying. Pole-sitter George Russell tops the winners list.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c2b435140",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Gary Anderson's verdict on first 2027 flip-flop F1 wing",
+     "source": "The Race",
+     "date": "2026-11-29T09:57:41Z",
+     "link": "https://www.the-race.com/formula-1/haas-first-2027-flip-flop-f1-wing-gary-anderson-verdict/",
+     "snippet": "Haas has belatedly been able to test its 2027 rear wing. Here's more on that plus Gary Anderson's verdict on F1 teams' various rotating designs"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Gary Anderson assesses teams' rotating 2027 rear wing designs",
+   "summary": "Haas has belatedly been able to test its 2027 rear wing. Gary Anderson gives his verdict on the various rotating designs used by F1 teams.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "ca65b1efa",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "FIA announce verdict as Red Bull and McLaren break curfew at Qatar Grand Prix",
+     "source": "GPFans",
+     "date": "2026-11-29T09:56:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093512/f1-fia-red-bull-mclaren-curfew-qatar-grand-prix-breach-engine-change/",
+     "snippet": "The FIA have confirmed that two teams breached curfew at the Qatar Grand Prix on Friday night."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "FIA confirms Red Bull and McLaren broke Qatar curfew",
+   "summary": "The FIA has confirmed that Red Bull and McLaren breached curfew at the Qatar Grand Prix on Friday night. The decision was announced in an official verdict.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cc961cbac",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Williams explains how it broke the F1 cost cap in 2025",
+     "source": "Crash.net",
+     "date": "2026-11-27T16:47:33Z",
+     "link": "https://www.crash.net/f1/news/1111087/1/williams-explains-how-it-broke-f1-cost-cap-2025",
+     "snippet": "Williams offers explanation for its 2025 F1 cost cap breach."
+    },
+    {
+     "title": "50-year-old structure led Williams to F1 cost cap breach",
+     "source": "The Race",
+     "date": "2026-11-27T16:58:22Z",
+     "link": "https://www.the-race.com/business/50-year-old-structure-led-williams-to-f1-cost-cap-breach/",
+     "snippet": "Williams team principal James Vowles has explained how the team breached the 2025 F1 cost cap rules."
+    },
+    {
+     "title": "Williams boss reflects on 'shocking year,' explains budget cap breach",
+     "source": "ESPN",
+     "date": "2026-11-28T12:41:41Z",
+     "link": "https://www.espn.com/f1/story/_/id/50603963/williams-budget-cap-breach-qatar-grand-prix-formula-1",
+     "snippet": "Williams team principal James Vowles has labelled 2026 as an \"absolutely shocking year\" for his team, but believes the recent pain was necessary to lay groundwork for long-term progress."
+    },
+    {
+     "title": "Williams explain financial breach after FIA verdict",
+     "source": "PlanetF1",
+     "date": "2026-11-29T09:02:56Z",
+     "link": "https://www.planetf1.com/news/williams-explain-financial-breach-fia-verdict",
+     "snippet": "A reasonable excuse?"
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-01T09:14:19Z",
+     "added": [
+      "https://www.crash.net/f1/news/1111087/1/williams-explains-how-it-broke-f1-cost-cap-2025",
+      "https://www.the-race.com/business/50-year-old-structure-led-williams-to-f1-cost-cap-breach/",
+      "https://www.espn.com/f1/story/_/id/50603963/williams-budget-cap-breach-qatar-grand-prix-formula-1",
+      "https://www.planetf1.com/news/williams-explain-financial-breach-fia-verdict"
+     ],
+     "joined_existing": false,
+     "reason": "All four cover Williams' explanation of its 2025 cost cap breach, given by Vowles."
+    }
+   ],
+   "title": "Williams explains how it breached the 2025 F1 cost cap",
+   "summary": "Team principal James Vowles has explained how Williams broke the 2025 cost cap rules. He called 2026 an \"absolutely shocking year\" but said the pain was necessary to lay groundwork for the future.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "ce30d7596",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Oliver Bearman drops intriguing F1 future hint amid growing Ferrari tension",
+     "source": "PlanetF1",
+     "date": "2026-11-29T08:24:10Z",
+     "link": "https://www.planetf1.com/news/oliver-bearman-drops-f1-future-hint-ferrari-tension",
+     "snippet": "Oliver Bearman will be keeping a close eye on the situation at Ferrari in 2027..."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Bearman hints at future F1 move amid Ferrari tension",
+   "summary": "Oliver Bearman dropped a hint about his future and said he will be watching the situation at Ferrari closely in 2027. The comment came amid growing tension at the team.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cc8eeab0e",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Mercedes warned George Russell to end Max Verstappen feud after feisty Las Vegas exchange",
+     "source": "GPFans",
+     "date": "2026-11-29T08:14:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093514/mercedes-warned-george-russell-to-end-max-verstappen-feud-las-vegas-row/",
+     "snippet": "The Las Vegas Grand Prix was the latest reminder that George Russell and Max Verstappen don't like each other very much, but Mercedes warned their driver not to fan the flames ahead of this weekend's…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Mercedes reportedly warned Russell to end Verstappen feud",
+   "summary": "Mercedes reportedly warned George Russell not to fan the flames of his feud with Max Verstappen. The warning followed a feisty exchange in Las Vegas.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c7a4f19f1",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Max Verstappen-Gianpiero Lambiase era already over? Theory shared for Qatar GP absence",
+     "source": "Crash.net",
+     "date": "2026-11-29T08:00:00Z",
+     "link": "https://www.crash.net/f1/news/1111367/1/end-max-verstappen-gianpiero-lambiase-era-theory-shared-absence",
+     "snippet": "Max Verstappen is without Gianpiero Lambiase in Qatar."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Theory suggests Verstappen-Lambiase era may already be over",
+   "summary": "Crash.net shares a theory about Gianpiero Lambiase's absence from Max Verstappen's team in Qatar. The piece suggests the partnership may have ended.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "c87187aa1",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Why Qatar’s high-speed corners hurt Red Bull, and how Hadjar made the most of it",
+     "source": "PlanetF1",
+     "date": "2026-11-29T07:33:50Z",
+     "link": "https://www.planetf1.com/features/isack-hadjar-max-verstappen-qatar-qualifying-telemetry",
+     "snippet": "A rare feat for Isack Hadjar..."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "How Qatar's high-speed corners hurt Red Bull and helped Hadjar",
+   "summary": "An analysis explains how Qatar's high-speed corners worked against Red Bull. It also looks at how Isack Hadjar made the most of the conditions.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
+   "id": "cbdf6b0be",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Lando Norris makes Qatar complaint after two-by-two qualifying",
+     "source": "PlanetF1",
+     "date": "2026-11-29T06:39:28Z",
+     "link": "https://www.planetf1.com/news/lando-norris-qatar-gp-qualifying-problem",
+     "snippet": "Not a fan, it's safe to say!"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Norris criticises two-by-two qualifying format in Qatar",
+   "summary": "Lando Norris made a complaint about the two-by-two qualifying format used in Qatar. He made clear he is not a fan of it.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
    "id": "cae79a50d",
    "created": "2026-11-29T05:27:16Z",
    "stories": [
@@ -1661,6 +2795,25 @@
    "disagreement": "",
    "label": "Confirmed",
    "updated": "2026-11-29T05:27:16Z"
+  },
+  {
+   "id": "c4f09726c",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "F1 points all-time rankings: Where do Hamilton, Verstappen and Alonso feature?",
+     "source": "PlanetF1",
+     "date": "2026-11-29T03:13:06Z",
+     "link": "https://www.planetf1.com/news/f1-points-all-time-rankings",
+     "snippet": "Where do the current crop of 22 F1 drivers feature on the F1 points all-time rankings?"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Where Hamilton, Verstappen and Alonso rank on all-time points list",
+   "summary": "PlanetF1 looks at where the current 22 drivers sit in the all-time F1 points rankings. It places Hamilton, Verstappen and Alonso within that list.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-01T09:14:19Z"
   },
   {
    "id": "c154389fc",
@@ -2430,6 +3583,25 @@
    "updated": "2026-11-28T23:24:29Z"
   },
   {
+   "id": "cb8ee187b",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Hadjar says Red Bull “could have done better” despite beating Verstappen | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-11-28T21:14:51Z",
+     "link": "https://www.racefans.net/2026/11/28/hadjar-says-red-bull-could-have-done-better-despite-beating-verstappen/",
+     "snippet": "Isack Hadjar says Red Bull could have qualified higher than the third row of the grid despite out-qualifying his team mate."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Hadjar says Red Bull could have qualified higher",
+   "summary": "Isack Hadjar said Red Bull could have qualified higher than the third row despite out-qualifying Max Verstappen. He said the team could have done better.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
    "id": "c87da086c",
    "created": "2026-11-28T23:24:29Z",
    "stories": [
@@ -2612,6 +3784,25 @@
    "disagreement": "",
    "label": "Reported",
    "updated": "2026-11-28T23:24:29Z"
+  },
+  {
+   "id": "c66490f04",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Camara handed three-place grid drop for impeding Bortoleto | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-11-28T20:08:51Z",
+     "link": "https://www.racefans.net/2026/11/28/camara-handed-three-place-grid-drop-for-impeding-bortoleto/",
+     "snippet": "The stewards have handed Rafael Camara a three-place grid penalty for the Qatar Grand Prix."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Camara handed three-place grid drop for impeding Bortoleto",
+   "summary": "The stewards have given Rafael Camara a three-place grid penalty for the Qatar Grand Prix. The penalty was for impeding Gabriel Bortoleto.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-01T09:14:19Z"
   },
   {
    "id": "c7987a10f",
@@ -2931,6 +4122,25 @@
    "updated": "2026-11-28T17:56:12Z"
   },
   {
+   "id": "ce6e23662",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Qatar GP: Antonelli quickest in final practice as Merc continue to set pace",
+     "source": "ESPN",
+     "date": "2026-11-28T15:57:24Z",
+     "link": "https://www.espn.com/f1/story/_/id/50603972/kimi-antonelli-final-practice-qatar-grand-prix-formula-1",
+     "snippet": "Kimi Antonelli has put himself in prime position ahead of qualifying for the Qatar Grand Prix after completing a clean sweep of all three practice sessions."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Antonelli quickest in Qatar final practice, Mercedes set pace",
+   "summary": "Kimi Antonelli topped all three practice sessions at the Qatar Grand Prix. The result put him in a strong position ahead of qualifying.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-01T09:14:19Z"
+  },
+  {
    "id": "ccd9f62ad",
    "created": "2026-11-28T17:56:12Z",
    "stories": [
@@ -2973,6 +4183,25 @@
    "disagreement": "",
    "label": "Rumour",
    "updated": "2026-11-28T17:56:12Z"
+  },
+  {
+   "id": "c0f407331",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "George Russell hails Lewis Hamilton's 'grace' compared to Verstappen",
+     "source": "ESPN",
+     "date": "2026-11-28T14:56:49Z",
+     "link": "https://www.espn.com/f1/story/_/id/50620305/george-russell-max-verstappen-feud-f1-lewis-hamilton",
+     "snippet": "George Russell has contrasted Max Verstappen's conduct with that of Lewis Hamilton, saying he is an equally ruthless competitor but one who possesses \"incredible values\""
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Russell praises Hamilton's grace compared with Verstappen",
+   "summary": "George Russell contrasted Max Verstappen's conduct with Lewis Hamilton's. He said both are ruthless competitors but that Hamilton has \"incredible values\".",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-01T09:14:19Z"
   },
   {
    "id": "c1d54b754",
@@ -4289,6 +5518,25 @@
    "disagreement": "",
    "label": "Reported",
    "updated": "2026-11-28T01:02:09Z"
+  },
+  {
+   "id": "ce7ccd95a",
+   "created": "2026-12-01T09:14:19Z",
+   "stories": [
+    {
+     "title": "Court of Appeal rejects Audi’s call for Tsunoda penalty in Italian Grand Prix | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-11-27T17:09:21Z",
+     "link": "https://www.racefans.net/2026/11/27/court-of-appeal-rejects-audis-call-for-tsunoda-penalty-in-italian-grand-prix/",
+     "snippet": "The International Court of Appeal has rejected Audi's attempt to have a penalty applied to Yuki Tsunoda in the Italian Grand Prix."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Court of Appeal rejects Audi's bid for Tsunoda penalty",
+   "summary": "The International Court of Appeal has rejected Audi's attempt to have a penalty applied to Yuki Tsunoda for the Italian Grand Prix. The decision leaves the original outcome unchanged.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-01T09:14:19Z"
   },
   {
    "id": "c0d4e410f",
@@ -31052,6 +32300,174 @@
     }
    ],
    "reason": "Mekies's comments on an unfortunate sequence are not clearly the same first-lap damage that the Verstappen and Hadjar card covers, so they stay separate."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "Lewis Hamilton rues familiar Ferrari flaw after nightmare Qatar qualifying",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-rues-ferrari-qatar-qualifying"
+    },
+    {
+     "card": "cc0499158",
+     "title": "Hamilton and Leclerc explain Ferrari's painful Qatar race"
+    }
+   ],
+   "reason": "Hamilton's comments concern Ferrari's qualifying pace, while the existing card covers the team's race explanations."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "FIA announce verdict as Red Bull and McLaren break curfew at Qatar Grand Prix",
+     "source": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1093512/f1-fia-red-bull-mclaren-curfew-qatar-grand-prix-breach-engine-change/"
+    },
+    {
+     "card": "c6b1ebb23",
+     "title": "Red Bull fined by FIA over Hadjar pit lane incident in Qatar"
+    }
+   ],
+   "reason": "The curfew breach and the Hadjar pit lane fine are separate FIA decisions about different incidents."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "Max Verstappen expects \"tyres with no rubber left\" in Qatar, despite Pirelli simulations",
+     "source": "Motorsport.com",
+     "link": "https://www.motorsport.com/f1/news/max-verstappen-expects-tyres-with-no-rubber-left-in-qatar-despite-pirelli-simulations/10879025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Pirelli announce major Qatar Grand Prix decision after team concerns",
+     "source": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1093557/f1-qatar-grand-prix-pirelli-stint-length-decision-team-concerns/"
+    }
+   ],
+   "reason": "Verstappen's expectation about tyre wear is a view, whereas the Pirelli item is the official stint-limit decision."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "Our final Qatar Grand Prix betting predictions",
+     "source": "Formula1.com",
+     "link": "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6"
+    },
+    {
+     "card": "ccb5e98d2",
+     "title": "Abu Dhabi Grand Prix betting guide and latest odds"
+    }
+   ],
+   "reason": "The Qatar betting predictions are about a different race from the existing Abu Dhabi betting guide."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "‘Mercedes sent a message to the paddock’ with Qatar front row lock-out",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/mclaren-mercedes-qatar-pace-f1-rivals"
+    },
+    {
+     "title": "Russell beats frustrated Antonelli for pole as Mercedes dominate Losail qualifying | 2026 Qatar Grand Prix qualifying report",
+     "source": "RaceFans",
+     "link": "https://www.racefans.net/2026/11/28/russell-beats-frustrated-antonelli-for-pole-as-mercedes-dominate-losail-qualifying/"
+    }
+   ],
+   "reason": "The Mercedes front row analysis is opinion, while the qualifying report is a straight result."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "Why Qatar’s high-speed corners hurt Red Bull, and how Hadjar made the most of it",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/features/isack-hadjar-max-verstappen-qatar-qualifying-telemetry"
+    },
+    {
+     "title": "Hadjar says Red Bull “could have done better” despite beating Verstappen | Formula 1",
+     "source": "RaceFans",
+     "link": "https://www.racefans.net/2026/11/28/hadjar-says-red-bull-could-have-done-better-despite-beating-verstappen/"
+    }
+   ],
+   "reason": "The Hadjar analysis is about how Qatar's corners suited him, while the other piece is his own comments on qualifying."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "Leclerc criticised for Qatar antics as Lewis Hamilton rival makes shocking admission - F1 News Today",
+     "source": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1093620/f1-news-today-fernando-alonso-shocked-retirement-announcement-lewis-hamilton-heartbreaking-admission/"
+    },
+    {
+     "card": "c91b9f603",
+     "title": "Ferrari issues team orders at Qatar GP; Hamilton and Leclerc respond"
+    }
+   ],
+   "reason": "The Leclerc criticism pieces are opinion about the rules of engagement, while the existing card reports the team orders incident itself."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "Ferrari held ‘tough’ team orders talks as Russell reveals damage extent – round-up",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/f1-news-fia-aston-martin-punishment-lewis-hamilton-qatar-gp-changes"
+    },
+    {
+     "card": "c91b9f603",
+     "title": "Ferrari issues team orders at Qatar GP; Hamilton and Leclerc respond"
+    }
+   ],
+   "reason": "The post-Qatar round-up covers several topics at once, so it is not the same specific Ferrari team orders story."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "Red Bull makes admission over latest Isack Hadjar issue in Qatar",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/qatar-grand-prix/red-bull-isack-hadjar-qatar-issue-admission"
+    },
+    {
+     "card": "c6b1ebb23",
+     "title": "Red Bull fined by FIA over Hadjar pit lane incident in Qatar"
+    }
+   ],
+   "reason": "It is unclear whether the Red Bull admission concerns the Hadjar pit lane fine or a different Qatar race incident, so they stay separate."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "Red Bull makes admission over latest Isack Hadjar issue in Qatar",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/qatar-grand-prix/red-bull-isack-hadjar-qatar-issue-admission"
+    },
+    {
+     "card": "cd6adbe00",
+     "title": "Mekies explains how unfortunate sequence hit Red Bull in Qatar"
+    }
+   ],
+   "reason": "The Mekies explanation of an unfortunate sequence may relate to this Hadjar issue, but the link is not clear enough to merge."
+  },
+  {
+   "time": "2026-12-01T09:14:19Z",
+   "items": [
+    {
+     "title": "F1 insider destroys Toto Wolff Mercedes claim in X-rated rant: 'Total b******s'",
+     "source": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1093622/f1-insider-will-buxton-destroys-toto-wolff-mercedes-claim-x-rated-rant/"
+    },
+    {
+     "card": "ca41af64e",
+     "title": "Antonelli offered Russell the Qatar win; Russell and Mercedes declined it"
+    }
+   ],
+   "reason": "Will Buxton's rebuttal is his own opinion on a Wolff claim, not the same comments as the existing card's Wolff and Mercedes statements."
   }
  ],
  "processed": [
@@ -31129,6 +32545,7 @@
   "https://www.autosport.com/f1/news/max-verstappen-if-they-let-me-write-the-rules-f1-wouldnt-be-allowed-in-certain-places/10875462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/max-verstappen-reveals-he-is-considering-2027-daytona-24-hours-entry/10877159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/max-verstappens-snarky-revenge-on-george-russell-karma-is-a-bitch/10876811/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/mclaren-to-bring-upgrades-to-brazil-gp-with-f1-2027-in-mind/10871328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/mclaren-to-upgrade-mcl40-f1-car-at-its-bogey-track-las-vegas/10874450/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/mercedes-takes-blame-for-russells-poor-mexico-gp/10871439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -31175,6 +32592,7 @@
   "https://www.autosport.com/f1/news/why-fernando-alonso-reported-a-broken-engine-in-las-vegas-but-honda-cant-find-an-issue/10878121/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/why-ferrari-believes-written-rules-wont-help-manage-leclerc-and-hamilton/10877158/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/why-leclerc-didnt-give-up-mexico-gp-lead-after-cutting-turn-5/10870807/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/why-russell-was-so-angry-in-brazilian-gp-qualifying-despite-already-having-a-grid-penalty/10872788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -31209,6 +32627,7 @@
   "https://www.bbc.co.uk/sport/formula1/articles/c5lykr98yd88o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c5y43jzvrnz0o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6d91xl13pggo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6gell5l7l3zo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6gr8e822kzqo?at_medium=RSS&at_campaign=rss",
@@ -31273,6 +32692,7 @@
   "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-updates-friday-practice-us",
   "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-qualifying-updates",
   "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-updates-friday-practice",
+  "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole",
   "https://www.crash.net/f1/news/1014425/1/f1-cost-cap-how-red-bull-broke-it-their-punishment-and-2025-budget",
   "https://www.crash.net/f1/news/1110014/1/new-f1-championship-standings-after-brazil-grand-prix",
   "https://www.crash.net/f1/news/1110024/1/max-verstappen-makes-foul-mouthed-red-bull-complaint-despite-brazil-gp-p2",
@@ -31441,6 +32861,7 @@
   "https://www.crash.net/f1/news/1111048/1/kimi-antonelli-dominates-unusual-first-qatar-grand-prix-practice-head-mercedes-1",
   "https://www.crash.net/f1/news/1111073/1/max-verstappen-and-lewis-hamilton-are-both-ruthless-george-russell-highlights-key",
   "https://www.crash.net/f1/news/1111079/1/fernando-alonso-shares-heartfelt-tribute-after-marc-marquezs-surprise-retirement",
+  "https://www.crash.net/f1/news/1111087/1/williams-explains-how-it-broke-f1-cost-cap-2025",
   "https://www.crash.net/f1/news/1111139/1/lewis-hamilton-and-max-verstappen-clash-extended-second-qatar-practice",
   "https://www.crash.net/f1/news/1111144/1/why-audis-call-yuki-tsunoda-penalty-was-rejected-international-court-appeal",
   "https://www.crash.net/f1/news/1111145/1/details-f1-engine-freeze-ahead-v8-return-emerge",
@@ -31458,6 +32879,10 @@
   "https://www.crash.net/f1/news/1111363/1/fia-president-mohammed-ben-sulayem-asks-f1-drivers-if-qatar-more-dangerous-other",
   "https://www.crash.net/f1/news/1111365/1/rafael-camara-hit-f1-grid-drop-qatar-gp-qualifying-incident",
   "https://www.crash.net/f1/news/1111366/1/lewis-hamilton-says-ferrari-searching-something-thats-invisible-after-qatar-gp",
+  "https://www.crash.net/f1/news/1111367/1/end-max-verstappen-gianpiero-lambiase-era-theory-shared-absence",
+  "https://www.crash.net/f1/news/1111420/1/george-russell-determined-end-pretty-rubbish-run-after-qatar-gp-pole",
+  "https://www.crash.net/f1/news/1111435/1/lewis-hamilton-claims-ferrari-year-behind-everybody-major-admission",
+  "https://www.crash.net/f1/news/1111436/1/f1-drivers-pay-tribute-marc-marquez-best-athlete-there",
   "https://www.crash.net/f1/news/1111541/1/george-russell-hits-out-unacceptable-incident-cost-him-qatar-gp-victory",
   "https://www.crash.net/f1/news/1111543/1/oscar-piastri-makes-cheeky-lewis-hamilton-nico-rosberg-mercedes-jab-after-qatar",
   "https://www.crash.net/f1/news/1111545/1/toto-wolff-reveals-full-extent-george-russells-race-wrecking-damage-qatar-gp",
@@ -31523,9 +32948,14 @@
   "https://www.espn.com/f1/story/_/id/50539850/f1-las-vegas-grand-prix-gta-vi",
   "https://www.espn.com/f1/story/_/id/50545696/george-russell-max-verstappen-contact-las-vegas-practice",
   "https://www.espn.com/f1/story/_/id/50563772/formula-1-haas-rafa-camara-esteban-ocon",
+  "https://www.espn.com/f1/story/_/id/50603963/williams-budget-cap-breach-qatar-grand-prix-formula-1",
+  "https://www.espn.com/f1/story/_/id/50603972/kimi-antonelli-final-practice-qatar-grand-prix-formula-1",
+  "https://www.espn.com/f1/story/_/id/50603973/george-russell-qualifying-qatar-grand-prix-formula-1",
+  "https://www.espn.com/f1/story/_/id/50603974/kimi-antonelli-mercedes-george-russell-qatar-grand-prix-formula-1",
   "https://www.espn.com/f1/story/_/id/50603982/kimi-antonelli-george-russell-mercedes-qatar-grand-prix-formula-1",
   "https://www.espn.com/f1/story/_/id/50603983/george-russell-kimi-antonelli-mercedes-qatar-grand-prix-formula-1",
   "https://www.espn.com/f1/story/_/id/50604069/qatar-grand-prix-2026-live-updates-results-analysis-commentary",
+  "https://www.espn.com/f1/story/_/id/50620305/george-russell-max-verstappen-feud-f1-lewis-hamilton",
   "https://www.espn.com/nfl/story/_/id/29553205/dwyane-wade-tom-brady-lebron-james-athletes-team-owners",
   "https://www.espn.com/racing/f1/story/_/id/50427335/wet-weather-mastery-lando-norris-max-verstappen-make-sao-paulo-brazil-f1-see-race",
   "https://www.espn.com/racing/f1/story/_/id/50512349/liam-lawson-f1-comeback",
@@ -31631,6 +33061,7 @@
   "https://www.formula1.com/en/latest/article/from-monza-mayhem-to-suzuka-showdowns-10-dramatic-rivalry-flashpoints-in-f1-history.3tetZNSgL2jM1F3THX3k1M",
   "https://www.formula1.com/en/latest/article/gallery-aston-martin-showcase-bespoke-livery-for-las-vegas-grand-prix.7f71lWPYrxvriroCo30iaY",
   "https://www.formula1.com/en/latest/article/gallery-cadillac-reveal-special-livery-for-las-vegas-grand-prix.1b7NXQe83gP2LzjiCQf2ES",
+  "https://www.formula1.com/en/latest/article/gasly-identifies-where-alpine-are-lacking-in-qatar-as-he-reflects-on-challenging-weekend-so-far.3JndYziyDQgtdw8jVuBVqA",
   "https://www.formula1.com/en/latest/article/gasly-reveals-car-issue-in-las-vegas-as-he-felt-he-could-challenge-for-the-win.yyZX6FzglV6KSXOeQBOJN",
   "https://www.formula1.com/en/latest/article/haas-confirm-camara-to-race-for-the-team-in-las-vegas-as-hirakawa-returns-for-fp1-appearance.2as7TuSF4UHgXczZlu4245",
   "https://www.formula1.com/en/latest/article/haas-confirm-camara-will-drive-for-the-team-in-final-races-of-2026.2wYY9ymhyqr7rXcuK6S7bj",
@@ -31647,6 +33078,7 @@
   "https://www.formula1.com/en/latest/article/i-dont-think-weve-been-further-off-norris-worried-by-mclarens-deficit-to-mercedes-in-qatar.6mwnUPpxnOsIv6YJ7O6Lgm",
   "https://www.formula1.com/en/latest/article/i-have-no-idea-how-these-lap-times-came-together-wolff-reflects-on-slipstream-impact-in-las-vegas-qualifying.5hGMtgEZODMntPSadcUJbO",
   "https://www.formula1.com/en/latest/article/i-paid-the-price-russell-laments-error-in-closing-stages-of-las-vegas-gp.546DMDVRArhwgf1nEXHR1v",
+  "https://www.formula1.com/en/latest/article/i-pushed-it-to-the-absolute-limit-bearman-surprises-haas-with-perfect-lap-to-earn-p11-in-qatar.7mrKzD3EqU8aIASAyKYfWM",
   "https://www.formula1.com/en/latest/article/i-still-cant-wrap-my-head-around-it-russell-stunned-by-insane-tow-power-in-las-vegas-as-he-assesses-qualifying.52i0msrzwiBfGBpbuoNIwx",
   "https://www.formula1.com/en/latest/article/i-took-a-big-risk-antonelli-reflects-on-las-vegas-gp-qualifying-after-finishing-fastest.6q1eKT6GSaau0L9WFiTq9M",
   "https://www.formula1.com/en/latest/article/i-want-to-fight-for-the-victory-russell-confident-in-his-las-vegas-chances-as-he-opens-up-on-call-not-to-take-new-turbo.7umaum2qrpemrxRVZhHfEN",
@@ -31654,6 +33086,7 @@
   "https://www.formula1.com/en/latest/article/im-part-of-a-family-mercedes-first-female-junior-fluxa-cross-on-her-f1-academy-debut-and-silver-arrows-support.4u3ANQLRWs1389wP4d2fKj",
   "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de",
   "https://www.formula1.com/en/latest/article/it-felt-like-the-time-was-right-for-something-new-piastri-opens-up-on-decision-to-split-with-management-team.4v3F2IJjTzAoRC9OIkyLgG",
+  "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm",
   "https://www.formula1.com/en/latest/article/it-looks-like-a-very-difficult-weekend-leclerc-searching-for-answers-after-tricky-friday-in-qatar.34CxxcaWerPPLl84sU9cZq",
   "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB",
   "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl",
@@ -31690,7 +33123,9 @@
   "https://www.formula1.com/en/latest/article/our-early-bet-builder-selections-for-the-las-vegas-grand-prix.3CN1v7zsYxJIfD3azv9vjj",
   "https://www.formula1.com/en/latest/article/our-early-bet-builder-selections-for-the-qatar-grand-prix.7FBX6XRKhMuX5CMZ996cZ1",
   "https://www.formula1.com/en/latest/article/our-final-las-vegas-grand-prix-betting-predictions-before-lights-out-on-the-strip.4jYqIilNqAOjx4y3poORZX",
+  "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6",
   "https://www.formula1.com/en/latest/article/our-las-vegas-grand-prix-bet-builder-selections-as-max-verstappen-to-start-on-pole.5kZr0wohlPjcax9jtd9RLX",
+  "https://www.formula1.com/en/latest/article/our-qatar-grand-prix-bet-builder-selections-after-george-russell-claims-pole-position.7wzHjoOmW9wT3vmNIKMDd8",
   "https://www.formula1.com/en/latest/article/our-writers-on-antonellis-title-success-and-what-it-means.2FAfHA49byUlrrTfVgWKWc",
   "https://www.formula1.com/en/latest/article/perez-and-camara-react-to-las-vegas-grand-prix-clash-as-perez-receives-penalty-for-qatar.2WhxfuDIpCN5yN35Zupw8M",
   "https://www.formula1.com/en/latest/article/perez-hit-with-five-place-penalty-in-qatar-after-camara-clash-during-las-vegas-grand-prix.30GG7oJuJ1As0MrkavmStN",
@@ -31981,11 +33416,23 @@
   "https://www.gpfans.com/en/f1-news/1093484/f1-fia-stewards-red-bull-punishment-new-team-member-isack-hadjar/",
   "https://www.gpfans.com/en/f1-news/1093493/f1-lance-stroll-aston-martin-back-injury-qatar-grand-prix/",
   "https://www.gpfans.com/en/f1-news/1093495/fia-announce-sergio-perez-penalty-verdict-qatar-gp-f1-star-blames-insurance/",
+  "https://www.gpfans.com/en/f1-news/1093496/ferrari-arturo-merzario-fred-vasseur-replacement-brutal-charles-leclerc-verdict/",
   "https://www.gpfans.com/en/f1-news/1093504/f1-results-today-qatar-grand-prix-2026-practice-fp3-times/",
   "https://www.gpfans.com/en/f1-news/1093507/f1-lewis-hamilton-ferrari-defence-amazing-2026-charles-leclerc/",
+  "https://www.gpfans.com/en/f1-news/1093512/f1-fia-red-bull-mclaren-curfew-qatar-grand-prix-breach-engine-change/",
+  "https://www.gpfans.com/en/f1-news/1093514/mercedes-warned-george-russell-to-end-max-verstappen-feud-las-vegas-row/",
   "https://www.gpfans.com/en/f1-news/1093519/f1-qualifying-results-qatar-grand-prix-2026-times-positions/",
   "https://www.gpfans.com/en/f1-news/1093525/f1-kimi-antonelli-mercedes-angry-qualifying-qatar-grand-prix-george-russell/",
+  "https://www.gpfans.com/en/f1-news/1093529/f1-mercedes-toto-wolff-kimi-antonelli-annoyed-qatar-grand-prix-qualifying/",
+  "https://www.gpfans.com/en/f1-news/1093531/f1-race-today-2026-qatar-grand-prix-start-time-tv-channel/",
   "https://www.gpfans.com/en/f1-news/1093532/f1-fia-grid-penalty-qatar-grand-prix-rafael-camara-haas/",
+  "https://www.gpfans.com/en/f1-news/1093533/f1-2026-qatar-grand-prix-starting-grid-all-fia-penalties-applied/",
+  "https://www.gpfans.com/en/f1-news/1093534/f1-news-today-kimi-antonelli-mercedes-rafael-camara-qatar-grand-prix-penalty/",
+  "https://www.gpfans.com/en/f1-news/1093542/lewis-hamilton-delivers-shocking-admission-ferrari-pace-qatar-grand-prix/",
+  "https://www.gpfans.com/en/f1-news/1093547/fia-president-mohammed-ben-sulayem-criticism-mexico-brazil-qatar-gp-comment-controversial/",
+  "https://www.gpfans.com/en/f1-news/1093557/f1-qatar-grand-prix-pirelli-stint-length-decision-team-concerns/",
+  "https://www.gpfans.com/en/f1-news/1093560/fernando-alonso-marc-marquez-retirement-ai-announcement-shock-motogp/",
+  "https://www.gpfans.com/en/f1-news/1093561/ferrari-one-year-behind-f1-rivals-lewis-hamilton-damning-admission-yet/",
   "https://www.gpfans.com/en/f1-news/1093564/f1-qatar-grand-prix-2026-results-times-positions/",
   "https://www.gpfans.com/en/f1-news/1093566/f1-2026-standings-after-qatar-grand-prix/",
   "https://www.gpfans.com/en/f1-news/1093572/f1-lewis-hamilton-charles-leclerc-ferrari-2027-title-battle-enemy-bad-reliablity/",
@@ -31993,11 +33440,19 @@
   "https://www.gpfans.com/en/f1-news/1093578/f1-george-russell-mercedes-kimi-antonelli-qatar-grand-prix-team-orders/",
   "https://www.gpfans.com/en/f1-news/1093581/f1-charles-leclerc-lewis-hamilton-ferrari-team-orders-broken-race-start-qatar-grand-prix/",
   "https://www.gpfans.com/en/f1-news/1093584/f1-max-verstappen-red-bull-isack-hadjar-damage-qatar-grand-prix-2026/",
+  "https://www.gpfans.com/en/f1-news/1093609/toto-wolff-cadillac-f1-team-sale-reports-mark-walter-twg-global/",
+  "https://www.gpfans.com/en/f1-news/1093614/honda-aston-martin-f1-retirement-qatar-grand-prix-battery-issue/",
   "https://www.gpfans.com/en/f1-news/1093616/aston-martin-replace-lance-stroll-abu-dhabi-grand-prix-back-injury-qatar-retirement/",
+  "https://www.gpfans.com/en/f1-news/1093619/sky-sports-f1-ted-kravitz-max-verstappen-gianpiero-lambiase-red-bull-partnership-already-over/",
+  "https://www.gpfans.com/en/f1-news/1093620/f1-news-today-fernando-alonso-shocked-retirement-announcement-lewis-hamilton-heartbreaking-admission/",
+  "https://www.gpfans.com/en/f1-news/1093622/f1-insider-will-buxton-destroys-toto-wolff-mercedes-claim-x-rated-rant/",
+  "https://www.gpfans.com/en/f1-news/1093623/charles-leclerc-lewis-hamilton-disrespect-claims-ralf-schumacher-ferrari-f1/",
   "https://www.motorsport.com/dakar/news/fernando-alonso-returns-to-dakar-why-his-first-rally-raid-experience-was-a-shock-to-the-system/10875881/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/dakar/news/fernando-alonso-to-return-to-dakar-rally-with-aston-martin-in-2027/10874907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-more-extreme-than-pirelli-expected/10878479/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/2026-f1-las-vegas-grand-prix-starting-grid/10876250/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/2026-f1-qatar-grand-prix-starting-grid/10878891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/a-shocked-fernando-alonso-assumed-marc-marquez-retirement-news-was-fake/10879016/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/alan-permane-liam-lawson-has-been-a-revelation-as-he-earned-2027-racing-bulls-f1-deal/10875104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/andrea-stella-wants-mclaren-to-finally-make-peace-with-las-vegas/10873819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/andrea-stella-warns-f1-against-polarised-verdicts-after-record-352-overtake-las-vegas-spectacle/10877202/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -32079,6 +33534,7 @@
   "https://www.motorsport.com/f1/news/george-russell-drops-cryptic-hint-over-where-toto-wolff-stands-off-the-record-on-max-verstappen/10878290/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/george-russell-explains-late-race-crash-in-las-vegas-f1-victory-bid/10876718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/george-russell-gets-under-max-verstappens-skin-more-than-any-other-driver-says-f1-pundit/10877980/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/george-russell-impressed-by-exceptionally-fast-mclaren-as-rain-delays-lando-norris-floor-test/10875966/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/george-russell-is-looking-down-the-barrel-of-kimi-antonellis-raw-pace-says-allison/10874424/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/george-russell-las-vegas-qualifying-tow-was-too-difficult-to-orchestrate/10876314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -32180,6 +33636,7 @@
   "https://www.motorsport.com/f1/news/lisa-becomes-first-artist-to-design-f1-clothing-collection/10875419/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-calls-george-russells-2026-f1-season-a-complete-disaster-after-vegas-clash/10876885/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-dismisses-george-russell-las-vegas-clash-with-two-word-response/10876339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/max-verstappen-expects-tyres-with-no-rubber-left-in-qatar-despite-pirelli-simulations/10879025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-explains-why-hes-so-good-in-the-rain-in-brazil/10873830/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-i-really-thought-that-we-would-not-win-a-race-this-year/10875990/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -32203,6 +33660,7 @@
   "https://www.motorsport.com/f1/news/max-verstappens-deadpan-reaction-to-winning-f1s-overtake-of-the-month-award/10877217/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappens-snarky-revenge-on-george-russell-hes-so-far-below-my-level/10876804/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mclaren-flags-the-crucial-early-stop-trap-inside-qatars-raised-27-lap-tire-rule/10877828/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/mclaren-pushes-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878970/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mclaren-to-upgrade-mcl40-car-at-its-bogey-f1-track-las-vegas/10874307/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mercedes-and-audi-unveil-adidas-collections-for-f1-las-vegas-grand-prix/10874493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mercedes-boss-toto-wolff-reveals-his-heavy-lifting-routine-and-zero-supplement-diet/10874994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -32217,6 +33675,7 @@
   "https://www.motorsport.com/f1/news/nico-rosberg-rules-george-russell-out-of-2027-f1-title-fight-he-dug-himself-into-a-mental-hole/10877719/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/nike-joins-f1-as-apparel-partner/10875754/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/oliver-bearman-disappointed-and-frustrated-by-2027-f1-contract-delay-no-excuses/10875398/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/oliver-bearman-feels-stupid-for-celebrating-11th-in-f1-qatar-gp-qualifying/10878999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/oliver-bearman-locks-in-haas-f1-seat-as-2027-grid-officially-set/10877802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/oscar-piastri-addresses-management-plans-after-mark-webber-split/10875654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/oscar-piastri-admits-he-is-missing-the-stress-of-an-f1-title-fight/10873816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -32281,6 +33740,7 @@
   "https://www.motorsport.com/f1/news/why-fernando-alonso-reported-a-broken-engine-in-las-vegas-but-honda-cant-find-an-issue/10878119/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/why-ferrari-believes-written-rules-wont-help-manage-charles-leclerc-and-lewis-hamilton/10877145/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/why-max-verstappen-has-ruled-out-indy-500-entry/10878029/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10878994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878755/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/why-mercedes-tow-plan-for-george-russell-fell-apart-in-las-vegas/10876341/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878544/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -32308,6 +33768,7 @@
   "https://www.planetf1.com/features/2026-qatar-grand-prix-predictions",
   "https://www.planetf1.com/features/george-russell-max-verstappen-punchbag",
   "https://www.planetf1.com/features/highest-f1-race-wins-totals",
+  "https://www.planetf1.com/features/isack-hadjar-max-verstappen-qatar-qualifying-telemetry",
   "https://www.planetf1.com/features/las-vegas-grand-prix-2026-conclusions",
   "https://www.planetf1.com/features/las-vegas-grand-prix-2026-driver-ratings",
   "https://www.planetf1.com/features/las-vegas-grand-prix-2026-predictions",
@@ -32316,6 +33777,7 @@
   "https://www.planetf1.com/features/top-10-highest-f1-win-percentages",
   "https://www.planetf1.com/features/winners-and-losers-2026-las-vegas-grand-prix",
   "https://www.planetf1.com/features/winners-losers-2026-las-vegas-grand-prix-qualifying",
+  "https://www.planetf1.com/features/winners-losers-2026-qatar-grand-prix-qualifying",
   "https://www.planetf1.com/home-page/opinion-liam-lawson-to-mercedes",
   "https://www.planetf1.com/home-page/qatar-gp-george-russell-antonelli-mercedes-victory-gift",
   "https://www.planetf1.com/home-page/typical-fernando-alonso-aston-martin-boss-reacts-dakar-rally-confirmation",
@@ -32369,8 +33831,10 @@
   "https://www.planetf1.com/news/f1-las-vegas-gp-live-2026-race-updates",
   "https://www.planetf1.com/news/f1-las-vegas-weather-2026-rain-risk",
   "https://www.planetf1.com/news/f1-makes-major-announcement-over-v8-engine-return",
+  "https://www.planetf1.com/news/f1-news-fia-aston-martin-punishment-lewis-hamilton-qatar-gp-changes",
   "https://www.planetf1.com/news/f1-nike-deal",
   "https://www.planetf1.com/news/f1-one-lap-rule-stewards",
+  "https://www.planetf1.com/news/f1-points-all-time-rankings",
   "https://www.planetf1.com/news/f1-qatar-gp-live-2026-fp1-updates",
   "https://www.planetf1.com/news/f1-qatar-gp-live-2026-fp2-updates",
   "https://www.planetf1.com/news/f1-qatar-gp-live-2026-fp3-updates",
@@ -32396,6 +33860,7 @@
   "https://www.planetf1.com/news/fernando-alonso-aston-martin-las-vegas-grand-prix-2026-fp1",
   "https://www.planetf1.com/news/fernando-alonso-aston-martin-qatar-grand-prix-2026-fp1",
   "https://www.planetf1.com/news/fernando-alonso-dakar-rally-f1-retirement",
+  "https://www.planetf1.com/news/fernando-alonso-dakar-robust-aston-martin",
   "https://www.planetf1.com/news/fernando-alonso-delivers-honda-vow-aston-martin-claim",
   "https://www.planetf1.com/news/fernando-alonso-f1-v8-engines-retirement",
   "https://www.planetf1.com/news/fernando-alonso-honda-las-vegas-gp-retirement",
@@ -32481,6 +33946,7 @@
   "https://www.planetf1.com/news/kimi-antonelli-reveals-las-vegas-power-issue-cause",
   "https://www.planetf1.com/news/kimi-antonelli-salary-las-vegas-grand-prix",
   "https://www.planetf1.com/news/kimi-antonelli-salary-toto-wolff-mercedes-world-champion-reward",
+  "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-plea-mercedes-qatar-gp-team-orders",
   "https://www.planetf1.com/news/lance-stroll-honda-deficit-f1-2026-las-vegas-grand-prix",
   "https://www.planetf1.com/news/lance-stroll-honda-power-deficit-las-vegas-warning",
   "https://www.planetf1.com/news/lance-stroll-lower-back-injury-qatar-grand-prix-practice",
@@ -32492,6 +33958,7 @@
   "https://www.planetf1.com/news/lando-norris-las-vegas-overtakes-stat",
   "https://www.planetf1.com/news/lando-norris-mclaren-apology-qatar-gp-issue",
   "https://www.planetf1.com/news/lando-norris-mclaren-flaw-las-vegas-qualifying",
+  "https://www.planetf1.com/news/lando-norris-qatar-gp-qualifying-problem",
   "https://www.planetf1.com/news/lando-norris-ted-kravitz-max-verstappen-george-russell-rivalry",
   "https://www.planetf1.com/news/las-vegas-action-defended-max-verstappen-mario-kart-criticism",
   "https://www.planetf1.com/news/las-vegas-gp-overtaking-verstappen-bortoleto-criticism",
@@ -32524,6 +33991,7 @@
   "https://www.planetf1.com/news/lewis-hamilton-leadership-questioned-max-verstappen-ferrari-solution",
   "https://www.planetf1.com/news/lewis-hamilton-max-verstappen-attitude-comparison-george-russell",
   "https://www.planetf1.com/news/lewis-hamilton-reveals-charles-leclerc-ferrari-differences-plan",
+  "https://www.planetf1.com/news/lewis-hamilton-rues-ferrari-qatar-qualifying",
   "https://www.planetf1.com/news/lews-hamilton-leclerc-ferrari-rules-engagement-debate",
   "https://www.planetf1.com/news/liam-lawson-buried-las-vegas-qualifying",
   "https://www.planetf1.com/news/liam-lawson-f1-2028-natural-progression-racing-bulls",
@@ -32540,6 +34008,7 @@
   "https://www.planetf1.com/news/max-verstappen-compares-vegas-mayhem-to-mario-kart",
   "https://www.planetf1.com/news/max-verstappen-fia-george-russell-las-vegas-grand-prix-2026-fp3",
   "https://www.planetf1.com/news/max-verstappen-fia-punishment-george-russell-las-vegas-grand-prix-david-croft",
+  "https://www.planetf1.com/news/max-verstappen-fia-stewards-2026-qatar-grand-prix-meeting",
   "https://www.planetf1.com/news/max-verstappen-george-russell-argument-guenther-steiner",
   "https://www.planetf1.com/news/max-verstappen-george-russell-argument-response",
   "https://www.planetf1.com/news/max-verstappen-george-russell-far-below-my-level",
@@ -32552,6 +34021,7 @@
   "https://www.planetf1.com/news/max-verstappen-las-vegas-tactic-uncovered-red-bull",
   "https://www.planetf1.com/news/max-verstappen-mclaren-revelation-lando-norris",
   "https://www.planetf1.com/news/max-verstappen-named-mercedes-biggest-2027-threat",
+  "https://www.planetf1.com/news/max-verstappen-qatar-gp-qualifying-silver-lining",
   "https://www.planetf1.com/news/max-verstappen-race-engineer-gianpiero-lambiase-red-bull-farewell",
   "https://www.planetf1.com/news/max-verstappen-red-bull-balance-issue-las-vegas-gp",
   "https://www.planetf1.com/news/max-verstappen-red-bull-damage-isack-hadjar-qatar-grand-prix",
@@ -32567,11 +34037,14 @@
   "https://www.planetf1.com/news/mclaren-highlights-key-lando-norris-trait",
   "https://www.planetf1.com/news/mclaren-las-vegas-top-speed-deficit-revealed",
   "https://www.planetf1.com/news/mclaren-las-vegas-upgrades-foundations-2027-f1-car",
+  "https://www.planetf1.com/news/mclaren-mercedes-qatar-pace-f1-rivals",
   "https://www.planetf1.com/news/mclaren-red-bull-f1-2026-gains-under-scrutiny-sainz",
   "https://www.planetf1.com/news/mercedes-aduo-upgrade-las-vegas-kimi-antonelli",
   "https://www.planetf1.com/news/mercedes-ferrari-rubbish-race",
   "https://www.planetf1.com/news/mercedes-george-russell-role-kimi-antonelli-f1-success",
+  "https://www.planetf1.com/news/mercedes-george-russell-talks-max-verstappen-spat",
   "https://www.planetf1.com/news/mercedes-reveals-brazilian-gp-investigation-findings",
+  "https://www.planetf1.com/news/mercedes-reveals-george-russell-qatar-gp-damage",
   "https://www.planetf1.com/news/mercedes-reveals-w17-upgrades-consequences",
   "https://www.planetf1.com/news/mercedes-upgrade-fail-toto-wolff-red-bull-f1-2027",
   "https://www.planetf1.com/news/michael-schumacher-ferrari-f2004-499p-modificata-crash",
@@ -32579,12 +34052,14 @@
   "https://www.planetf1.com/news/michael-schumacher-mercedes-f1-worse-at-theory-nico-rosberg",
   "https://www.planetf1.com/news/nico-hulkenberg-fia-penalty-audi-f1-2026-brazilian-grand-prix",
   "https://www.planetf1.com/news/nico-rosberg-george-russell-2027-title-prediction",
+  "https://www.planetf1.com/news/oliver-bearman-drops-f1-future-hint-ferrari-tension",
   "https://www.planetf1.com/news/oliver-bearman-frustrated-by-haas-contract-delay-as-f1-2027-uncertainty-continues",
   "https://www.planetf1.com/news/oliver-bearman-haas-f1-2027-confirmation",
   "https://www.planetf1.com/news/oliver-bearman-haas-las-vegas-grand-prix-2026-fp1",
   "https://www.planetf1.com/news/oliver-bearman-las-vegas-gp-joke-haas-situation",
   "https://www.planetf1.com/news/oscar-piastri-f1-2026-struggles",
   "https://www.planetf1.com/news/oscar-piastri-fia-las-vegas-grand-prix-2026-penalty",
+  "https://www.planetf1.com/news/oscar-piastri-hamilton-rosberg-joke-mercedes-question",
   "https://www.planetf1.com/news/oscar-piastri-mark-webber-split-reaction",
   "https://www.planetf1.com/news/oscar-piastri-mclaren-2025-f1-title-collapse-mistakes",
   "https://www.planetf1.com/news/oscar-piastri-mclaren-f1-2027-title",
@@ -32608,12 +34083,16 @@
   "https://www.planetf1.com/news/the-las-vegas-grand-prix-will-be-streamed-free-in-major-broadcast-change",
   "https://www.planetf1.com/news/toto-wolff-george-russell-max-verstappen-las-vegas-battle",
   "https://www.planetf1.com/news/toto-wolff-george-russell-perfect-position-las-vegas-pole",
+  "https://www.planetf1.com/news/toto-wolff-mercedes-kimi-antonelli-qatar-qualifying-request",
   "https://www.planetf1.com/news/toto-wolff-ron-dennis-frank-williams-f1-title-record",
   "https://www.planetf1.com/news/ugo-ugochukwu-f2-announcement-qatar",
   "https://www.planetf1.com/news/valtteri-bottas-cadillac-f1-2027-announcement",
   "https://www.planetf1.com/news/valtteri-bottas-colton-herta-cadillac-f1-2027-announcement",
+  "https://www.planetf1.com/news/williams-explain-financial-breach-fia-verdict",
   "https://www.planetf1.com/news/williams-las-vegas-grand-prix-2026-livery",
   "https://www.planetf1.com/news/williams-response-fia-cost-cap-breach",
+  "https://www.planetf1.com/qatar-grand-prix/lewis-hamilton-ferrari-year-behind-rivals-qatar-qualifying",
+  "https://www.planetf1.com/qatar-grand-prix/red-bull-isack-hadjar-qatar-issue-admission",
   "https://www.planetf1.com/racing-bulls/formula-1-driver-lego-figures",
   "https://www.planetf1.com/sponsored/f1-black-friday-deals-2026-best-mclaren-mercedes-red-bull-sales",
   "https://www.racefans.net/2026/11/09/spotlight-fia-president-ben-sulayem-planning-to-remove-age-limits-for-office-holders/",
@@ -32726,6 +34205,7 @@
   "https://www.racefans.net/2026/11/26/we-need-to-find-another-solution-to-ferrari-driver-clashes-admits-leclerc/",
   "https://www.racefans.net/2026/11/27/antonelli-leads-another-mercedes-one-two-despite-red-flag-interruptions/",
   "https://www.racefans.net/2026/11/27/antonelli-quickest-by-half-a-second-on-medium-tyre-compound-in-first-practice/",
+  "https://www.racefans.net/2026/11/27/court-of-appeal-rejects-audis-call-for-tsunoda-penalty-in-italian-grand-prix/",
   "https://www.racefans.net/2026/11/27/f1s-nascar-style-racing-at-las-vegas-wont-disappear-in-2027-say-teams/",
   "https://www.racefans.net/2026/11/27/not-worth-thinking-about-being-able-to-beat-mercedes-even-with-new-floor-norris/",
   "https://www.racefans.net/2026/11/27/on-this-day-abu-dhabi-grand-prix/",
@@ -32734,10 +34214,17 @@
   "https://www.racefans.net/2026/11/27/spotlight-some-f1-broadcasters-choose-not-to-attend-qatar-grand-prix/",
   "https://www.racefans.net/2026/11/27/spotlight-why-the-best-thing-about-las-vegas-for-antonelli-is-its-f1-track/",
   "https://www.racefans.net/2026/11/27/vowles-explains-why-williams-exceeded-f1s-cost-cap-by-627000/",
+  "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
   "https://www.racefans.net/2026/11/28/antonelli-and-mercedes-complete-clean-sweep-of-practice-sessions-in-losail/",
+  "https://www.racefans.net/2026/11/28/camara-handed-three-place-grid-drop-for-impeding-bortoleto/",
   "https://www.racefans.net/2026/11/28/featured-comment-ferrari-drivers-must-know-more-incidents-will-lead-to-repercussion/",
   "https://www.racefans.net/2026/11/28/formula-1-planning-new-engine-development-freeze-before-2030-rules-change/",
+  "https://www.racefans.net/2026/11/28/hadjar-says-red-bull-could-have-done-better-despite-beating-verstappen/",
+  "https://www.racefans.net/2026/11/28/russell-beats-frustrated-antonelli-for-pole-as-mercedes-dominate-losail-qualifying/",
   "https://www.racefans.net/2026/11/28/spotlight-formula-1-could-reintroduce-drs-along-with-v8-turbo-hybrids-in-2030/",
+  "https://www.racefans.net/2026/11/28/substantially-quicker-turn-12-approach-causing-immense-tyre-wear-russell/",
+  "https://www.racefans.net/2026/11/28/video-ben-sulayem-asks-drivers-if-qatar-is-more-dangerous-than-other-f1-venues/",
+  "https://www.racefans.net/2026/11/28/wolff-explains-why-mercedes-did-not-follow-antonellis-request-in-qualifying/",
   "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-in-pictures/",
   "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-interactive-data-lap-charts-times-and-tyres/",
   "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/",
@@ -32758,6 +34245,7 @@
   "https://www.skysports.com/f1/live-blog/12433/13615079/f1-las-vegas-gp-live-race-updates-results-stream-and-highlights-from-21st-round-of-2026-formula-1-season-in-usa",
   "https://www.skysports.com/f1/live-blog/12433/13617151/f1-qatar-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-at-lusail-international-circuit",
   "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
+  "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
   "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
   "https://www.skysports.com/f1/news/12433/13609697/toto-wolff-proud-of-mercedes-turnaround-after-winning-f1-2026-constructors-championship-at-sao-paulo-grand-prix",
   "https://www.skysports.com/f1/news/12433/13609700/lewis-hamilton-ferrari-driver-says-he-overrode-teams-pit-call-due-to-lack-of-information-provided-as-rain-fell-during-sao-paulo-gp",
@@ -32820,7 +34308,9 @@
   "https://www.skysports.com/f1/news/12433/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race",
   "https://www.skysports.com/f1/news/12433/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
   "https://www.skysports.com/f1/news/12433/13617922/george-russell-says-he-did-not-want-to-be-gifted-qatar-grand-prix-victory-from-kimi-antonelli-after-sustaining-massive-damage",
+  "https://www.skysports.com/f1/news/12433/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
   "https://www.skysports.com/football/news/12433/13611406/the-fast-and-the-curious-an-f1-podcast-with-greg-james-betty-glover-and-christian-hewgill",
+  "https://www.the-race.com/business/50-year-old-structure-led-williams-to-f1-cost-cap-breach/",
   "https://www.the-race.com/business/f1-cultural-relevance-beats-us-competition-nascar-indycar/",
   "https://www.the-race.com/business/f1-handling-impossible-balancing-act-better-than-you-might-think/",
   "https://www.the-race.com/business/f1-pitwall-data-delivery-has-doubled-in-speed-since-2024/",
@@ -32858,6 +34348,7 @@
   "https://www.the-race.com/formula-1/f1-2026-las-vegas-grand-prix-race-result/",
   "https://www.the-race.com/formula-1/f1-2026-las-vegas-grand-prix-winners-losers/",
   "https://www.the-race.com/formula-1/f1-2026-qatar-gp-starting-grid-after-two-penalties/",
+  "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-everything-we-learned/",
   "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-practice-results/",
   "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-qualifying-results/",
   "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/",
@@ -32869,6 +34360,7 @@
   "https://www.the-race.com/formula-1/f1-las-vegas-gp-max-verstappen-wins-ferrari-drivers-collide/",
   "https://www.the-race.com/formula-1/f1-poised-to-take-crucial-step-towards-v8-engines-return/",
   "https://www.the-race.com/formula-1/f1-push-to-pass-overtaking-warning-macau-gp/",
+  "https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate/",
   "https://www.the-race.com/formula-1/f1-still-very-small-in-us-domenicali/",
   "https://www.the-race.com/formula-1/f1-to-use-full-time-stewards-from-2027/",
   "https://www.the-race.com/formula-1/f1-v8-future-alternative-framework-gary-anderson/",
@@ -32879,11 +34371,13 @@
   "https://www.the-race.com/formula-1/fia-used-a-game-to-get-f1-drivers-feedback-on-2026-incidents/",
   "https://www.the-race.com/formula-1/ford-real-role-in-building-f1-best-engine/",
   "https://www.the-race.com/formula-1/george-russell-denies-pierre-gasly-wet-las-vegas-gp-fp2/",
+  "https://www.the-race.com/formula-1/haas-first-2027-flip-flop-f1-wing-gary-anderson-verdict/",
   "https://www.the-race.com/formula-1/hankook-emerges-with-serious-f1-tyre-supply-push/",
   "https://www.the-race.com/formula-1/herta-ends-difficult-f2-season-early/",
   "https://www.the-race.com/formula-1/honda-cant-find-alonsos-broken-engine-issue-again/",
   "https://www.the-race.com/formula-1/honda-f1-new-reliability-problem-might-not-cure-before-2026-end/",
   "https://www.the-race.com/formula-1/how-f1-2026-team-mates-are-comparing-in-qualifying/",
+  "https://www.the-race.com/formula-1/i-teared-up-f1-drivers-react-marc-marquez-retirement/",
   "https://www.the-race.com/formula-1/i-was-overconfident-antonelli-battling-post-title-hangover/",
   "https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle/",
   "https://www.the-race.com/formula-1/liam-lawson-2027-f1-extension-our-verdict/",
