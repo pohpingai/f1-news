@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-02T07:34:45Z",
+ "updated": "2026-12-03T09:50:37Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rfede93e8",
+   "claim": "Hankook reportedly is preparing a bid to become Formula 1's official tyre supplier from 2029.",
+   "people": [
+    "Hankook"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-11-28T08:00:03Z",
+   "last_seen": "2026-11-30T12:57:00Z",
+   "sources": [
+    {
+     "title": "Hankook poised to enter race for F1 tyre supply contract",
+     "source": "Autosport",
+     "date": "2026-11-28T08:00:03Z",
+     "link": "https://www.autosport.com/f1/news/hankook-poised-to-enter-race-for-f1-tyre-supply-contract/10878399/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+     "title": "Hankook tipped to enter race for F1 tyre supply contract",
+     "source": "Motorsport.com",
+     "date": "2026-11-28T08:00:03Z",
+     "link": "https://www.motorsport.com/f1/news/hankook-tipped-to-enter-race-for-f1-tyre-supply-contract/10878383/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Hankook's bid for F1 tyre supply - what you need to know",
+     "source": "The Race",
+     "date": "2026-11-28T08:00:44Z",
+     "link": "https://www.the-race.com/formula-1/hankook-emerges-with-serious-f1-tyre-supply-push/"
+    },
+    {
+     "title": "New manufacturer plotting first-ever F1 entry in 2029",
+     "source": "GPFans",
+     "date": "2026-11-30T12:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093501/new-manufacturer-hankook-tyres-first-f1-entry-2029-bridgestone-pirelli/"
+    }
+   ],
+   "cards": [
+    "cc23acab9",
+    "c17777143"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-28T09:49:14Z",
+     "event": "created",
+     "detail": "First seen: Autosport (2026-11-28); Motorsport.com (2026-11-28); The Race (2026-11-28)",
+     "reason": "No known rumour covers a Hankook bid for the F1 tyre supply contract, so this is a new rumour.",
+     "card": "Hankook reportedly preparing bid for F1 tyre supply contract"
+    },
+    {
+     "time": "2026-12-03T09:50:37Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-11-30)",
+     "reason": "N1 says Hankook is reportedly plotting its first F1 tyre entry in 2029, which is the same claim as R4 that Hankook is preparing a bid to become the official tyre supplier from 2029.",
+     "card": "Hankook reportedly plotting first F1 tyre entry in 2029"
+    }
+   ]
+  },
   {
    "id": "r00d9791b",
    "claim": "F1 drivers could reportedly be given two laps to surrender a position after gaining an advantage off track, under a proposed one-lap rule.",
@@ -111,50 +169,6 @@
    ]
   },
   {
-   "id": "rfede93e8",
-   "claim": "Hankook reportedly is preparing a bid to become Formula 1's official tyre supplier from 2029.",
-   "people": [
-    "Hankook"
-   ],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-11-28T08:00:03Z",
-   "last_seen": "2026-11-28T08:00:44Z",
-   "sources": [
-    {
-     "title": "Hankook poised to enter race for F1 tyre supply contract",
-     "source": "Autosport",
-     "date": "2026-11-28T08:00:03Z",
-     "link": "https://www.autosport.com/f1/news/hankook-poised-to-enter-race-for-f1-tyre-supply-contract/10878399/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-     "title": "Hankook tipped to enter race for F1 tyre supply contract",
-     "source": "Motorsport.com",
-     "date": "2026-11-28T08:00:03Z",
-     "link": "https://www.motorsport.com/f1/news/hankook-tipped-to-enter-race-for-f1-tyre-supply-contract/10878383/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-    },
-    {
-     "title": "Hankook's bid for F1 tyre supply - what you need to know",
-     "source": "The Race",
-     "date": "2026-11-28T08:00:44Z",
-     "link": "https://www.the-race.com/formula-1/hankook-emerges-with-serious-f1-tyre-supply-push/"
-    }
-   ],
-   "cards": [
-    "cc23acab9"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-28T09:49:14Z",
-     "event": "created",
-     "detail": "First seen: Autosport (2026-11-28); Motorsport.com (2026-11-28); The Race (2026-11-28)",
-     "reason": "No known rumour covers a Hankook bid for the F1 tyre supply contract, so this is a new rumour.",
-     "card": "Hankook reportedly preparing bid for F1 tyre supply contract"
-    }
-   ]
-  },
-  {
    "id": "r42c77922",
    "claim": "Charles Leclerc could reportedly be set for a move to Aston Martin, reportedly worth €70m a year.",
    "people": [
@@ -162,7 +176,7 @@
     "Aston Martin"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-27T07:58:00Z",
    "last_seen": "2026-11-27T07:58:00Z",
    "sources": [
@@ -484,47 +498,13 @@
    ]
   },
   {
-   "id": "r7629d743",
-   "claim": "Lewis Hamilton could reportedly leave Ferrari to return to McLaren.",
-   "people": [
-    "Lewis Hamilton",
-    "Ferrari",
-    "McLaren"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-18T19:57:00Z",
-   "last_seen": "2026-11-18T19:57:00Z",
-   "sources": [
-    {
-     "title": "Lewis Hamilton and a shock return to McLaren - how F1 star could ditch Ferrari for move home",
-     "source": "GPFans",
-     "date": "2026-11-18T19:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093028/f1-lewis-hamilton-mclaren-return-ferrari-2028-contract-issues/"
-    }
-   ],
-   "cards": [
-    "c4987cfb6"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-19T01:41:23Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-11-18)",
-     "reason": "The known rumours about Hamilton concern his Los Angeles base and Ferrari's 2027 lead driver choice, but none covers Hamilton leaving Ferrari for a McLaren return.",
-     "card": "Hamilton could leave Ferrari for a McLaren return, speculation suggests"
-    }
-   ]
-  },
-  {
    "id": "r848d9a17",
    "claim": "Ugo Ugochukwu could reportedly make his F2 debut at the Qatar Grand Prix.",
    "people": [
     "Ugo Ugochukwu"
    ],
    "status": "Confirmed",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-23T16:18:56Z",
    "last_seen": "2026-11-27T17:49:16Z",
    "sources": [
@@ -586,7 +566,7 @@
     "Haas"
    ],
    "status": "Confirmed",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-23T08:44:00Z",
    "last_seen": "2026-11-27T16:24:00Z",
    "sources": [
@@ -942,6 +922,46 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "r7629d743",
+   "claim": "Lewis Hamilton could reportedly leave Ferrari to return to McLaren.",
+   "people": [
+    "Lewis Hamilton",
+    "Ferrari",
+    "McLaren"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-18T19:57:00Z",
+   "last_seen": "2026-11-18T19:57:00Z",
+   "sources": [
+    {
+     "title": "Lewis Hamilton and a shock return to McLaren - how F1 star could ditch Ferrari for move home",
+     "source": "GPFans",
+     "date": "2026-11-18T19:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093028/f1-lewis-hamilton-mclaren-return-ferrari-2028-contract-issues/"
+    }
+   ],
+   "cards": [
+    "c4987cfb6"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-19T01:41:23Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-18)",
+     "reason": "The known rumours about Hamilton concern his Los Angeles base and Ferrari's 2027 lead driver choice, but none covers Hamilton leaving Ferrari for a McLaren return.",
+     "card": "Hamilton could leave Ferrari for a McLaren return, speculation suggests"
+    },
+    {
+     "time": "2026-12-03T09:50:37Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2004,6 +2024,66 @@
   "c1267811b": "1|Reported",
   "ced46e9ef": "1|Reported",
   "cd64ab989": "1|Reported",
-  "ce287815d": "1|Confirmed"
+  "ce287815d": "1|Confirmed",
+  "c17777143": "1|Rumour",
+  "cf3aa0b3f": "2|Reported",
+  "ca19a3d22": "4|Reported",
+  "c08060638": "1|Reported",
+  "ceaff9ab3": "1|Reported",
+  "c41cef091": "1|Reported",
+  "c2bdf8d44": "4|Reported",
+  "c2d7bcf35": "1|Confirmed",
+  "c987c3b8d": "1|Reported",
+  "c5d78c2b6": "1|Reported",
+  "c139e23ee": "1|Reported",
+  "cce94d475": "1|Reported",
+  "c1754c129": "1|Reported",
+  "cab3539b1": "1|Reported",
+  "ca9911814": "2|Reported",
+  "ca1ca260b": "2|Reported",
+  "ca83ceec1": "3|Reported",
+  "cfd2c821b": "1|Reported",
+  "c8356e0b2": "1|Reported",
+  "c70718133": "1|Reported",
+  "c3e904ac3": "1|Reported",
+  "c6ed80378": "1|Reported",
+  "c8b8dda51": "2|Reported",
+  "ca469b014": "1|Reported",
+  "ce05ac4a8": "1|Reported",
+  "cbe1fcf68": "5|Reported",
+  "cb2fd2a4c": "1|Confirmed",
+  "c60e2966e": "1|Reported",
+  "cb159f042": "1|Reported",
+  "ce4e00d45": "2|Reported",
+  "ca169edf2": "1|Reported",
+  "ca1ece787": "1|Reported",
+  "cc1d19bb5": "2|Reported",
+  "c7804d86f": "1|Reported",
+  "c21c9cc99": "3|Confirmed",
+  "cf928dd86": "3|Reported",
+  "c7f4785d4": "1|Reported",
+  "cae1674b2": "1|Reported",
+  "c691af43f": "1|Reported",
+  "cc7e1e5b9": "1|Reported",
+  "c4d70f2a3": "1|Reported",
+  "c5df9dc48": "1|Reported",
+  "c19dfe13f": "1|Confirmed",
+  "c65c395a0": "2|Reported",
+  "c59867c7a": "2|Reported",
+  "c6b957a34": "1|Reported",
+  "cb526fd8b": "3|Confirmed",
+  "c37b5c108": "2|Confirmed",
+  "ca27fef5a": "1|Reported",
+  "c897cb98f": "1|Reported",
+  "ce4e7d04d": "1|Reported",
+  "c18794447": "1|Confirmed",
+  "c60194e7e": "1|Reported",
+  "ca7002202": "3|Confirmed",
+  "c08326431": "1|Confirmed",
+  "cd33a43a8": "1|Reported",
+  "cdcb6e28b": "1|Reported",
+  "ce09b16c0": "1|Reported",
+  "ca830ec8d": "1|Confirmed",
+  "c4a4caed6": "1|Confirmed"
  }
 }
