@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-04T07:07:01Z",
+ "updated": "2026-12-04T16:41:19Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "ra50e707d",
+   "claim": "Honda's 2027 engine could reportedly bring further problems for Aston Martin.",
+   "people": [
+    "Honda",
+    "Aston Martin"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-04T16:28:00Z",
+   "last_seen": "2026-12-04T16:28:00Z",
+   "sources": [
+    {
+     "title": "Honda has bad news for Aston Martin for their 2027 F1 engine",
+     "source": "GPFans",
+     "date": "2026-12-04T16:28:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093724/f1-aston-martin-honda-expectations-start-season-updates-power-unit/"
+    }
+   ],
+   "cards": [
+    "c9f2278e4"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-04T16:41:19Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-04)",
+     "reason": "The card reports struggles with Honda's engine partnership with Aston Martin, which is not covered by any known rumour about Aston Martin, Krack, Ocon or other listed topics.",
+     "card": "Honda's bad news for Aston Martin's 2027 engine"
+    }
+   ]
+  },
   {
    "id": "ra54e439a",
    "claim": "Aston Martin team chief Mike Krack could reportedly leave the team ahead of the 2027 season, with a replacement reportedly lined up.",
@@ -531,39 +564,6 @@
    ]
   },
   {
-   "id": "r2b8c86a2",
-   "claim": "Ferrari's 2027 driver line-up is reportedly deadlocked, with only one seat technically available and the favourite for it reportedly unhappy, while Lewis Hamilton's future is unclear.",
-   "people": [
-    "Ferrari",
-    "Lewis Hamilton"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-20T09:56:00Z",
-   "last_seen": "2026-11-20T09:56:00Z",
-   "sources": [
-    {
-     "title": "F1 star in Ferrari deadlock as Lewis Hamilton future complicates driver lineup",
-     "source": "GPFans",
-     "date": "2026-11-20T09:56:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093071/f1-ollie-bearman-ferrari-lewis-hamilton-2027-haas-new-contract/"
-    }
-   ],
-   "cards": [
-    "c6f9dd1d1"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-20T18:19:38Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-11-20)",
-     "reason": "It concerns Ferrari's 2027 driver situation like the known Ferrari lead-driver rumour (R4), but it describes a seat deadlock rather than the specific lead-driver choice, so it is not clearly the same claim.",
-     "card": "Ferrari driver deadlock complicates 2027 seat as Hamilton's future is unclear"
-    }
-   ]
-  },
-  {
    "id": "r848d9a17",
    "claim": "Ugo Ugochukwu could reportedly make his F2 debut at the Qatar Grand Prix.",
    "people": [
@@ -988,6 +988,45 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "r2b8c86a2",
+   "claim": "Ferrari's 2027 driver line-up is reportedly deadlocked, with only one seat technically available and the favourite for it reportedly unhappy, while Lewis Hamilton's future is unclear.",
+   "people": [
+    "Ferrari",
+    "Lewis Hamilton"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-20T09:56:00Z",
+   "last_seen": "2026-11-20T09:56:00Z",
+   "sources": [
+    {
+     "title": "F1 star in Ferrari deadlock as Lewis Hamilton future complicates driver lineup",
+     "source": "GPFans",
+     "date": "2026-11-20T09:56:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093071/f1-ollie-bearman-ferrari-lewis-hamilton-2027-haas-new-contract/"
+    }
+   ],
+   "cards": [
+    "c6f9dd1d1"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-20T18:19:38Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-20)",
+     "reason": "It concerns Ferrari's 2027 driver situation like the known Ferrari lead-driver rumour (R4), but it describes a seat deadlock rather than the specific lead-driver choice, so it is not clearly the same claim.",
+     "card": "Ferrari driver deadlock complicates 2027 seat as Hamilton's future is unclear"
+    },
+    {
+     "time": "2026-12-04T16:41:19Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2116,7 +2155,7 @@
   "c8b8dda51": "2|Reported",
   "ca469b014": "1|Reported",
   "ce05ac4a8": "1|Reported",
-  "cbe1fcf68": "10|Reported",
+  "cbe1fcf68": "11|Reported",
   "cb2fd2a4c": "1|Confirmed",
   "c60e2966e": "1|Reported",
   "cb159f042": "1|Reported",
@@ -2164,7 +2203,7 @@
   "c5f97a2ab": "6|Reported",
   "c9c14f8df": "1|Reported",
   "c81821e69": "1|Reported",
-  "c87a96210": "2|Confirmed",
+  "c87a96210": "3|Confirmed",
   "cfc8f8172": "1|Reported",
   "cd43016ac": "1|Reported",
   "cae7464d6": "1|Reported",
@@ -2186,6 +2225,21 @@
   "ca77d1ff2": "1|Reported",
   "cfd9dd745": "1|Reported",
   "c3d6da944": "1|Reported",
-  "c00fb248a": "1|Reported"
+  "c00fb248a": "1|Reported",
+  "c9f2278e4": "1|Rumour",
+  "c6eea3b4e": "1|Reported",
+  "cefbc654f": "3|Confirmed",
+  "c2a737049": "4|Confirmed",
+  "c7efe0607": "1|Reported",
+  "cb326a1fc": "4|Reported",
+  "c0b7ca1f3": "1|Confirmed",
+  "cab922855": "2|Reported",
+  "c3f70a845": "1|Reported",
+  "c86a65cc0": "3|Reported",
+  "cdc854803": "1|Reported",
+  "c7a340662": "1|Reported",
+  "ca4c86750": "1|Confirmed",
+  "cccb1dd38": "1|Reported",
+  "c152ad272": "1|Confirmed"
  }
 }

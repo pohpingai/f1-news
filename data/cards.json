@@ -1,12 +1,674 @@
 {
- "updated": "2026-12-04T07:04:13Z",
+ "updated": "2026-12-04T16:38:24Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
-  "date": "2026-12-04",
-  "text": "Hamilton says he gave Ferrari a plan for fair battles with Leclerc, while Cadillac's Marcin Budkowski hits back at Toto Wolff over criticism of a possible team share sale.",
-  "written": "2026-12-04T07:04:13Z"
+  "date": "2026-12-05",
+  "text": "Norris edged Verstappen for fastest in Abu Dhabi FP2 as McLaren and Red Bull set the pace, while Stroll was penalised for impeding Piastri after a pit lane limiter mishap.",
+  "written": "2026-12-04T16:38:24Z"
  },
  "cards": [
+  {
+   "id": "cab922855",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "George Russell makes worrying Mercedes admission after Abu Dhabi GP practice",
+     "source": "Crash.net",
+     "date": "2026-12-04T15:35:00Z",
+     "link": "https://www.crash.net/f1/news/1111951/1/george-russell-makes-worrying-mercedes-admission-after-abu-dhabi-gp-practice",
+     "snippet": "George Russell has admitted Mercedes are struggling to match the pace of McLaren and Red Bull at the Abu Dhabi Grand Prix, just five days after securing a one-two finish in Qatar"
+    },
+    {
+     "title": "How Mercedes knew Abu Dhabi would be ‘a bit of a challenge’",
+     "source": "Formula1.com",
+     "date": "2026-12-04T16:38:19Z",
+     "link": "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK",
+     "snippet": "Mercedes were significantly off the pace set by McLaren and Red Bull during practice in Abu Dhabi, leading George Russell to admit that they had anticipated the lack of performance."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-04T16:38:24Z",
+     "added": [
+      "https://www.crash.net/f1/news/1111951/1/george-russell-makes-worrying-mercedes-admission-after-abu-dhabi-gp-practice",
+      "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK"
+     ],
+     "joined_existing": false,
+     "reason": "Both stories report the same Russell comments on Mercedes' pace in Abu Dhabi practice."
+    }
+   ],
+   "title": "Russell admits Mercedes off the pace in Abu Dhabi practice",
+   "summary": "George Russell said Mercedes are struggling to match the pace of McLaren and Red Bull in Abu Dhabi, just five days after a one-two finish in Qatar. He also said the team had anticipated a lack of performance at this weekend's track.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c86a65cc0",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "\"We need to find something extra\" – Red Bull surprised by McLaren's pace in Abu Dhabi",
+     "source": "Motorsport.com",
+     "date": "2026-12-04T16:12:42Z",
+     "link": "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi. Red Bull and McLaren are battling for third place in the constructors’…"
+    },
+    {
+     "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
+     "source": "Autosport",
+     "date": "2026-12-04T16:16:24Z",
+     "link": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "snippet": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi. Red Bull and McLaren are battling for third place in the constructors’…"
+    },
+    {
+     "title": "McLaren's pace 'surprised me' in Abu Dhabi practice – Hadjar",
+     "source": "Formula1.com",
+     "date": "2026-12-04T16:38:19Z",
+     "link": "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U",
+     "snippet": "Isack Hadjar admits that McLaren's pace during Friday practice ahead of the Abu Dhabi Grand Prix \"surprised me\", as Red Bull look to beat their rivals to third in the Constructors' Championship."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-04T16:38:24Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U"
+     ],
+     "joined_existing": false,
+     "reason": "The reports all cover Red Bull's reaction to McLaren's pace in Friday practice ahead of the Abu Dhabi Grand Prix."
+    }
+   ],
+   "title": "Red Bull surprised by McLaren's pace in Abu Dhabi practice",
+   "summary": "Red Bull and McLaren are battling for third place in the Constructors' Championship, and Red Bull feel they need to find something extra. Isack Hadjar said McLaren's pace during Friday practice 'surprised me'.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "cefbc654f",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "F1 – Norris narrowly beats Verstappen in FP2 as McLaren and Red Bull set the pace in Abu Dhabi",
+     "source": "FIA",
+     "date": "2026-12-04T15:11:00Z",
+     "link": "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
+     "snippet": "Lando Norris topped the timesheets in the second free practice session for the 2026 FIA Formula One Abu Dhabi Grand Prix, the McLaren driver edging out Max Verstappen as the two teams…"
+    },
+    {
+     "title": "Norris beats Verstappen to top spot in Abu Dhabi FP2",
+     "source": "Formula1.com",
+     "date": "2026-12-04T16:38:19Z",
+     "link": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
+     "snippet": "McLaren's Lando Norris returned to the top of the times in the second hour of practice at the Abu Dhabi Grand Prix."
+    },
+    {
+     "title": "AS IT HAPPENED: Second practice for the Abu Dhabi Grand Prix",
+     "source": "Formula1.com",
+     "date": "2026-12-04T16:38:19Z",
+     "link": "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-abu-dhabi-2026.1L8ctJI3T6pt8aQeASSkZL",
+     "snippet": "Live coverage of Friday's second practice session for the 2026 Abu Dhabi Grand Prix."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-04T16:38:24Z",
+     "added": [
+      "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
+      "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
+      "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-abu-dhabi-2026.1L8ctJI3T6pt8aQeASSkZL"
+     ],
+     "joined_existing": false,
+     "reason": "All three stories report the same FP2 timing result, with Norris narrowly ahead of Verstappen."
+    }
+   ],
+   "title": "Norris tops second Abu Dhabi practice ahead of Verstappen",
+   "summary": "Lando Norris was fastest in the second free practice session at Abu Dhabi, edging out Max Verstappen as McLaren and Red Bull set the pace. The session result was published in the official FIA report and in live coverage.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "cdc854803",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Piastri upbeat as McLaren eye Abu Dhabi pole",
+     "source": "Formula1.com",
+     "date": "2026-12-04T16:38:19Z",
+     "link": "https://www.formula1.com/en/latest/article/the-potential-is-definitely-there-piastri-encouraged-by-mclarens-pace-in-abu-dhabi-as-norris-tops-fp2.Oubv1npi0w85HAFnzz9rN",
+     "snippet": "Oscar Piastri was encouraged by McLaren’s pace in Abu Dhabi as Lando Norris topped FP2, with the team hopeful of challenging for pole position."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Piastri upbeat as McLaren eye Abu Dhabi pole",
+   "summary": "Oscar Piastri was encouraged by McLaren's pace in Abu Dhabi after Lando Norris topped FP2. He said the team is hopeful of challenging for pole position.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c7a340662",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Wolff explains key lessons learned in managing drivers",
+     "source": "Formula1.com",
+     "date": "2026-12-04T16:38:19Z",
+     "link": "https://www.formula1.com/en/latest/article/i-love-ego-if-its-channelled-in-the-right-way-wolff-explains-key-lessons-learned-in-managing-drivers.1Oufo5tQF6MyV1tnsDveFv",
+     "snippet": "Having gained experience of managing two competitive drivers within a team, Mercedes Team Principal Toto Wolff has shared his reflections on how to deal with such a situation."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Wolff shares lessons from managing two competitive drivers",
+   "summary": "Toto Wolff has reflected on his experience of managing two competitive drivers within one team. He shared what he has learned about handling that situation.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "ca4c86750",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "F2: Slater takes dominant pole in Abu Dhabi",
+     "source": "Formula1.com",
+     "date": "2026-12-04T16:38:19Z",
+     "link": "https://www.formula1.com/en/latest/article/f2-slater-takes-dominant-pole-dunne-third-and-tsolov-seventh-in-title-battle.1IaGBRRFmiw1uYua7CA81I",
+     "snippet": "Freddie Slater secured his first pole position in Formula 2 in dominant fashion on Friday around Yas Marina Circuit."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Slater takes dominant first F2 pole in Abu Dhabi",
+   "summary": "Freddie Slater secured his first Formula 2 pole position in dominant fashion at Yas Marina on Friday. The result was reported by Formula1.com.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "cccb1dd38",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Gasly honours Prost as he prepares for 200th Grand Prix start",
+     "source": "Formula1.com",
+     "date": "2026-12-04T16:38:19Z",
+     "link": "https://www.formula1.com/en/latest/article/its-been-a-wild-journey-gasly-honours-prost-as-he-reaches-his-200th-grand-prix-start.5lj6Vspjh9A6wtqxFmC10I",
+     "snippet": "Pierre Gasly has dedicated his Abu Dhabi Grand Prix helmet to four-time World Champion Alain Prost as he prepares to celebrate his 200th Grand Prix start."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Gasly honours Prost with helmet before 200th Grand Prix",
+   "summary": "Pierre Gasly has dedicated his Abu Dhabi Grand Prix helmet to four-time world champion Alain Prost. The gesture comes as Gasly prepares for his 200th Grand Prix start.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c152ad272",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Verstappen tops FP1 in Abu Dhabi from Leclerc and Hamilton",
+     "source": "Formula1.com",
+     "date": "2026-12-04T16:38:19Z",
+     "link": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl",
+     "snippet": "Max Verstappen finished fastest in Free Practice 1 ahead of the Abu Dhabi Grand Prix, the Dutchman beating Ferrari drivers Charles Leclerc and Lewis Hamilton."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Verstappen tops FP1 in Abu Dhabi ahead of Ferrari pair",
+   "summary": "Max Verstappen was fastest in Free Practice 1 ahead of the Abu Dhabi Grand Prix. He beat Ferrari's Charles Leclerc and Lewis Hamilton.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "cd41a0beb",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Play Higher or Lower for your chance to win 2027 GP tickets",
+     "source": "Formula1.com",
+     "date": "2026-12-04T16:38:19Z",
+     "link": "https://www.formula1.com/en/latest/article/play-our-new-higher-or-lower-game-for-your-chance-to-win-2027-grand-prix-tickets-week10.12bw6zIktsIz5b25U7ELLS",
+     "snippet": "Guess each driver's average qualifying position for your chance to win tickets to a race of your choice in 2027."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Play Higher or Lower to win 2027 Grand Prix tickets",
+   "summary": "Formula1.com is running a game in which fans guess each driver's average qualifying position. The prize is tickets to a race of the winner's choice in 2027.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c0409c20c",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Winners and losers from F1 2026 Abu Dhabi GP Friday practice",
+     "source": "The Race",
+     "date": "2026-12-04T16:37:19Z",
+     "link": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-friday-practice-winners-losers/",
+     "snippet": "Our winners and losers from the final Friday of F1 2026 in Abu Dhabi"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Winners and losers from Abu Dhabi GP Friday practice",
+   "summary": "The Race has picked its winners and losers from the final Friday of the 2026 season in Abu Dhabi. The article is a roundup of the day's practice.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c9f2278e4",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Honda has bad news for Aston Martin for their 2027 F1 engine",
+     "source": "GPFans",
+     "date": "2026-12-04T16:28:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093724/f1-aston-martin-honda-expectations-start-season-updates-power-unit/",
+     "snippet": "Aston Martin and Honda's F1 partnership has started just about as badly as it possibly could've, and their struggles might not be done yet."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Honda's bad news for Aston Martin's 2027 engine",
+   "summary": "GPFans reports that Aston Martin and Honda's F1 partnership has got off to a difficult start. It suggests the team's struggles may not be over.",
+   "disagreement": "",
+   "label": "Rumour",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c2a737049",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Stroll reprimanded for impeding Piastri after accidentally triggering pit lane speed limiter | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-12-04T15:14:49Z",
+     "link": "https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/",
+     "snippet": "Lance Stroll accidentally triggered his pit lane speed limiter by punching his steering wheel in frustration during practice."
+    },
+    {
+     "title": "Oscar Piastri delivers McLaren verdict after Stroll near-miss",
+     "source": "PlanetF1",
+     "date": "2026-12-04T15:55:34Z",
+     "link": "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-mclaren-stroll-near-miss",
+     "snippet": "Piastri's position isn't entirely accurate."
+    },
+    {
+     "title": "FIA confirms Lance Stroll punishment after Oscar Piastri investigation",
+     "source": "PlanetF1",
+     "date": "2026-12-04T16:14:36Z",
+     "link": "https://www.planetf1.com/news/fia-lance-stroll-oscar-piastri-abu-dhabi-grand-prix-2026-verdict",
+     "snippet": "The stewards have reached a decision."
+    },
+    {
+     "title": "Lance Stroll penalised for scary Oscar Piastri incident caused by bizarre gaffe",
+     "source": "Crash.net",
+     "date": "2026-12-04T16:18:54Z",
+     "link": "https://www.crash.net/f1/news/1111954/1/lance-stroll-penalised-scary-oscar-piastri-incident-caused-bizarre-gaffe",
+     "snippet": "Lance Stroll has been punished for his near-miss with Oscar Piastri in FP2."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-04T16:38:24Z",
+     "added": [
+      "https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/",
+      "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-mclaren-stroll-near-miss",
+      "https://www.planetf1.com/news/fia-lance-stroll-oscar-piastri-abu-dhabi-grand-prix-2026-verdict",
+      "https://www.crash.net/f1/news/1111954/1/lance-stroll-penalised-scary-oscar-piastri-incident-caused-bizarre-gaffe"
+     ],
+     "joined_existing": false,
+     "reason": "All stories cover the same FP2 incident in which Stroll impeded Piastri and the resulting stewards' decision."
+    }
+   ],
+   "title": "Stroll penalised for impeding Piastri after pit lane limiter incident",
+   "summary": "Lance Stroll accidentally triggered his pit lane speed limiter by punching his steering wheel in frustration during FP2, and the stewards have punished him for impeding Oscar Piastri. Piastri has also given his verdict on the near-miss.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c3f70a845",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "F1 - 2026 Abu Dhabi Grand Prix - Friday Press Conference Transcript",
+     "source": "FIA",
+     "date": "2026-12-04T16:00:00Z",
+     "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript",
+     "snippet": "TEAM REPRESENTATIVES - Toto WOLFF (Mercedes), Frédéric VASSEUR (Ferrari), Pedro DE LA ROSA (Aston Martin) Q: Pedro, why don't we start with you? It's fairly unusual for both race drivers…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Team bosses speak at Abu Dhabi Friday press conference",
+   "summary": "The FIA has published the transcript of Friday's press conference at the Abu Dhabi Grand Prix. Toto Wolff, Frederic Vasseur and Pedro de la Rosa answered questions.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "cbe1fcf68",
+   "created": "2026-12-03T09:47:21Z",
+   "stories": [
+    {
+     "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
+     "source": "Autosport",
+     "date": "2026-11-30T14:56:30Z",
+     "link": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "snippet": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all…"
+    },
+    {
+     "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
+     "source": "Motorsport.com",
+     "date": "2026-11-30T14:59:35Z",
+     "link": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares, one year into its F1 tenure, is \"exactly what we didn't want\" when F1 accepted an 11th expansion team, calling the team…"
+    },
+    {
+     "title": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
+     "source": "Motorsport.com",
+     "date": "2026-12-01T11:00:03Z",
+     "link": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Fresh off watching Mercedes dominate the 2026 Qatar Grand Prix with a 1–2 finish, Toto Wolff turned his fire toward an off-track saga threatening to reopen Formula 1’s bitterest expansion debate…"
+    },
+    {
+     "title": "Toto Wolff takes aim at potential Cadillac F1 sale with blunt warning",
+     "source": "PlanetF1",
+     "date": "2026-12-01T12:43:51Z",
+     "link": "https://www.planetf1.com/news/toto-wolff-cadillac-f1-sale-twg-global-ownership",
+     "snippet": "Toto Wolff has made his feelings clear about the possibility of Cadillac's majority ownership changing hands..."
+    },
+    {
+     "title": "Cadillac hits back at Wolff's attack on team sale prospect",
+     "source": "The Race",
+     "date": "2026-12-03T09:15:40Z",
+     "link": "https://www.the-race.com/business/cadillac-hits-back-at-wolffs-attack-on-team-sale-prospect/",
+     "snippet": "Cadillac team principal Marcin Budkowski says Mercedes boss Toto Wolff speculating about a potential sale of team shares was unnecessary and inappropriate"
+    },
+    {
+     "title": "Cadillac fires back at Toto Wolff accusations amid F1 team sale rumours",
+     "source": "Crash.net",
+     "date": "2026-12-03T09:52:38Z",
+     "link": "https://www.crash.net/f1/news/1111793/1/cadillac-fires-back-toto-wolff-accusations-amid-f1-team-sale-rumours",
+     "snippet": "Cadillac has responded after Mercedes boss Toto Wolff attacked the owners of the rival F1 team."
+    },
+    {
+     "title": "Cadillac hits back at Wolff not ‘necessary’ nor ‘appropriate’ attack on potential sale",
+     "source": "PlanetF1",
+     "date": "2026-12-03T11:35:19Z",
+     "link": "https://www.planetf1.com/news/cadillac-f1-sale-toto-wolff-marcin-budkowski",
+     "snippet": "\"I don't think it's necessary and appropriate.\""
+    },
+    {
+     "title": "Cadillac: Toto Wolff speculation on potential sale is \"unnecessary noise\"",
+     "source": "Motorsport.com",
+     "date": "2026-12-03T11:55:21Z",
+     "link": "https://www.motorsport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Cadillac team boss Marcin Budkowski says Mercedes F1 chief Toto Wolff's criticism of his team's ownership status is \"unnecessary noise\". The American squad's majority owner TWG Global is known to be…"
+    },
+    {
+     "title": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\"",
+     "source": "Autosport",
+     "date": "2026-12-03T11:58:40Z",
+     "link": "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "snippet": "Cadillac Formula 1 team boss Marcin Budkowski says Mercedes chief Toto Wolff's criticism of his squad's ownership status is \"unnecessary noise\". The American squad's majority owner TWG Global is…"
+    },
+    {
+     "title": "Cadillac boss hits back at Toto Wolff over $3bn team sale criticism",
+     "source": "GPFans",
+     "date": "2026-12-03T21:28:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093720/cadillac-marcin-budkowski-hits-back-toto-wolff-criticism-mark-walter-sale-stake-three-billion/",
+     "snippet": "Cadillac team principal Marcin Budkowski has hit back at Mercedes boss Toto Wolff following his scathing criticism in Qatar last weekend."
+    },
+    {
+     "title": "Toto Wolff softens Cadillac criticism but maintains concern over ownership stability",
+     "source": "Motorsport.com",
+     "date": "2026-12-04T15:46:42Z",
+     "link": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Mercedes Formula 1 CEO and team principal Toto Wolff has admitted he may have been \"a bit harsh\" in his criticism of Cadillac's ownership, but says F1 was promised long-term stability when it let the…"
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-03T09:47:21Z",
+     "added": [
+      "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.planetf1.com/news/toto-wolff-cadillac-f1-sale-twg-global-ownership"
+     ],
+     "joined_existing": false,
+     "reason": "All four report Wolff's comments on the mooted sale of TWG's Cadillac shares."
+    },
+    {
+     "time": "2026-12-03T09:47:21Z",
+     "added": [
+      "https://www.the-race.com/business/cadillac-hits-back-at-wolffs-attack-on-team-sale-prospect/"
+     ],
+     "joined_existing": true,
+     "reason": "The Cadillac report responds directly to the same Wolff comments about the potential sale of Cadillac team shares."
+    },
+    {
+     "time": "2026-12-04T07:04:13Z",
+     "added": [
+      "https://www.crash.net/f1/news/1111793/1/cadillac-fires-back-toto-wolff-accusations-amid-f1-team-sale-rumours",
+      "https://www.planetf1.com/news/cadillac-f1-sale-toto-wolff-marcin-budkowski",
+      "https://www.motorsport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+     ],
+     "joined_existing": true,
+     "reason": "All these reports cover Cadillac's response to Toto Wolff's comments about the possible sale of the team's majority ownership."
+    },
+    {
+     "time": "2026-12-04T07:04:13Z",
+     "added": [
+      "https://www.gpfans.com/en/f1-news/1093720/cadillac-marcin-budkowski-hits-back-toto-wolff-criticism-mark-walter-sale-stake-three-billion/"
+     ],
+     "joined_existing": true,
+     "reason": "The GPFans article reports the same Budkowski response to Wolff's criticism as the existing coverage."
+    },
+    {
+     "time": "2026-12-04T16:38:24Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+     ],
+     "joined_existing": true,
+     "reason": "Wolff's softened remarks are a follow-up to the same criticism of Cadillac's ownership and the team's reply."
+    }
+   ],
+   "title": "Cadillac and Toto Wolff trade barbs over team sale speculation",
+   "summary": "Toto Wolff criticised a possible quick sale of Cadillac's TWG Global shares as 'all show, no substance', and Cadillac's Marcin Budkowski called the speculation 'unnecessary noise'. Wolff has since said he may have been 'a bit harsh', while still voicing concern over ownership stability.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "cb326a1fc",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Fred Vasseur: Lewis Hamilton's Ferrari influence matters but \"he's not chief of strategy\"",
+     "source": "Motorsport.com",
+     "date": "2026-12-04T15:18:15Z",
+     "link": "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Ferrari team principal Fred Vasseur has played down Lewis Hamilton's claims about his influence at the Maranello outfit, insisting the seven-time world champion is \"not the chief designer\". After the…"
+    },
+    {
+     "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
+     "source": "Sky Sports",
+     "date": "2026-12-04T15:30:00Z",
+     "link": "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
+     "snippet": "Ferrari boss Frederic Vasseur says he will not \"copy and paste\" Lewis Hamilton's suggestions for the running of the team into action."
+    },
+    {
+     "title": "We have two drivers fighting to win, it’s “less the case” at Red Bull – Vasseur | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-12-04T15:36:32Z",
+     "link": "https://www.racefans.net/2026/12/04/we-have-two-drivers-fighting-to-win-its-less-the-case-at-red-bull-vasseur/",
+     "snippet": "Managing team mates is harder when both drivers are allowed to fight to win, says Ferrari team principal Frederic Vasseur."
+    },
+    {
+     "title": "Lewis Hamilton revelation over Ferrari plan draws response from Vasseur",
+     "source": "PlanetF1",
+     "date": "2026-12-04T15:38:35Z",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-plan-vasseur-response",
+     "snippet": "Lewis Hamilton has drawn a response from Ferrari over his attempted intervention in the team's racing rules."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-04T16:38:24Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
+      "https://www.racefans.net/2026/12/04/we-have-two-drivers-fighting-to-win-its-less-the-case-at-red-bull-vasseur/",
+      "https://www.planetf1.com/news/lewis-hamilton-ferrari-plan-vasseur-response"
+     ],
+     "joined_existing": false,
+     "reason": "All four stories carry Vasseur's on-record responses to Hamilton's claims about his input into Ferrari's racing rules."
+    }
+   ],
+   "title": "Vasseur plays down Hamilton's influence and plan at Ferrari",
+   "summary": "Ferrari team principal Frederic Vasseur said Lewis Hamilton's influence matters but that he is 'not chief of strategy', and that he will not 'copy and paste' Hamilton's suggestions. Vasseur also said managing team-mates is harder when both are allowed to fight to win.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c0b7ca1f3",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Norris heads Verstappen in Abu Dhabi practice",
+     "source": "BBC Sport",
+     "date": "2026-12-04T15:19:52Z",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+     "snippet": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Norris heads Verstappen in Abu Dhabi Friday practice",
+   "summary": "Lando Norris was fastest ahead of Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix. The report does not specify the session.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c7efe0607",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Martin Brundle ‘thrown out’ of Abu Dhabi T5 in live Sky F1 update",
+     "source": "PlanetF1",
+     "date": "2026-12-04T15:17:59Z",
+     "link": "https://www.planetf1.com/news/martin-brundle-f1-2026-abu-dhabi-grand-prix-turn-5-sky-f1",
+     "snippet": "Martin Brundle: \"I would normally say that I've been thrown out of better places than that, but...\""
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Martin Brundle 'thrown out' of Abu Dhabi T5 during live Sky update",
+   "summary": "Martin Brundle joked on live Sky F1 coverage that he had been 'thrown out' of the Abu Dhabi T5 area. He said he would normally claim to have been thrown out of better places.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c043b1561",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Five of the best Max Verstappen and Gianpiero Lambiase F1 radio exchanges",
+     "source": "Crash.net",
+     "date": "2026-12-04T15:14:15Z",
+     "link": "https://www.crash.net/f1/feature/1092971/1/five-best-max-verstappen-and-gianpiero-lambiase-f1-radio-exchanges",
+     "snippet": "Max Verstappen and Gianpiero Lambiase have provided plenty of F1 radio gold over the years."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Five of the best Verstappen and Lambiase F1 radio exchanges",
+   "summary": "Crash.net has picked out five of the best radio exchanges between Max Verstappen and Gianpiero Lambiase. The list comes ahead of their final race together in Abu Dhabi.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c87a96210",
+   "created": "2026-12-04T07:04:13Z",
+   "stories": [
+    {
+     "title": "Colton Herta will not be Cadillac reserve driver in F1 2027",
+     "source": "Motorsport.com",
+     "date": "2026-12-03T12:59:15Z",
+     "link": "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Cadillac has confirmed that Colton Herta will not be its reserve driver in the 2027 Formula 1 season with his plans still to be decided after turning down the role. The American became the series…"
+    },
+    {
+     "title": "Herta will not be Cadillac reserve driver in F1 2027",
+     "source": "Autosport",
+     "date": "2026-12-03T13:03:37Z",
+     "link": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "snippet": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role. The American became the series…"
+    },
+    {
+     "title": "Cadillac provides Colton Herta future update after F1 2027 snub",
+     "source": "PlanetF1",
+     "date": "2026-12-04T15:04:30Z",
+     "link": "https://www.planetf1.com/news/cadillac-colton-herta-f1-update-2027-snub",
+     "snippet": "Colton Herta was overlooked for a race drive with Cadillac in 2027."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-04T07:04:13Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+     ],
+     "joined_existing": false,
+     "reason": "Both Motorsport.com and Autosport report Cadillac's announcement that Herta will not be its 2027 reserve driver."
+    },
+    {
+     "time": "2026-12-04T16:38:24Z",
+     "added": [
+      "https://www.planetf1.com/news/cadillac-colton-herta-f1-update-2027-snub"
+     ],
+     "joined_existing": true,
+     "reason": "The Cadillac update on Herta's future is the same announcement that the existing card reports, so the new story adds to it."
+    }
+   ],
+   "title": "Cadillac confirms Colton Herta will not be 2027 reserve driver",
+   "summary": "Cadillac has confirmed that Colton Herta will not be its reserve driver for the 2027 season. Herta turned down the role, and his plans are still to be decided.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-04T16:38:24Z"
+  },
+  {
+   "id": "c6eea3b4e",
+   "created": "2026-12-04T16:38:24Z",
+   "stories": [
+    {
+     "title": "Lewis Hamilton’s political moves at Ferrari “not the Lewis I knew” says Jenson Button",
+     "source": "Crash.net",
+     "date": "2026-12-04T14:57:29Z",
+     "link": "https://www.crash.net/f1/news/1111947/1/lewis-hamiltons-political-moves-ferrari-not-lewis-i-knew-says-jenson-button",
+     "snippet": "Jenson Button delivers his verdict on the relationship between Lewis Hamilton and Charles Leclerc at Ferrari."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Button says Hamilton's political moves at Ferrari 'not the Lewis I knew'",
+   "summary": "Jenson Button has given his verdict on the relationship between Lewis Hamilton and Charles Leclerc at Ferrari. He said Hamilton's political moves are 'not the Lewis I knew'.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-04T16:38:24Z"
+  },
   {
    "id": "cd81f2fef",
    "created": "2026-12-04T07:04:13Z",
@@ -404,127 +1066,6 @@
    "summary": "Abu Dhabi hosts the final round of a record-breaking 2026 season at the Yas Marina Circuit. Forecast coverage for the race weekend has been published by multiple sites.",
    "disagreement": "",
    "label": "Opinion",
-   "updated": "2026-12-04T07:04:13Z"
-  },
-  {
-   "id": "cbe1fcf68",
-   "created": "2026-12-03T09:47:21Z",
-   "stories": [
-    {
-     "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
-     "source": "Autosport",
-     "date": "2026-11-30T14:56:30Z",
-     "link": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "snippet": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all…"
-    },
-    {
-     "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
-     "source": "Motorsport.com",
-     "date": "2026-11-30T14:59:35Z",
-     "link": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares, one year into its F1 tenure, is \"exactly what we didn't want\" when F1 accepted an 11th expansion team, calling the team…"
-    },
-    {
-     "title": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
-     "source": "Motorsport.com",
-     "date": "2026-12-01T11:00:03Z",
-     "link": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Fresh off watching Mercedes dominate the 2026 Qatar Grand Prix with a 1–2 finish, Toto Wolff turned his fire toward an off-track saga threatening to reopen Formula 1’s bitterest expansion debate…"
-    },
-    {
-     "title": "Toto Wolff takes aim at potential Cadillac F1 sale with blunt warning",
-     "source": "PlanetF1",
-     "date": "2026-12-01T12:43:51Z",
-     "link": "https://www.planetf1.com/news/toto-wolff-cadillac-f1-sale-twg-global-ownership",
-     "snippet": "Toto Wolff has made his feelings clear about the possibility of Cadillac's majority ownership changing hands..."
-    },
-    {
-     "title": "Cadillac hits back at Wolff's attack on team sale prospect",
-     "source": "The Race",
-     "date": "2026-12-03T09:15:40Z",
-     "link": "https://www.the-race.com/business/cadillac-hits-back-at-wolffs-attack-on-team-sale-prospect/",
-     "snippet": "Cadillac team principal Marcin Budkowski says Mercedes boss Toto Wolff speculating about a potential sale of team shares was unnecessary and inappropriate"
-    },
-    {
-     "title": "Cadillac fires back at Toto Wolff accusations amid F1 team sale rumours",
-     "source": "Crash.net",
-     "date": "2026-12-03T09:52:38Z",
-     "link": "https://www.crash.net/f1/news/1111793/1/cadillac-fires-back-toto-wolff-accusations-amid-f1-team-sale-rumours",
-     "snippet": "Cadillac has responded after Mercedes boss Toto Wolff attacked the owners of the rival F1 team."
-    },
-    {
-     "title": "Cadillac hits back at Wolff not ‘necessary’ nor ‘appropriate’ attack on potential sale",
-     "source": "PlanetF1",
-     "date": "2026-12-03T11:35:19Z",
-     "link": "https://www.planetf1.com/news/cadillac-f1-sale-toto-wolff-marcin-budkowski",
-     "snippet": "\"I don't think it's necessary and appropriate.\""
-    },
-    {
-     "title": "Cadillac: Toto Wolff speculation on potential sale is \"unnecessary noise\"",
-     "source": "Motorsport.com",
-     "date": "2026-12-03T11:55:21Z",
-     "link": "https://www.motorsport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Cadillac team boss Marcin Budkowski says Mercedes F1 chief Toto Wolff's criticism of his team's ownership status is \"unnecessary noise\". The American squad's majority owner TWG Global is known to be…"
-    },
-    {
-     "title": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\"",
-     "source": "Autosport",
-     "date": "2026-12-03T11:58:40Z",
-     "link": "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "snippet": "Cadillac Formula 1 team boss Marcin Budkowski says Mercedes chief Toto Wolff's criticism of his squad's ownership status is \"unnecessary noise\". The American squad's majority owner TWG Global is…"
-    },
-    {
-     "title": "Cadillac boss hits back at Toto Wolff over $3bn team sale criticism",
-     "source": "GPFans",
-     "date": "2026-12-03T21:28:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093720/cadillac-marcin-budkowski-hits-back-toto-wolff-criticism-mark-walter-sale-stake-three-billion/",
-     "snippet": "Cadillac team principal Marcin Budkowski has hit back at Mercedes boss Toto Wolff following his scathing criticism in Qatar last weekend."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-12-03T09:47:21Z",
-     "added": [
-      "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.planetf1.com/news/toto-wolff-cadillac-f1-sale-twg-global-ownership"
-     ],
-     "joined_existing": false,
-     "reason": "All four report Wolff's comments on the mooted sale of TWG's Cadillac shares."
-    },
-    {
-     "time": "2026-12-03T09:47:21Z",
-     "added": [
-      "https://www.the-race.com/business/cadillac-hits-back-at-wolffs-attack-on-team-sale-prospect/"
-     ],
-     "joined_existing": true,
-     "reason": "The Cadillac report responds directly to the same Wolff comments about the potential sale of Cadillac team shares."
-    },
-    {
-     "time": "2026-12-04T07:04:13Z",
-     "added": [
-      "https://www.crash.net/f1/news/1111793/1/cadillac-fires-back-toto-wolff-accusations-amid-f1-team-sale-rumours",
-      "https://www.planetf1.com/news/cadillac-f1-sale-toto-wolff-marcin-budkowski",
-      "https://www.motorsport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-     ],
-     "joined_existing": true,
-     "reason": "All these reports cover Cadillac's response to Toto Wolff's comments about the possible sale of the team's majority ownership."
-    },
-    {
-     "time": "2026-12-04T07:04:13Z",
-     "added": [
-      "https://www.gpfans.com/en/f1-news/1093720/cadillac-marcin-budkowski-hits-back-toto-wolff-criticism-mark-walter-sale-stake-three-billion/"
-     ],
-     "joined_existing": true,
-     "reason": "The GPFans article reports the same Budkowski response to Wolff's criticism as the existing coverage."
-    }
-   ],
-   "title": "Cadillac hits back at Toto Wolff over team sale criticism",
-   "summary": "Cadillac team boss Marcin Budkowski has called Toto Wolff's criticism of a possible sale of team shares unnecessary and inappropriate. Wolff had said a quick sale of TWG Global's Cadillac shares was exactly what Mercedes did not want.",
-   "disagreement": "",
-   "label": "Reported",
    "updated": "2026-12-04T07:04:13Z"
   },
   {
@@ -1412,42 +1953,6 @@
    "summary": "Alex Albon said he was close to racing in the Daytona 24 Hours but a 2024 deal fell through. He said he would still love to try endurance racing.",
    "disagreement": "",
    "label": "Reported",
-   "updated": "2026-12-04T07:04:13Z"
-  },
-  {
-   "id": "c87a96210",
-   "created": "2026-12-04T07:04:13Z",
-   "stories": [
-    {
-     "title": "Colton Herta will not be Cadillac reserve driver in F1 2027",
-     "source": "Motorsport.com",
-     "date": "2026-12-03T12:59:15Z",
-     "link": "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Cadillac has confirmed that Colton Herta will not be its reserve driver in the 2027 Formula 1 season with his plans still to be decided after turning down the role. The American became the series…"
-    },
-    {
-     "title": "Herta will not be Cadillac reserve driver in F1 2027",
-     "source": "Autosport",
-     "date": "2026-12-03T13:03:37Z",
-     "link": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "snippet": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role. The American became the series…"
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-12-04T07:04:13Z",
-     "added": [
-      "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-     ],
-     "joined_existing": false,
-     "reason": "Both Motorsport.com and Autosport report Cadillac's announcement that Herta will not be its 2027 reserve driver."
-    }
-   ],
-   "title": "Colton Herta will not be Cadillac's 2027 reserve driver",
-   "summary": "Cadillac has confirmed that Colton Herta will not be its reserve driver for the 2027 season. Herta turned down the role and his plans are still to be decided.",
-   "disagreement": "",
-   "label": "Confirmed",
    "updated": "2026-12-04T07:04:13Z"
   },
   {
@@ -36944,6 +37449,82 @@
     }
    ],
    "reason": "Hadjar's confidence about Abu Dhabi and the Iwasa FP1 swap are both about Red Bull, but no source links them as the same event."
+  },
+  {
+   "time": "2026-12-04T16:38:24Z",
+   "items": [
+    {
+     "title": "Norris heads Verstappen in Abu Dhabi practice",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "F1 – Norris narrowly beats Verstappen in FP2 as McLaren and Red Bull set the pace in Abu Dhabi",
+     "source": "FIA",
+     "link": "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi"
+    }
+   ],
+   "reason": "The BBC report says only 'Friday practice' without naming the session, so it is not clearly the same FP2 result."
+  },
+  {
+   "time": "2026-12-04T16:38:24Z",
+   "items": [
+    {
+     "title": "F1 - 2026 Abu Dhabi Grand Prix - Friday Press Conference Transcript",
+     "source": "FIA",
+     "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript"
+    },
+    {
+     "card": "c2bb0607b",
+     "title": "Drivers discuss final race stakes at Abu Dhabi press conference"
+    }
+   ],
+   "reason": "The Friday press conference transcript covers a different day and press conference from the existing Thursday transcript."
+  },
+  {
+   "time": "2026-12-04T16:38:24Z",
+   "items": [
+    {
+     "title": "F2: Slater takes dominant pole in Abu Dhabi",
+     "source": "Formula1.com",
+     "link": "https://www.formula1.com/en/latest/article/f2-slater-takes-dominant-pole-dunne-third-and-tsolov-seventh-in-title-battle.1IaGBRRFmiw1uYua7CA81I"
+    },
+    {
+     "card": "cd81f2fef",
+     "title": "State of play in F2 as title-deciding weekend awaits"
+    }
+   ],
+   "reason": "Slater's F2 pole in qualifying is a separate session result from the existing preview of the F2 title battle."
+  },
+  {
+   "time": "2026-12-04T16:38:24Z",
+   "items": [
+    {
+     "title": "Lewis Hamilton’s political moves at Ferrari “not the Lewis I knew” says Jenson Button",
+     "source": "Crash.net",
+     "link": "https://www.crash.net/f1/news/1111947/1/lewis-hamiltons-political-moves-ferrari-not-lewis-i-knew-says-jenson-button"
+    },
+    {
+     "card": "c00fb248a",
+     "title": "Hamilton explains Ferrari's stance on team orders after Qatar"
+    }
+   ],
+   "reason": "Button's verdict is a different person's view from Hamilton's own comments on team orders, so they stay separate."
+  },
+  {
+   "time": "2026-12-04T16:38:24Z",
+   "items": [
+    {
+     "title": "Lewis Hamilton revelation over Ferrari plan draws response from Vasseur",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-plan-vasseur-response"
+    },
+    {
+     "card": "c8eeaa153",
+     "title": "Hamilton says he gave Ferrari a plan on Leclerc battles"
+    }
+   ],
+   "reason": "Vasseur's response to Hamilton's plan is a reaction to the existing card's news rather than the same announcement, so it forms its own group."
   }
  ],
  "processed": [
@@ -37003,7 +37584,6 @@
   "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/hankook-poised-to-enter-race-for-f1-tyre-supply-contract/10878399/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/herta-qualifies-for-f1-superlicence-as-bottas-remains-bullish-on-2027-seat/10872179/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/herta-to-contest-fp1-in-brazil/10871438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/honda-reveals-key-f1-power-unit-change-for-2027/10875538/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/how-mercedes-can-win-the-f1-world-constructors-title-in-brazil/10871661/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -37022,18 +37602,15 @@
   "https://www.autosport.com/f1/news/lewis-hamilton-charles-leclerc-and-max-verstappen-hit-with-f1-grid-penalties-for-brazilian-gp/10872564/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/lewis-hamilton-insists-ferrari-tensions-with-charles-leclerc-are-over-weve-squashed-it/10872775/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/lewis-hamilton-insists-there-are-no-trust-problems-at-ferrari/10875609/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/liverpool-fc-owners-emerge-as-potential-buyers-of-cadillac-f1-shares-amid-twg-uncertainty/10871500/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/max-verstappen-if-they-let-me-write-the-rules-f1-wouldnt-be-allowed-in-certain-places/10875462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880110/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/max-verstappen-reveals-he-is-considering-2027-daytona-24-hours-entry/10877159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/max-verstappens-snarky-revenge-on-george-russell-karma-is-a-bitch/10876811/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/mclaren-to-upgrade-mcl40-f1-car-at-its-bogey-track-las-vegas/10874450/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/mercedes-takes-blame-for-russells-poor-mexico-gp/10871439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/my-mistake-was-to-lift-why-antonelli-lost-power-in-las-vegas-gp-victory-battle/10876786/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/nike-joins-f1-as-apparel-partner/10875757/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/ocons-f1-story-is-one-of-success/10871449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/oscar-piastri-splits-from-mark-webber-management/10873258/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/permane-signs-new-racing-bulls-f1-deal/10871999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/piastri-set-for-grid-penalty-at-f1-las-vegas-gp/10875205/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -37056,6 +37633,7 @@
   "https://www.autosport.com/f1/news/verstappen-to-work-with-new-race-engineer-tom-hart-again-at-qatar-gp/10878044/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/was-the-las-vegas-gp-best-race-of-the-year-or-too-fake/10877213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/we-failed-so-we-had-to-react-fred-vasseur-on-ferrari-driver-talks-and-mexico-f1-fallout/10872249/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/what-is-left-to-fight-for-in-f1-2026/10874769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/what-mclaren-has-learned-from-a-tough-f1-2026/10875268/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -37099,7 +37677,6 @@
   "https://www.bbc.co.uk/sport/formula1/articles/c52e8kpnje42o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c53989e97lxwo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c574p28devp4o?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.co.uk/sport/formula1/articles/c59vz9gdllxlo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c5lykr98yd88o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c5y43jzvrnz0o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
@@ -37118,6 +37695,7 @@
   "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cm20vpq8z6n4o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cm62y4283534o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cmd9345vdy8do?at_medium=RSS&at_campaign=rss",
@@ -37155,6 +37733,7 @@
   "https://www.crash.net/btcc/news/1110090/1/btcc-team-whose-base-was-destroyed-fire-offering-reward-stolen-car",
   "https://www.crash.net/dakar/news/1110143/1/fernando-alonso-race-dakar-rally-aston-martin",
   "https://www.crash.net/f1/feature/1088707/1/f1-2027-grid-every-teams-confirmed-driver-line",
+  "https://www.crash.net/f1/feature/1092971/1/five-best-max-verstappen-and-gianpiero-lambiase-f1-radio-exchanges",
   "https://www.crash.net/f1/feature/1110882/1/max-verstappen-vs-george-russell-timeline-f1s-biggest-rivalry",
   "https://www.crash.net/f1/live/1044270/f1-brazil-grand-prix-live-race-updates-hamilton-verstappen-come-last",
   "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-race-updates-max-verstappen-pole",
@@ -37392,6 +37971,9 @@
   "https://www.crash.net/f1/news/1111808/1/kimi-antonelli-offers-foot-bill-annual-f1-driver-dinner-we-can-go-full-push",
   "https://www.crash.net/f1/news/1111809/1/charles-leclerc-backpedals-claim-lewis-hamilton-broke-ferrari-rule",
   "https://www.crash.net/f1/news/1111810/1/george-russell-wary-after-fia-president-mohammed-ben-sulayems-qatar-gp-comment",
+  "https://www.crash.net/f1/news/1111947/1/lewis-hamiltons-political-moves-ferrari-not-lewis-i-knew-says-jenson-button",
+  "https://www.crash.net/f1/news/1111951/1/george-russell-makes-worrying-mercedes-admission-after-abu-dhabi-gp-practice",
+  "https://www.crash.net/f1/news/1111954/1/lance-stroll-penalised-scary-oscar-piastri-incident-caused-bizarre-gaffe",
   "https://www.crash.net/f1/race-report/1110730/1/max-verstappen-wins-pulsating-las-vegas-gp-ferraris-collide",
   "https://www.crash.net/f1/race-report/1111534/1/kimi-antonelli-wins-qatar-gp-after-damage-robs-george-russell",
   "https://www.crash.net/f1/results/1110009/1/f1-brazil-grand-prix-full-race-results",
@@ -37467,6 +38049,7 @@
   "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix",
   "https://www.fia.com/news/accepted-breach-agreement-between-alpine-racing-limited-and-fia-procedural-breach-fia-formula-1",
   "https://www.fia.com/news/accepted-breach-agreement-between-williams-grand-prix-engineering-limited-and-fia-breach-fia",
+  "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript",
   "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript",
   "https://www.fia.com/news/f1-2026-las-vegas-gp-schedule-press-conferences",
   "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-qualifying-press-conference-transcript",
@@ -37486,6 +38069,7 @@
   "https://www.fia.com/news/f1-antonelli-leads-mercedes-one-two-qatar-opening-practice",
   "https://www.fia.com/news/f1-antonelli-tops-final-practice-qatar-mercedes-continue-dominate",
   "https://www.fia.com/news/f1-antonelli-wins-qatar-damage-hampers-russell",
+  "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
   "https://www.fia.com/news/f1-norris-triumphs-sao-paulo-mercedes-secure-2026-constructors-championship",
   "https://www.fia.com/news/f1-rain-limits-running-opening-practice-las-vegas-grand-prix",
   "https://www.fia.com/news/f1-russell-beats-gasly-and-leclerc-top-spot-wet-las-vegas-fp2",
@@ -37557,6 +38141,7 @@
   "https://www.formula1.com/en/latest/article/f1-fantasy-strategist-preview-the-williams-mini-league-and-what-you-need-to-know-for-las-vegas-and-qatar.6hHYy6ckLb4oqMNCVPbRul",
   "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn",
   "https://www.formula1.com/en/latest/article/f2-formula-3-champion-ugochukwu-takes-pole-position-on-series-debut-in-qatar.1JCyMKDD3cZcIEGj2c9Zfp",
+  "https://www.formula1.com/en/latest/article/f2-slater-takes-dominant-pole-dunne-third-and-tsolov-seventh-in-title-battle.1IaGBRRFmiw1uYua7CA81I",
   "https://www.formula1.com/en/latest/article/fia-confirm-williams-minor-overspend-breach-in-2025-cost-cap-review.12rGorQ1pzc6aH0LX2WdLZ",
   "https://www.formula1.com/en/latest/article/fia-confirms-unanimous-agreement-on-framework-for-2030-power-units.AZ7EFvWPyGPH0xG1JS8Ud",
   "https://www.formula1.com/en/latest/article/fia-to-introduce-full-time-stewards-in-f1-from-2027.tbSC1HZmNj46TbAjzEPGj",
@@ -37564,6 +38149,8 @@
   "https://www.formula1.com/en/latest/article/formula-1-and-nike-join-forces-to-shape-the-future-of-sport-and-culture.W36MoCI5DL9I0evuX1xtd",
   "https://www.formula1.com/en/latest/article/formula-1-and-whoop-announce-landmark-partnership-to-bring-fans-closer-to-the-human-side-of-racing.1YTsprVRx7MPlaDJnniexm",
   "https://www.formula1.com/en/latest/article/fp1-antonelli-leads-russell-in-qatar-as-mercedes-control-opening-practice.3v7t8Oja9vAGkic9TxN7FR",
+  "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl",
+  "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
   "https://www.formula1.com/en/latest/article/fp2-russell-beats-gasly-and-leclerc-to-top-spot-in-wet-las-vegas-gp-practice.62NwXdkf1krQs0esgViJtc",
   "https://www.formula1.com/en/latest/article/fp3-antonelli-and-mercedes-sweep-fastest-practice-times-in-qatar.1mqTYzM7bK8pChk9n7szdO",
   "https://www.formula1.com/en/latest/article/from-a-loose-camera-to-flicking-the-wrong-switch-5-unusual-ways-an-f1-driver-missed-out-on-victory.7KTTXuirHDh4urjwmMCJj7",
@@ -37591,6 +38178,7 @@
   "https://www.formula1.com/en/latest/article/i-dont-think-weve-been-further-off-norris-worried-by-mclarens-deficit-to-mercedes-in-qatar.6mwnUPpxnOsIv6YJ7O6Lgm",
   "https://www.formula1.com/en/latest/article/i-have-more-hope-now-alonso-on-why-he-believes-aston-martin-and-honda-can-turn-their-fortunes-around.4cVMnfMaWaV1hG6GAQUrsO",
   "https://www.formula1.com/en/latest/article/i-have-no-idea-how-these-lap-times-came-together-wolff-reflects-on-slipstream-impact-in-las-vegas-qualifying.5hGMtgEZODMntPSadcUJbO",
+  "https://www.formula1.com/en/latest/article/i-love-ego-if-its-channelled-in-the-right-way-wolff-explains-key-lessons-learned-in-managing-drivers.1Oufo5tQF6MyV1tnsDveFv",
   "https://www.formula1.com/en/latest/article/i-paid-the-price-russell-laments-error-in-closing-stages-of-las-vegas-gp.546DMDVRArhwgf1nEXHR1v",
   "https://www.formula1.com/en/latest/article/i-pushed-it-to-the-absolute-limit-bearman-surprises-haas-with-perfect-lap-to-earn-p11-in-qatar.7mrKzD3EqU8aIASAyKYfWM",
   "https://www.formula1.com/en/latest/article/i-still-cant-wrap-my-head-around-it-russell-stunned-by-insane-tow-power-in-las-vegas-as-he-assesses-qualifying.52i0msrzwiBfGBpbuoNIwx",
@@ -37610,6 +38198,7 @@
   "https://www.formula1.com/en/latest/article/it-was-such-a-mess-lindblad-reflects-on-las-vegas-qualifying-ahead-of-p5-start.1TQF9i21VuFhEkETB6CqPc",
   "https://www.formula1.com/en/latest/article/its-10-years-since-ron-dennis-left-f1-i-miss-him.1HKS8KLe46myFMW6qOzsdY",
   "https://www.formula1.com/en/latest/article/its-a-lack-of-respect-vasseur-calls-latest-hamilton-leclerc-clash-in-las-vegas-unacceptable.5NGehhmEEtLqzDKxm7bi4z",
+  "https://www.formula1.com/en/latest/article/its-been-a-wild-journey-gasly-honours-prost-as-he-reaches-his-200th-grand-prix-start.5lj6Vspjh9A6wtqxFmC10I",
   "https://www.formula1.com/en/latest/article/its-going-to-be-a-tough-day-norris-wary-of-mclarens-straight-line-speed-deficit-ahead-of-las-vegas-gp.43WdQWgZsqQaofWDF0E1l3",
   "https://www.formula1.com/en/latest/article/its-never-nice-gasly-explains-dramatic-high-speed-spin-during-qatar-practice.11hIcFNT6zuvEG0mwAggDn",
   "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
@@ -37624,6 +38213,7 @@
   "https://www.formula1.com/en/latest/article/live-coverage-first-practice-in-qatar-2026.4b9OJ86R4u41lS38JHHCuO",
   "https://www.formula1.com/en/latest/article/live-coverage-formula-1-heineken-las-vegas-grand-prix-2026.5lbMAk1JxHBbBVelEl2kyc",
   "https://www.formula1.com/en/latest/article/live-coverage-qualifying-in-qatar-2026.7bvFDt8DoTdWy7ypbMykjN",
+  "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-abu-dhabi-2026.1L8ctJI3T6pt8aQeASSkZL",
   "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-las-vegas-2026.4jTMaRKyeJ2CONkCrsDQV1",
   "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-qatar-2026.73fYckKHdfedONjDTaSgeH",
   "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-las-vegas-2026.50OIQwa2hcjUWGKsiu3h5L",
@@ -37634,6 +38224,7 @@
   "https://www.formula1.com/en/latest/article/mercedes-incredible-success-through-formula-1-history.7yLliKc36ZI9pd7xzNYFwq",
   "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-las-vegas-grand-prix.6ynxQ4e9Z7F1o2Uijhh1FK",
   "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-qatar-grand-prix.7Ayey9W9IVQ1yNkR8F6zEI",
+  "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK",
   "https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn",
   "https://www.formula1.com/en/latest/article/obviously-not-easy-camara-reacts-to-decision-to-sacrifice-f2-title-challenge-for-haas-drive.ltxdSbb5ibvHqIXHBAMId",
   "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-in-las-vegas-after-multiple-penalties.1PRdR9E7qYRjHoRh1NlDR4",
@@ -37651,6 +38242,7 @@
   "https://www.formula1.com/en/latest/article/piastri-insists-p3-in-qatar-definitely-the-best-we-couldve-done-after-stressful-final-stint.2jUh2LYH3bXuBxH4axJpyJ",
   "https://www.formula1.com/en/latest/article/piastri-set-for-10-place-grid-penalty-at-las-vegas-grand-prix.5eT1wWFQzCfOS6W2tvTtLk",
   "https://www.formula1.com/en/latest/article/piastri-shares-early-impressions-of-new-engine-in-las-vegas-as-he-prepares-for-grid-penalty.1EhZ4bKxodItgmXEX2euQf",
+  "https://www.formula1.com/en/latest/article/play-our-new-higher-or-lower-game-for-your-chance-to-win-2027-grand-prix-tickets-week10.12bw6zIktsIz5b25U7ELLS",
   "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-2026-las-vegas-grand-prix.8LxxDUxVsoaYjfw269gz5",
   "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-qatar-grand-prix.euUJIu3n1810LRSSasEhp",
   "https://www.formula1.com/en/latest/article/qatar-grand-prix-race-betting-guide-and-what-the-markets-predict-will-happen.5A5FEXzRhph6ATX2PvVmmq",
@@ -37680,12 +38272,14 @@
   "https://www.formula1.com/en/latest/article/the-head-to-head-betting-battles-to-watch-closely-at-the-abu-dhabi-grand-prix.3lNFWsYkCuGsj9ryUhLbcM",
   "https://www.formula1.com/en/latest/article/the-ingredients-that-created-a-grand-prix-with-352-overtakes.3IEhw6LQ9NQG9sF0orRKqV",
   "https://www.formula1.com/en/latest/article/the-most-chaotic-race-ever-norris-reflects-on-remarkable-recovery-to-p2-in-las-vegas.Nl1w9QpG0Wy5pHzttLCHw",
+  "https://www.formula1.com/en/latest/article/the-potential-is-definitely-there-piastri-encouraged-by-mclarens-pace-in-abu-dhabi-as-norris-tops-fp2.Oubv1npi0w85HAFnzz9rN",
   "https://www.formula1.com/en/latest/article/the-rb22-tweaks-that-helped-verstappen-take-victory-in-las-vegas.67NV2uD7vnuxKuW9SHi685",
   "https://www.formula1.com/en/latest/article/the-risk-perspective-how-f1-drivers-engineers-and-strategists-tackle-the-abu-dhabi-grand-prix.7FiKwkE7oWSAx3fqwdzDUZ",
   "https://www.formula1.com/en/latest/article/the-risk-perspective-how-f1-drivers-engineers-and-strategists-tackle-the-las-vegas-grand-prix.7yJLDDlVCuKALLnoYrpgrb",
   "https://www.formula1.com/en/latest/article/the-state-of-play-in-f2-as-title-deciding-abu-dhabi-weekend-awaits.1E5WTqCbAguTwOMaiGrFAU",
   "https://www.formula1.com/en/latest/article/there-is-something-not-working-leclerc-explains-the-problem-that-impacted-his-qatar-qualifying.3pRfCOwi1D8Incz1sqMlWB",
   "https://www.formula1.com/en/latest/article/theres-no-excuses-for-that-bearman-frustrated-by-delay-in-confirming-haas-future.3B6g2yqgJgf3g8UNtsYU5L",
+  "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U",
   "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV",
   "https://www.formula1.com/en/latest/article/this-is-another-level-alonso-opens-up-on-daunting-dakar-rally-challenge-as-he-prepares-for-return.6bm7UWyTcLVjB2T1gVLRPL",
   "https://www.formula1.com/en/latest/article/thursday-rains-in-las-vegas-leave-teams-playing-catch-up.4nppHnXLw7lc6WTCZ53Cae",
@@ -37999,6 +38593,7 @@
   "https://www.gpfans.com/en/f1-news/1093715/nascar-dale-earnhardt-jr-max-verstappen-daytona-24-hours-endurance-racing/",
   "https://www.gpfans.com/en/f1-news/1093719/f1-charles-leclerc-ferrari-investigation-qatar-grand-prix/",
   "https://www.gpfans.com/en/f1-news/1093720/cadillac-marcin-budkowski-hits-back-toto-wolff-criticism-mark-walter-sale-stake-three-billion/",
+  "https://www.gpfans.com/en/f1-news/1093724/f1-aston-martin-honda-expectations-start-season-updates-power-unit/",
   "https://www.gpfans.com/en/f1-news/1093728/f1-lewis-hamilton-kim-kardashian-kendall-jenner-dating-martin-brundle/",
   "https://www.gpfans.com/en/f1-news/1093735/lewis-hamilton-ferrari-monza-plan-charles-leclerc-tension-fix-2027/",
   "https://www.gpfans.com/en/f1-news/1093736/f1-kimi-antonelli-max-verstappen-team-mate-nurburgring/",
@@ -38096,6 +38691,7 @@
   "https://www.motorsport.com/f1/news/fred-vasseur-furious-with-latest-unprofessional-ferrari-spat-its-the-same-speech-as-mexico/10876841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fred-vasseur-hits-back-at-ferrari-team-orders-questions-nothing-happened-today/10879345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamilton-and-charles-leclerc-left-my-room-joking-together/10874079/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fred-vasseur-more-than-upset-with-unacceptable-lewis-hamilton-charles-leclerc-las-vegas-clash/10876760/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fred-vasseur-refuses-to-shield-leclerc-over-hamilton-collision-the-decision-of-the-fia-was-quite-cl/10877483/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/future-imperfect-whats-behind-the-abortive-2030-f1-rules-announcement/10875283/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -38321,6 +38917,7 @@
   "https://www.motorsport.com/f1/news/toto-wolff-says-kimi-antonelli-is-more-loved-in-italy-than-michael-schumacher-was-at-ferrari/10874809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/toto-wolff-says-qatar-travel-risk-matched-france-as-he-backs-f1-and-fia-over-middle-east-finale/10879657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/toto-wolff-says-the-world-champion-should-be-rewarded-after-bild-puts-antonellis-pay-at-about-46-mi/10874830/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/toto-wolff-stands-firm-after-antonellis-furious-qatar-qualifying-radio-sometimes-its-feasible-somet/10878751/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/tsolov-named-red-bull-racing-bulls-reserve-driver-after-missing-out-on-2027-f1-race-seat/10874147/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/two-years-later-george-russell-softens-stance-on-max-verstappens-infamous-2024-in-the-wall-threat/10878305/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -38333,6 +38930,7 @@
   "https://www.motorsport.com/f1/news/viral-f1-yacht-video-captures-ultimate-luxury-abu-dhabi-gp-experience-legend-living-the-life/10879464/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/we-havent-taken-any-steps-backwards-mclaren-boss-explains-2026/10875219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/we-lost-one-second-down-the-straight-charles-leclerc-upset-with-ferraris-crazy-las-vegas-deficiency/10876355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/what-flavio-briatore-takes-from-mclaren-after-fernando-alonso-disaster/10875964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/what-is-left-to-fight-for-in-f1-2026/10874717/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/what-the-brazilian-gp-revealed-about-f1s-ability-to-cope-with-rain/10873679/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -38409,6 +39007,7 @@
   "https://www.planetf1.com/news/aston-martin-fernando-alonso-statement-qatar-grand-prix",
   "https://www.planetf1.com/news/aston-martin-las-vegas-grand-prix-2026-livery",
   "https://www.planetf1.com/news/aston-martin-qatar-grand-prix-lance-stroll-honda",
+  "https://www.planetf1.com/news/cadillac-colton-herta-f1-update-2027-snub",
   "https://www.planetf1.com/news/cadillac-f1-engine-plans-gm-2030-v8",
   "https://www.planetf1.com/news/cadillac-f1-sale-toto-wolff-marcin-budkowski",
   "https://www.planetf1.com/news/cadillac-las-vegas-grand-prix-2026-livery",
@@ -38503,6 +39102,7 @@
   "https://www.planetf1.com/news/fia-kimi-antonelli-las-vegas-grand-prix-2026-penalty",
   "https://www.planetf1.com/news/fia-lance-stroll-investigation-f1-2026-qatar-grand-prix",
   "https://www.planetf1.com/news/fia-lance-stroll-las-vegas-grand-prix-2026-penalty",
+  "https://www.planetf1.com/news/fia-lance-stroll-oscar-piastri-abu-dhabi-grand-prix-2026-verdict",
   "https://www.planetf1.com/news/fia-las-vegas-grand-prix-2026-active-aero",
   "https://www.planetf1.com/news/fia-las-vegas-grand-prix-2026-investigation-double",
   "https://www.planetf1.com/news/fia-las-vegas-grand-prix-2026-penalty",
@@ -38615,6 +39215,7 @@
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-las-vegas-grand-prix-2026-fp1",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-las-vegas-grand-prix-2026-qualifying-reaction",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-number-one-driver",
+  "https://www.planetf1.com/news/lewis-hamilton-ferrari-plan-vasseur-response",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-power-deficit-30-40-horsepower",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-project-679-decision",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-quit-bernie-ecclestone",
@@ -38641,6 +39242,7 @@
   "https://www.planetf1.com/news/liam-lawson-racing-bulls-f1-2027-contract-delay",
   "https://www.planetf1.com/news/liam-lawson-safety-car-unlapping-delay-las-vegas-gp",
   "https://www.planetf1.com/news/madring-track-modifications-las-vegas",
+  "https://www.planetf1.com/news/martin-brundle-f1-2026-abu-dhabi-grand-prix-turn-5-sky-f1",
   "https://www.planetf1.com/news/martin-brundle-toto-wolff-text-christian-horner-comparison",
   "https://www.planetf1.com/news/max-verstappen-abu-dhabi-grand-prix-2026-announcement",
   "https://www.planetf1.com/news/max-verstappen-compares-vegas-mayhem-to-mario-kart",
@@ -38699,6 +39301,7 @@
   "https://www.planetf1.com/news/oliver-bearman-haas-f1-2027-confirmation",
   "https://www.planetf1.com/news/oliver-bearman-haas-las-vegas-grand-prix-2026-fp1",
   "https://www.planetf1.com/news/oliver-bearman-las-vegas-gp-joke-haas-situation",
+  "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-mclaren-stroll-near-miss",
   "https://www.planetf1.com/news/oscar-piastri-f1-2026-struggles",
   "https://www.planetf1.com/news/oscar-piastri-fia-las-vegas-grand-prix-2026-penalty",
   "https://www.planetf1.com/news/oscar-piastri-hamilton-rosberg-joke-mercedes-question",
@@ -38904,6 +39507,8 @@
   "https://www.racefans.net/2026/12/03/there-are-kids-starving-today-when-theres-a-trillionaire-out-there-hamilton/",
   "https://www.racefans.net/2026/12/03/vandoorne-returns-as-aston-martin-pair-sit-out-first-practice-in-abu-dhabi/",
   "https://www.racefans.net/2026/12/03/verstappen-says-theres-always-a-place-for-antonelli-in-his-nurburgring-24-hours-team/",
+  "https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/",
+  "https://www.racefans.net/2026/12/04/we-have-two-drivers-fighting-to-win-its-less-the-case-at-red-bull-vasseur/",
   "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
   "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
   "https://www.skysports.com/f1/live-blog/12433/13613211/f1-las-vegas-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-in-the-usa",
@@ -38984,6 +39589,7 @@
   "https://www.skysports.com/f1/news/12433/13619451/lewis-hamilton-reveals-he-presented-plan-to-ferrari-over-racing-rules-with-charles-leclerc-after-italian-gp-clash",
   "https://www.skysports.com/f1/news/12433/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
   "https://www.skysports.com/f1/news/12433/13619454/f1-drivers-dinner-kimi-antonelli-vows-to-pick-up-2026-meal-tab-as-max-verstappen-jokingly-demands-whole-menu-is-ordered",
+  "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
   "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
   "https://www.skysports.com/football/news/12433/13611406/the-fast-and-the-curious-an-f1-podcast-with-greg-james-betty-glover-and-christian-hewgill",
   "https://www.the-race.com/business/50-year-old-structure-led-williams-to-f1-cost-cap-breach/",
@@ -39019,6 +39625,7 @@
   "https://www.the-race.com/formula-1/everything-we-learned-from-f1-2026-las-vegas-grand-prix/",
   "https://www.the-race.com/formula-1/everything-we-learned-on-day-one-of-f1s-2026-qatar-grand-prix/",
   "https://www.the-race.com/formula-1/ex-red-bull-hire-cadillac-stole-from-alpine-finally-joins/",
+  "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-friday-practice-winners-losers/",
   "https://www.the-race.com/formula-1/f1-2026-las-vegas-gp-at-least-five-drivers-carrying-grid-penalties/",
   "https://www.the-race.com/formula-1/f1-2026-las-vegas-gp-starting-grid-after-five-penalties/",
   "https://www.the-race.com/formula-1/f1-2026-las-vegas-gp-wet-practice-everything-we-learned/",
