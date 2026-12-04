@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-03T09:50:37Z",
+ "updated": "2026-12-04T07:07:01Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "ra54e439a",
+   "claim": "Aston Martin team chief Mike Krack could reportedly leave the team ahead of the 2027 season, with a replacement reportedly lined up.",
+   "people": [
+    "Mike Krack",
+    "Aston Martin"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-03T20:44:00Z",
+   "last_seen": "2026-12-03T20:44:00Z",
+   "sources": [
+    {
+     "title": "Aston Martin F1 team chief set to 'leave' as blockbuster replacement lined up",
+     "source": "GPFans",
+     "date": "2026-12-03T20:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093742/aston-martin-f1-team-chief-set-to-leave-mike-krack-jonathan-wheatley-lined-up/"
+    }
+   ],
+   "cards": [
+    "cbaceea44"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-04T07:07:01Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-03)",
+     "reason": "No known rumour covers Krack leaving Aston Martin; the known Aston Martin rumour concerns a former driver's return, which is a different claim.",
+     "card": "Aston Martin's Mike Krack set to leave ahead of 2027"
+    }
+   ]
+  },
+  {
+   "id": "rcae72f01",
+   "claim": "Esteban Ocon could reportedly sign for Aston Martin for the 2027 season.",
+   "people": [
+    "Esteban Ocon",
+    "Aston Martin"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-03T13:49:46Z",
+   "last_seen": "2026-12-03T13:49:46Z",
+   "sources": [
+    {
+     "title": "Aston Martin pressed on Esteban Ocon 2027 potential",
+     "source": "PlanetF1",
+     "date": "2026-12-03T13:49:46Z",
+     "link": "https://www.planetf1.com/news/esteban-ocon-aston-martin-2027"
+    }
+   ],
+   "cards": [
+    "cc1984277"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-04T07:07:01Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-03)",
+     "reason": "No known rumour covers an Ocon move to Aston Martin, and the card reports Aston Martin being pressed on a possible Ocon signing for 2027.",
+     "card": "Aston Martin pressed on possible Esteban Ocon signing for 2027"
+    }
+   ]
+  },
   {
    "id": "rfede93e8",
    "claim": "Hankook reportedly is preparing a bid to become Formula 1's official tyre supplier from 2029.",
@@ -67,7 +133,7 @@
     "F1 drivers"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-28T16:39:05Z",
    "last_seen": "2026-11-28T16:39:05Z",
    "sources": [
@@ -99,7 +165,7 @@
     "FIA"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-28T12:04:31Z",
    "last_seen": "2026-11-28T15:56:50Z",
    "sources": [
@@ -143,7 +209,7 @@
     "Pirelli"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-28T13:40:00Z",
    "last_seen": "2026-11-28T13:40:00Z",
    "sources": [
@@ -2050,7 +2116,7 @@
   "c8b8dda51": "2|Reported",
   "ca469b014": "1|Reported",
   "ce05ac4a8": "1|Reported",
-  "cbe1fcf68": "5|Reported",
+  "cbe1fcf68": "10|Reported",
   "cb2fd2a4c": "1|Confirmed",
   "c60e2966e": "1|Reported",
   "cb159f042": "1|Reported",
@@ -2071,19 +2137,55 @@
   "c65c395a0": "2|Reported",
   "c59867c7a": "2|Reported",
   "c6b957a34": "1|Reported",
-  "cb526fd8b": "3|Confirmed",
+  "cb526fd8b": "8|Reported",
   "c37b5c108": "2|Confirmed",
   "ca27fef5a": "1|Reported",
   "c897cb98f": "1|Reported",
   "ce4e7d04d": "1|Reported",
   "c18794447": "1|Confirmed",
   "c60194e7e": "1|Reported",
-  "ca7002202": "3|Confirmed",
+  "ca7002202": "7|Confirmed",
   "c08326431": "1|Confirmed",
-  "cd33a43a8": "1|Reported",
+  "cd33a43a8": "6|Reported",
   "cdcb6e28b": "1|Reported",
   "ce09b16c0": "1|Reported",
   "ca830ec8d": "1|Confirmed",
-  "c4a4caed6": "1|Confirmed"
+  "c4a4caed6": "1|Confirmed",
+  "cc1984277": "1|Rumour",
+  "cbaceea44": "1|Rumour",
+  "cb7cdc689": "2|Confirmed",
+  "cf7170f39": "2|Reported",
+  "c868af8e9": "3|Confirmed",
+  "c7fdef0ef": "1|Reported",
+  "cfb68d6e0": "1|Confirmed",
+  "cbbc0755f": "3|Confirmed",
+  "c538221bf": "3|Reported",
+  "c8eeaa153": "9|Reported",
+  "c5f97a2ab": "6|Reported",
+  "c9c14f8df": "1|Reported",
+  "c81821e69": "1|Reported",
+  "c87a96210": "2|Confirmed",
+  "cfc8f8172": "1|Reported",
+  "cd43016ac": "1|Reported",
+  "cae7464d6": "1|Reported",
+  "ce3c10bf8": "3|Reported",
+  "ceb7c03a1": "4|Reported",
+  "c78b32394": "2|Reported",
+  "cc2861086": "1|Reported",
+  "cf2251b96": "1|Reported",
+  "cfba98fc0": "1|Reported",
+  "cf4d72158": "1|Reported",
+  "c2bb0607b": "1|Reported",
+  "ca37e742d": "1|Reported",
+  "c5df14c85": "1|Reported",
+  "c6f012bf3": "1|Reported",
+  "ce876ec1e": "1|Reported",
+  "c88e7293a": "1|Reported",
+  "cd5dcf1ef": "1|Reported",
+  "c06b31468": "1|Reported",
+  "ca77d1ff2": "1|Reported",
+  "cfd9dd745": "1|Reported",
+  "c3d6da944": "1|Reported",
+  "c00fb248a": "1|Reported"
  }
 }
