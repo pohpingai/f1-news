@@ -1,12 +1,723 @@
 {
- "updated": "2026-12-05T10:07:40Z",
+ "updated": "2026-12-05T19:50:24Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
-  "date": "2026-12-05",
-  "text": "Stroll's FIA reprimand after the Piastri pit-limiter incident leads today's news, alongside Pirelli's 2027 tyre range with the new C6 soft and Verstappen's Abu Dhabi GP as Lambiase's final race together.",
-  "written": "2026-12-05T10:07:40Z"
+  "date": "2026-12-06",
+  "text": "Isack Hadjar claimed his maiden pole at Abu Dhabi, beating Max Verstappen, as Ferrari, McLaren and Mercedes all struggled to match the Red Bull pace.",
+  "written": "2026-12-05T19:50:24Z"
  },
  "cards": [
+  {
+   "id": "c95bd493b",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "F1 - 2026 Abu Dhabi Grand Prix Post-Qualifying Press Conference Transcript",
+     "source": "FIA",
+     "date": "2026-12-05T19:55:00Z",
+     "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-qualifying-press-conference-transcript",
+     "snippet": "DRIVERS 1 – Isack HADJAR (Red Bull Racing) 2 – Kimi ANTONELLI (Mercedes) 3 – George RUSSELL (Mercedes) PARC FERMÉ INTERVIEWS (Conducted by James Hinchcliffe) Q: George Russell, starting P3…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Post-qualifying press conference: Hadjar, Antonelli and Russell speak",
+   "summary": "The FIA transcript records post-qualifying comments from pole-sitter Isack Hadjar, Kimi Antonelli and George Russell. The interviews were conducted in parc fermé.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "cf60cd1bc",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Lewis Hamilton shares touching message to Isack Hadjar after maiden F1 pole in Abu Dhabi",
+     "source": "Motorsport.com",
+     "date": "2026-12-05T16:33:04Z",
+     "link": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Lewis Hamilton walked away from Saturday’s Abu Dhabi Grand Prix qualifying frustrated by his grid slot, yet genuinely thrilled by the name atop the timing screen. While Red Bull’s Isack Hadjar swept…"
+    },
+    {
+     "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+     "source": "BBC Sport",
+     "date": "2026-12-05T18:09:12Z",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+     "snippet": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix."
+    },
+    {
+     "title": "F1 rivals applaud Hadjar’s maiden pole position in Abu Dhabi",
+     "source": "Formula1.com",
+     "date": "2026-12-05T19:50:21Z",
+     "link": "https://www.formula1.com/en/latest/article/a-great-reward-for-him-f1-rivals-applaud-hadjars-maiden-pole-position-in-abu-dhabi.ccK1Wciu5vL49ySMmoZu0",
+     "snippet": "Isack Hadjar’s charge to his maiden pole position ahead of the Abu Dhabi Grand Prix was received with enthusiasm across the Formula 1 paddock, not least by his fellow drivers."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-05T19:50:24Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+      "https://www.formula1.com/en/latest/article/a-great-reward-for-him-f1-rivals-applaud-hadjars-maiden-pole-position-in-abu-dhabi.ccK1Wciu5vL49ySMmoZu0"
+     ],
+     "joined_existing": false,
+     "reason": "All three report reactions to the same maiden pole for Isack Hadjar in Abu Dhabi qualifying, including Hamilton's comments."
+    }
+   ],
+   "title": "Hamilton and paddock praise Hadjar after maiden Abu Dhabi pole",
+   "summary": "Lewis Hamilton said he was ecstatic for Isack Hadjar and sent him a touching message after his first pole. Fellow drivers across the paddock also applauded the Red Bull driver's result.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "ce6a80761",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Verstappen feels “limited” by car’s balance after qualifying behind Hadjar again | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-12-05T16:39:36Z",
+     "link": "https://www.racefans.net/2026/12/05/verstappen-feels-limited-by-cars-balance-after-qualifying-behind-hadjar-again/",
+     "snippet": "Max Verstappen says his car's balance has not been to his liking for the last two weekends after qualifying behind his team mate again."
+    },
+    {
+     "title": "Max Verstappen explains Red Bull issues after Hadjar takes Abu Dhabi pole",
+     "source": "PlanetF1",
+     "date": "2026-12-05T16:54:46Z",
+     "link": "https://www.planetf1.com/news/max-verstappen-red-bull-issues-abu-dhabi-pole",
+     "snippet": "Max Verstappen rued more issues in Abu Dhabi after being outpaced by Isack Hadjar."
+    },
+    {
+     "title": "Max Verstappen seething with Red Bull qualifying as he's beaten to pole by team-mate",
+     "source": "GPFans",
+     "date": "2026-12-05T16:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093833/max-verstappen-unhappy-red-bull-qualifying-radio-complaints-isack-hadjar-pole/",
+     "snippet": "Max Verstappen could not hide his frustration with his Red Bull during qualifying at the Abu Dhabi Grand Prix, where he was beaten to pole by his team-mate Isack Hadjar."
+    },
+    {
+     "title": "Hadjar 'was on fire' to grab pole in Abu Dhabi – Verstappen",
+     "source": "Formula1.com",
+     "date": "2026-12-05T19:50:21Z",
+     "link": "https://www.formula1.com/en/latest/article/he-was-on-fire-verstappen-praises-hadjar-after-maiden-pole-position-ahead-of-abu-dhabi-grand-prix.2f9uYYg4ZtvvrFJuRzo7hu",
+     "snippet": "Max Verstappen admits that Red Bull team mate Isack Hadjar \"was on fire in Qualifying\", as the Frenchman claimed his maiden pole position ahead of the Abu Dhabi Grand Prix."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-05T19:50:24Z",
+     "added": [
+      "https://www.racefans.net/2026/12/05/verstappen-feels-limited-by-cars-balance-after-qualifying-behind-hadjar-again/",
+      "https://www.planetf1.com/news/max-verstappen-red-bull-issues-abu-dhabi-pole",
+      "https://www.gpfans.com/en/f1-news/1093833/max-verstappen-unhappy-red-bull-qualifying-radio-complaints-isack-hadjar-pole/",
+      "https://www.formula1.com/en/latest/article/he-was-on-fire-verstappen-praises-hadjar-after-maiden-pole-position-ahead-of-abu-dhabi-grand-prix.2f9uYYg4ZtvvrFJuRzo7hu"
+     ],
+     "joined_existing": false,
+     "reason": "All four stories report Verstappen's reactions to qualifying behind Isack Hadjar and the car issues he described."
+    }
+   ],
+   "title": "Verstappen rues Red Bull car issues after being beaten by Hadjar",
+   "summary": "Max Verstappen said Isack Hadjar was 'on fire' in qualifying and that his car's balance has been limited. He was frustrated with Red Bull's qualifying after being beaten to pole by his team-mate.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c05e871c6",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Lewis Hamilton unleashes prime ‘Mercedes days’ in fresh Ferrari frustration",
+     "source": "PlanetF1",
+     "date": "2026-12-05T16:33:35Z",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-pole-laps-ferrari-2026-abu-dhabi-grand-prix-qualifying",
+     "snippet": "Lewis Hamilton: \"It felt like a lap from back in the day when I was at Mercedes...\""
+    },
+    {
+     "title": "Charles Leclerc admits little will make him \"smile\" at Abu Dhabi Grand Prix",
+     "source": "Motorsport.com",
+     "date": "2026-12-05T16:45:04Z",
+     "link": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Charles Leclerc is heading into Formula 1’s 2026 season finale with his expectations firmly on the floor. While Red Bull’s Isack Hadjar stunned Yas Marina to claim his maiden pole in 1m23.956s…"
+    },
+    {
+     "title": "Lewis Hamilton 'pole laps' not enough as F1 star powerless to change Ferrari fortunes",
+     "source": "GPFans",
+     "date": "2026-12-05T17:53:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093837/lewis-hamilton-pole-laps-abu-dhabi-grand-prix-not-good-enough/",
+     "snippet": "Lewis Hamilton insisted he put in several 'pole laps' in Abu Dhabi Grand Prix qualifying on Saturday, but that his Ferrari ultimately let him down."
+    },
+    {
+     "title": "Charles Leclerc locked in as Ferrari SF-26 issue emerges at Abu Dhabi GP",
+     "source": "PlanetF1",
+     "date": "2026-12-05T19:27:43Z",
+     "link": "https://www.planetf1.com/news/charles-leclerc-ferrari-abu-dhabi-grand-prix-2026-qualifying-reaction",
+     "snippet": "Charles Leclerc could only qualify a disappointing eighth in Abu Dhabi."
+    },
+    {
+     "title": "Ferrari drivers offer contrasting Abu Dhabi Qualifying views",
+     "source": "Formula1.com",
+     "date": "2026-12-05T19:50:21Z",
+     "link": "https://www.formula1.com/en/latest/article/it-just-couldnt-go-any-quicker-ferrari-drivers-offer-contrasting-abu-dhabi-qualifying-views.27s1fECsk0lRhScMDrp1Zj",
+     "snippet": "Lewis Hamilton and Charles Leclerc had vastly different experiences of Qualifying in Abu Dhabi as they took P6 and P8 respectively."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-05T19:50:24Z",
+     "added": [
+      "https://www.planetf1.com/news/lewis-hamilton-pole-laps-ferrari-2026-abu-dhabi-grand-prix-qualifying",
+      "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.gpfans.com/en/f1-news/1093837/lewis-hamilton-pole-laps-abu-dhabi-grand-prix-not-good-enough/",
+      "https://www.planetf1.com/news/charles-leclerc-ferrari-abu-dhabi-grand-prix-2026-qualifying-reaction",
+      "https://www.formula1.com/en/latest/article/it-just-couldnt-go-any-quicker-ferrari-drivers-offer-contrasting-abu-dhabi-qualifying-views.27s1fECsk0lRhScMDrp1Zj"
+     ],
+     "joined_existing": false,
+     "reason": "All five stories cover the Ferrari drivers' struggles and comments in the same Abu Dhabi qualifying session."
+    }
+   ],
+   "title": "Ferrari struggle in Abu Dhabi qualifying; Hamilton P6, Leclerc P8",
+   "summary": "Lewis Hamilton qualified sixth and Charles Leclerc eighth, with the Ferrari drivers giving contrasting views on their session. Hamilton said his pole laps were not enough and Leclerc said little would make him smile.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "ccf2b39d0",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Lando Norris delivers brutal McLaren Abu Dhabi qualifying verdict after ‘false reading’",
+     "source": "Crash.net",
+     "date": "2026-12-05T16:34:22Z",
+     "link": "https://www.crash.net/f1/news/1112096/1/lando-norris-delivers-brutal-mclaren-abu-dhabi-qualifying-verdict-after-false",
+     "snippet": "Lando Norris didn’t hold back on why McLaren struggled in Abu Dhabi qualifying"
+    },
+    {
+     "title": "Lando Norris makes McLaren confession after tough Abu Dhabi qualifying",
+     "source": "PlanetF1",
+     "date": "2026-12-05T17:09:30Z",
+     "link": "https://www.planetf1.com/news/lando-norris-abu-dhabi-gp-2026-qualifying-mclaren",
+     "snippet": "Lando Norris was frustrated after qualfying in Abu Dhabi."
+    },
+    {
+     "title": "McLaren 'just not quick enough' in Abu Dhabi – Norris",
+     "source": "Formula1.com",
+     "date": "2026-12-05T19:50:21Z",
+     "link": "https://www.formula1.com/en/latest/article/just-not-quick-enough-norris-and-piastri-rue-mclarens-qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU",
+     "snippet": "Lando Norris believes that McLaren were \"just not quick enough\" in Qualifying ahead of the Abu Dhabi Grand Prix, as he and team mate Oscar Piastri are set to start from outside the front two rows."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-05T19:50:24Z",
+     "added": [
+      "https://www.crash.net/f1/news/1112096/1/lando-norris-delivers-brutal-mclaren-abu-dhabi-qualifying-verdict-after-false",
+      "https://www.planetf1.com/news/lando-norris-abu-dhabi-gp-2026-qualifying-mclaren",
+      "https://www.formula1.com/en/latest/article/just-not-quick-enough-norris-and-piastri-rue-mclarens-qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU"
+     ],
+     "joined_existing": false,
+     "reason": "All three stories report Lando Norris's comments on McLaren's qualifying performance in Abu Dhabi."
+    }
+   ],
+   "title": "Norris says McLaren 'just not quick enough' in Abu Dhabi qualifying",
+   "summary": "Lando Norris said McLaren were 'just not quick enough' and criticised a 'false reading' from practice. He and Oscar Piastri will start outside the front two rows.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c56183183",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Mercedes’ turnaround from Friday pace struggles explained",
+     "source": "Crash.net",
+     "date": "2026-12-05T17:05:00Z",
+     "link": "https://www.crash.net/f1/news/1112098/1/mercedes-turnaround-friday-pace-struggles-explained",
+     "snippet": "Kimi Antonelli and George Russell have reflected on Mercedes' improved performance after qualifying second and third for the Abu Dhabi Grand Prix"
+    },
+    {
+     "title": "‘There’s no way we could have predicted this’ – Russell",
+     "source": "Formula1.com",
+     "date": "2026-12-05T19:50:21Z",
+     "link": "https://www.formula1.com/en/latest/article/theres-no-way-we-could-have-predicted-this-russell-hails-mercedes-for-abu-dhabi-turnaround-after-p3-in-qualifying.2PxwBIyLvRQ1NhaH9rAsdh",
+     "snippet": "George Russell was thrilled to secure P3 on the grid for the Abu Dhabi Grand Prix, marking a step forward for Mercedes from their form earlier in the weekend."
+    },
+    {
+     "title": "Antonelli praises Mercedes turnaround in Abu Dhabi",
+     "source": "Formula1.com",
+     "date": "2026-12-05T19:50:21Z",
+     "link": "https://www.formula1.com/en/latest/article/im-really-happy-with-the-turnaround-antonelli-praises-mercedes-after-securing-front-row-start-in-abu-dhabi-qualifying.4Bu7oohEdnIKeUEOF1yXeC",
+     "snippet": "Kimi Antonelli praised Mercedes’ progress following a difficult Friday in Abu Dhabi as he secured second on the grid for the final race of 2026."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-05T19:50:24Z",
+     "added": [
+      "https://www.crash.net/f1/news/1112098/1/mercedes-turnaround-friday-pace-struggles-explained",
+      "https://www.formula1.com/en/latest/article/theres-no-way-we-could-have-predicted-this-russell-hails-mercedes-for-abu-dhabi-turnaround-after-p3-in-qualifying.2PxwBIyLvRQ1NhaH9rAsdh",
+      "https://www.formula1.com/en/latest/article/im-really-happy-with-the-turnaround-antonelli-praises-mercedes-after-securing-front-row-start-in-abu-dhabi-qualifying.4Bu7oohEdnIKeUEOF1yXeC"
+     ],
+     "joined_existing": false,
+     "reason": "All three stories cover the Mercedes drivers' reflections on their improved qualifying performance in Abu Dhabi."
+    }
+   ],
+   "title": "Mercedes turnaround from Friday struggles after strong qualifying",
+   "summary": "Kimi Antonelli and George Russell qualified second and third after Mercedes struggled in Friday practice. Russell said no one could have predicted it, and Antonelli praised the team's progress.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c74c98d6c",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
+     "source": "Motorsport.com",
+     "date": "2026-12-05T17:11:35Z",
+     "link": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Gabriel Bortoleto has explained his frustration at his early exit during Abu Dhabi Grand Prix qualifying due to a mechanical failure with his Audi Formula 1 car. The Brazilian was on his first timed…"
+    },
+    {
+     "title": "Bortoleto reacts to ‘frustrating’ Abu Dhabi Qualifying issue",
+     "source": "Formula1.com",
+     "date": "2026-12-05T19:50:21Z",
+     "link": "https://www.formula1.com/en/latest/article/its-very-frustrating-bortoleto-reacts-to-qualifying-issue-amid-audis-battle-with-haas-in-abu-dhabi.2LmPjIsk3kWuWYEd4x3IjN",
+     "snippet": "There was disappointment for Gabriel Bortoleto during Qualifying at the Abu Dhabi Grand Prix, with the Audi driver experiencing an issue on his car in Q2."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-05T19:50:24Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.formula1.com/en/latest/article/its-very-frustrating-bortoleto-reacts-to-qualifying-issue-amid-audis-battle-with-haas-in-abu-dhabi.2LmPjIsk3kWuWYEd4x3IjN"
+     ],
+     "joined_existing": false,
+     "reason": "Both stories report Bortoleto's reaction to the same mechanical issue in Abu Dhabi qualifying."
+    }
+   ],
+   "title": "Bortoleto frustrated by mechanical failure in Abu Dhabi qualifying",
+   "summary": "Gabriel Bortoleto explained his frustration after a mechanical failure on his Audi during qualifying. The issue ended his session early in Q2.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c391e5f8d",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "What are the tyre strategy options for the Abu Dhabi Grand Prix?",
+     "source": "Formula1.com",
+     "date": "2026-12-05T19:50:21Z",
+     "link": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
+     "snippet": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Yas Marina Circuit."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Tyre strategy options for the Abu Dhabi Grand Prix explained",
+   "summary": "Formula1.com looks at the pit stop and tyre options available to teams on race day at Yas Marina. The piece covers the strategy choices.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "cff5bbe67",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "What the teams said – Qualifying in Abu Dhabi",
+     "source": "Formula1.com",
+     "date": "2026-12-05T19:50:21Z",
+     "link": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX",
+     "snippet": "The drivers and teams report back on all the action from the final practice session and last Qualifying of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Teams and drivers react to Abu Dhabi qualifying",
+   "summary": "Formula1.com gathers what drivers and teams said after the final practice and qualifying of the season. It covers reactions from across the grid.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "cc928cb16",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "What To Watch For in the Abu Dhabi Grand Prix",
+     "source": "Formula1.com",
+     "date": "2026-12-05T19:50:21Z",
+     "link": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-abu-dhabi-grand-prix.2vxmhQHVPoK8Y86OCqux4D",
+     "snippet": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Yas Marina Circuit."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Five key things to watch in the Abu Dhabi Grand Prix",
+   "summary": "Chris Medland picks out five things to keep an eye on when the race starts at Yas Marina. The piece is a preview.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c70654fb0",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Lewis Hamilton branded ‘hypocrite’ by Musk as Helmut Marko the target of brutal dig – roundup",
+     "source": "PlanetF1",
+     "date": "2026-12-05T19:49:19Z",
+     "link": "https://www.planetf1.com/news/fia-lewis-hamilton-hypocrite",
+     "snippet": "Saturday's fast-paced F1 news wrap is go, go, go!"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Saturday F1 news roundup: Musk, Hamilton and Marko stories",
+   "summary": "PlanetF1's Saturday roundup covers several stories, including Elon Musk's 'hypocrite' jab at Lewis Hamilton. It also features Hamilton's dig at Helmut Marko.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c7eb9d7eb",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Three factors behind F1's Abu Dhabi pecking order shake-up",
+     "source": "The Race",
+     "date": "2026-12-05T19:39:47Z",
+     "link": "https://www.the-race.com/formula-1/three-factors-behind-f1-abu-dhabi-pecking-order-shake-up/",
+     "snippet": "Why did McLaren fade after a strong Friday in Abu Dhabi? How did Mercedes improve and did Ferrari make an under-the-radar step?"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Three factors behind Abu Dhabi qualifying pecking order shake-up",
+   "summary": "The Race analyses why McLaren faded after a strong Friday in Abu Dhabi. It also looks at how Mercedes improved and whether Ferrari made an under-the-radar step.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c5ad8f7ea",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Ferrari have gone backwards in 2026 as every F1 team development rate confirmed",
+     "source": "GPFans",
+     "date": "2026-12-05T18:55:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093811/f1-teams-2026-development-rate-season/",
+     "snippet": "F1 have released the data about how every team on the 2026 grid have improved (or not) during the current season, and it is very bad reading for Ferrari."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "F1 development data shows Ferrari went backwards in 2026",
+   "summary": "F1 has released data on how every team on the 2026 grid improved during the season. The figures are described as very poor reading for Ferrari.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c10062131",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
+     "source": "Motorsport.com",
+     "date": "2026-12-05T18:35:02Z",
+     "link": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "New Zealand drifter 'Mad Mike' Whiddett has revealed the livery of his long-awaited rotary-powered Formula 1 drift car, and Racing Bulls driver Liam Lawson has given it his seal of approval. The car…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Mad Mike reveals rotary-powered F1 drift car livery",
+   "summary": "New Zealand drifter Mad Mike Whiddett revealed the livery of his rotary-powered F1 drift car. Racing Bulls driver Liam Lawson has approved of the design.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c1d8753cf",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Lewis Hamilton savages Helmut Marko after Isack Hadjar pole: “They got rid of the old guy”",
+     "source": "Crash.net",
+     "date": "2026-12-05T17:19:01Z",
+     "link": "https://www.crash.net/f1/news/1112100/1/lewis-hamilton-savages-helmut-marko-after-isack-hadjar-pole-they-got-rid-old-guy",
+     "snippet": "Lewis Hamilton aims savage dig at Helmut Marko after Isack Hadjar's maiden F1 pole in Abu Dhabi."
+    },
+    {
+     "title": "Helmut Marko the target of brutal Hamilton dig after Red Bull ‘got rid of the old guy’",
+     "source": "PlanetF1",
+     "date": "2026-12-05T18:34:07Z",
+     "link": "https://www.planetf1.com/news/helmut-marko-lewis-hamilton-red-bull-old-guy",
+     "snippet": "\"How many drivers have you seen go into Red Bull and just mentally get destroyed and spat back out?\""
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-05T19:50:24Z",
+     "added": [
+      "https://www.crash.net/f1/news/1112100/1/lewis-hamilton-savages-helmut-marko-after-isack-hadjar-pole-they-got-rid-old-guy",
+      "https://www.planetf1.com/news/helmut-marko-lewis-hamilton-red-bull-old-guy"
+     ],
+     "joined_existing": false,
+     "reason": "Both the Crash.net and PlanetF1 reports cover the same Hamilton comments about Helmut Marko and Red Bull."
+    }
+   ],
+   "title": "Hamilton jabs Helmut Marko after Hadjar's Abu Dhabi pole",
+   "summary": "Lewis Hamilton said Red Bull 'got rid of the old guy', a dig at Helmut Marko after Hadjar's pole. He questioned how many drivers go into Red Bull and are mentally destroyed.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "cd8e88c72",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
+     "source": "Motorsport.com",
+     "date": "2026-12-05T18:00:04Z",
+     "link": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Much like the glamorous Monaco Grand Prix, the Abu Dhabi Grand Prix offers some very lucky and affluent fans the opportunity to watch the race from on board a yacht. Six private charter yachts have…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Superyachts offer the best seats at Abu Dhabi finale",
+   "summary": "Six private charter yachts offer fans a view of the Abu Dhabi Grand Prix from on board. Prices reach up to €500,000 a week.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "cd5da2d2f",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "McLaren \"flattered itself\" with practice pace, not surprised by Abu Dhabi GP qualifying deficit",
+     "source": "Motorsport.com",
+     "date": "2026-12-05T17:57:25Z",
+     "link": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in…"
+    },
+    {
+     "title": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
+     "source": "Autosport",
+     "date": "2026-12-05T17:59:23Z",
+     "link": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "snippet": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in…"
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-05T19:50:24Z",
+     "added": [
+      "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+     ],
+     "joined_existing": false,
+     "reason": "The Motorsport.com and Autosport articles carry the same text on McLaren's pace swing after Abu Dhabi qualifying."
+    }
+   ],
+   "title": "McLaren says practice pace flattered it before qualifying deficit",
+   "summary": "McLaren's pole credentials may have been flattered by its practice pace, according to the team's explanation. It now has a fight on its hands to overturn Red Bull for third in the constructors' championship.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c0b7054d5",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Isack Hadjar telemetry data under microscope as key Red Bull decision emerges",
+     "source": "PlanetF1",
+     "date": "2026-12-05T17:52:35Z",
+     "link": "https://www.planetf1.com/f1-data/isack-hadjar-max-verstappen-red-bull-data-f1-2026-abu-dhabi-grand-prix",
+     "snippet": "Everyone expected Max Verstappen and Lando Norris to fight for Abu Dhabi pole, but Isack Hadjar delivered."
+    },
+    {
+     "title": "The key details behind Hadjar's Verstappen-beating Abu Dhabi pole lap",
+     "source": "The Race",
+     "date": "2026-12-05T17:53:24Z",
+     "link": "https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap/",
+     "snippet": "Max Verstappen has been beaten to pole position by his Red Bull team-mate for the first time since early 2023 - so how exactly did Isack Hadjar manage it"
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-05T19:50:24Z",
+     "added": [
+      "https://www.planetf1.com/f1-data/isack-hadjar-max-verstappen-red-bull-data-f1-2026-abu-dhabi-grand-prix",
+      "https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap/"
+     ],
+     "joined_existing": false,
+     "reason": "Both the PlanetF1 and The Race reports analyse the same pole lap by Isack Hadjar in Abu Dhabi qualifying."
+    }
+   ],
+   "title": "Hadjar claims maiden Abu Dhabi pole, beating Verstappen",
+   "summary": "Isack Hadjar took his first F1 pole at the Abu Dhabi Grand Prix with a lap of 1m23.956s. It is the first time since early 2023 that Verstappen has been beaten to pole by his Red Bull team-mate.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "cfdc6f250",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Antonelli was “distracted” by Russell’s error at turn five on final flying lap | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-12-05T17:46:39Z",
+     "link": "https://www.racefans.net/2026/12/05/antonelli-was-distracted-by-russells-error-at-turn-five-on-final-flying-lap/",
+     "snippet": "Andrea Kimi Antonelli says he lost time on his final flying lap in qualifying because of the mistake his team mate made in front of him."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Antonelli says Russell's error distracted him on final lap",
+   "summary": "Kimi Antonelli said he lost time on his final flying lap because of a mistake by George Russell at turn five. The error was made in front of him.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c4547c1c2",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Will Hadjar convert surprise Abu Dhabi pole into maiden F1 victory?",
+     "source": "Sky Sports",
+     "date": "2026-12-05T17:43:00Z",
+     "link": "https://www.skysports.com/f1/news/12433/13620182/abu-dhabi-gp-will-isack-hadjar-convert-pole-position-into-maiden-formula-1-victory-at-yas-marina-circuit",
+     "snippet": "Isack Hadjar is hoping for a \"fun, clean fight\" as he starts on pole position in Formula 1 for the first time at the season-ending Abu Dhabi Grand Prix."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Hadjar hopes for 'fun, clean fight' from Abu Dhabi pole",
+   "summary": "Isack Hadjar is hoping for a 'fun, clean fight' as he starts on pole for the first time at the season-ending Abu Dhabi Grand Prix. He is aiming for a maiden F1 win.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c1025386c",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Mercedes theory presented by Kimi Antonelli as Qatar advantage lost",
+     "source": "PlanetF1",
+     "date": "2026-12-05T17:29:55Z",
+     "link": "https://www.planetf1.com/news/mercedes-qatar-pace-tarmac-kimi-antonelli",
+     "snippet": "Mercedes dominated in Qatar, but the challengers returned in Abu Dhabi..."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Antonelli offers theory as Mercedes' Qatar advantage fades in Abu Dhabi",
+   "summary": "Kimi Antonelli presented a theory on why Mercedes' Qatar advantage has been lost. Challengers returned to the front in Abu Dhabi.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c4fd890d9",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "McLaren’s towing tactics didn’t pay off says Piastri after qualifying disappointment | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-12-05T17:22:01Z",
+     "link": "https://www.racefans.net/2026/12/05/mclarens-towing-tactics-didnt-pay-off-says-piastri-after-qualifying-disappointment/",
+     "snippet": "Oscar Piastri believes their was room for improvement in McLaren's qualifying performance but doubts they can rival Red Bull in the race."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Piastri says McLaren's towing tactics did not pay off",
+   "summary": "Oscar Piastri said McLaren's qualifying performance had room for improvement. He doubts the team can rival Red Bull in the race.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "cfc5fe726",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Lewis Hamilton: Ferrari's simulations are \"miles off\" every F1 weekend",
+     "source": "Motorsport.com",
+     "date": "2026-12-05T17:03:08Z",
+     "link": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Ferrari has little left to fight for during the final weekend of this Formula 1 season, with second place in the constructors’ championship already secured. However, the Scuderia largely looked like…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Hamilton says Ferrari's simulations are 'miles off' every weekend",
+   "summary": "Lewis Hamilton said Ferrari's simulations are 'miles off' at every Formula 1 weekend. The comments come as Ferrari has little left to fight for after securing second in the constructors' championship.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c018955eb",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "F1 2026 Abu Dhabi Grand Prix starting grid",
+     "source": "The Race",
+     "date": "2026-12-05T16:52:35Z",
+     "link": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-starting-grid/",
+     "snippet": "Take a look at where every driver will start the final round of the 2026 F1 season, the Abu Dhabi GP"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "F1 2026 Abu Dhabi Grand Prix starting grid confirmed",
+   "summary": "The starting grid for the season-ending Abu Dhabi Grand Prix is set after qualifying. Isack Hadjar starts from pole position.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "c4a638b65",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Winners and losers from F1 2026 Abu Dhabi Grand Prix qualifying",
+     "source": "The Race",
+     "date": "2026-12-05T16:33:57Z",
+     "link": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-qualifying-winners-losers/",
+     "snippet": "F1's newest first-time polesitter is unsurprisingly in our pick of Abu Dhabi GP qualifying winners and losers. But who else has joined him?"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Winners and losers from Abu Dhabi GP qualifying",
+   "summary": "The Race picks out its winners and losers from Abu Dhabi qualifying, led by Isack Hadjar's maiden pole. The piece is an opinion roundup.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-05T19:50:24Z"
+  },
+  {
+   "id": "ca1e1dc3a",
+   "created": "2026-12-05T19:50:24Z",
+   "stories": [
+    {
+     "title": "Jenson Button suggests Max Verstappen ‘rattled’ by Isack Hadjar pole at Abu Dhabi GP",
+     "source": "Crash.net",
+     "date": "2026-12-05T16:31:55Z",
+     "link": "https://www.crash.net/f1/news/1112093/1/jenson-button-suggests-max-verstappen-rattled-isack-hadjar-pole-abu-dhabi-gp",
+     "snippet": "Jenson Button believes Max Verstappen was left \"rattled\" by Isack Hadjar's pace in Abu Dhabi qualifying."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Button says Verstappen seemed rattled by Hadjar's Abu Dhabi pace",
+   "summary": "Jenson Button believes Max Verstappen was left 'rattled' by Isack Hadjar's pace in Abu Dhabi qualifying. This is Button's own view rather than a team statement.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-05T19:50:24Z"
+  },
   {
    "id": "ce601280e",
    "created": "2026-12-05T10:07:40Z",
@@ -33236,44 +33947,6 @@
    "disagreement": "",
    "label": "Reported",
    "updated": "2026-11-15T12:28:09Z"
-  },
-  {
-   "id": "cce033974",
-   "created": "2026-11-17T07:14:21Z",
-   "stories": [
-    {
-     "title": "Haas confirm Ocon done for season after team boss row",
-     "source": "ESPN",
-     "date": "2026-11-05T10:25:36Z",
-     "link": "https://www.espn.com/f1/story/_/id/50371747/esteban-ocon-haas-f1-aayo-komatsu",
-     "snippet": "Haas has confirmed Esteban Ocon will not race for them again in 2026 after his highly publicised row with team boss Aayo Komatsu."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Haas confirm Esteban Ocon will not race again in 2026",
-   "summary": "Haas has confirmed Esteban Ocon will not race for the team again this season. The decision follows a highly publicised row with team boss Aayo Komatsu.",
-   "disagreement": "",
-   "label": "Confirmed",
-   "updated": "2026-11-17T07:14:21Z"
-  },
-  {
-   "id": "c986902c6",
-   "created": "2026-11-17T07:14:21Z",
-   "stories": [
-    {
-     "title": "Antonelli is F1 champion. So where is his trophy?",
-     "source": "ESPN",
-     "date": "2026-11-05T10:25:36Z",
-     "link": "https://www.espn.com/f1/story/_/id/50354613/kimi-antonelli-f1-champion-why-trophy-2026",
-     "snippet": "Kimi Antonelli is F1 world champion, but he won't get his trophy until December. Why does the sport still deny its champions their crowning moment?"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Antonelli is F1 champion but his trophy only comes in December",
-   "summary": "Kimi Antonelli is the 2026 F1 world champion but will not receive his trophy until December. ESPN questions why the sport delays champions' crowning moment.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-17T07:14:21Z"
   }
  ],
  "decisions": [
@@ -38352,6 +39025,147 @@
     }
    ],
    "reason": "The rival's backing for Hamilton is a separate comment from Hamilton's own account of the plan he gave Ferrari."
+  },
+  {
+   "time": "2026-12-05T19:50:24Z",
+   "items": [
+    {
+     "title": "Jenson Button suggests Max Verstappen ‘rattled’ by Isack Hadjar pole at Abu Dhabi GP",
+     "source": "Crash.net",
+     "link": "https://www.crash.net/f1/news/1112093/1/jenson-button-suggests-max-verstappen-rattled-isack-hadjar-pole-abu-dhabi-gp"
+    },
+    {
+     "title": "Max Verstappen explains Red Bull issues after Hadjar takes Abu Dhabi pole",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/max-verstappen-red-bull-issues-abu-dhabi-pole"
+    }
+   ],
+   "reason": "Button's view that Verstappen was rattled is a different person's opinion from Verstappen's own explanation of his issues."
+  },
+  {
+   "time": "2026-12-05T19:50:24Z",
+   "items": [
+    {
+     "title": "Lewis Hamilton: Ferrari's simulations are \"miles off\" every F1 weekend",
+     "source": "Motorsport.com",
+     "link": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Lewis Hamilton unleashes prime ‘Mercedes days’ in fresh Ferrari frustration",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-pole-laps-ferrari-2026-abu-dhabi-grand-prix-qualifying"
+    }
+   ],
+   "reason": "Hamilton's comments on Ferrari's simulations are about a different topic from his qualifying lap comments."
+  },
+  {
+   "time": "2026-12-05T19:50:24Z",
+   "items": [
+    {
+     "title": "Mercedes’ turnaround from Friday pace struggles explained",
+     "source": "Crash.net",
+     "link": "https://www.crash.net/f1/news/1112098/1/mercedes-turnaround-friday-pace-struggles-explained"
+    },
+    {
+     "card": "cab922855",
+     "title": "Mercedes admit they are off the pace in Abu Dhabi practice"
+    }
+   ],
+   "reason": "The Mercedes practice admission is a different event from the post-qualifying turnaround reflections."
+  },
+  {
+   "time": "2026-12-05T19:50:24Z",
+   "items": [
+    {
+     "title": "Mercedes theory presented by Kimi Antonelli as Qatar advantage lost",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/mercedes-qatar-pace-tarmac-kimi-antonelli"
+    },
+    {
+     "title": "Mercedes’ turnaround from Friday pace struggles explained",
+     "source": "Crash.net",
+     "link": "https://www.crash.net/f1/news/1112098/1/mercedes-turnaround-friday-pace-struggles-explained"
+    }
+   ],
+   "reason": "Antonelli's theory on the lost Qatar advantage is a separate comment from the turnaround reflections."
+  },
+  {
+   "time": "2026-12-05T19:50:24Z",
+   "items": [
+    {
+     "title": "Ferrari have gone backwards in 2026 as every F1 team development rate confirmed",
+     "source": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1093811/f1-teams-2026-development-rate-season/"
+    },
+    {
+     "card": "ce876ec1e",
+     "title": "Leclerc says Ferrari planning big investigation into poor pace"
+    }
+   ],
+   "reason": "The development data release is a separate event from Leclerc's comments on the planned Ferrari investigation."
+  },
+  {
+   "time": "2026-12-05T19:50:24Z",
+   "items": [
+    {
+     "title": "Lewis Hamilton branded ‘hypocrite’ by Musk as Helmut Marko the target of brutal dig – roundup",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/fia-lewis-hamilton-hypocrite"
+    },
+    {
+     "card": "ce6979627",
+     "title": "Elon Musk calls Lewis Hamilton a hypocrite over trillionaire criticism"
+    }
+   ],
+   "reason": "The news roundup covers several stories and is not the same specific event as the Musk hypocrite card."
+  },
+  {
+   "time": "2026-12-05T19:50:24Z",
+   "items": [
+    {
+     "title": "What the teams said – Qualifying in Abu Dhabi",
+     "source": "Formula1.com",
+     "link": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX"
+    },
+    {
+     "title": "F1 - 2026 Abu Dhabi Grand Prix Post-Qualifying Press Conference Transcript",
+     "source": "FIA",
+     "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-qualifying-press-conference-transcript"
+    }
+   ],
+   "reason": "The teams roundup and the FIA press conference transcript are separate sources with different compilations of comments."
+  },
+  {
+   "time": "2026-12-05T19:50:24Z",
+   "items": [
+    {
+     "title": "McLaren’s towing tactics didn’t pay off says Piastri after qualifying disappointment | Formula 1",
+     "source": "RaceFans",
+     "link": "https://www.racefans.net/2026/12/05/mclarens-towing-tactics-didnt-pay-off-says-piastri-after-qualifying-disappointment/"
+    },
+    {
+     "title": "McLaren 'just not quick enough' in Abu Dhabi – Norris",
+     "source": "Formula1.com",
+     "link": "https://www.formula1.com/en/latest/article/just-not-quick-enough-norris-and-piastri-rue-mclarens-qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU"
+    }
+   ],
+   "reason": "Piastri and Norris are different drivers giving separate views on McLaren's qualifying."
+  },
+  {
+   "time": "2026-12-05T19:50:24Z",
+   "items": [
+    {
+     "title": "Antonelli was “distracted” by Russell’s error at turn five on final flying lap | Formula 1",
+     "source": "RaceFans",
+     "link": "https://www.racefans.net/2026/12/05/antonelli-was-distracted-by-russells-error-at-turn-five-on-final-flying-lap/"
+    },
+    {
+     "title": "‘There’s no way we could have predicted this’ – Russell",
+     "source": "Formula1.com",
+     "link": "https://www.formula1.com/en/latest/article/theres-no-way-we-could-have-predicted-this-russell-hails-mercedes-for-abu-dhabi-turnaround-after-p3-in-qualifying.2PxwBIyLvRQ1NhaH9rAsdh"
+    }
+   ],
+   "reason": "Antonelli's comments about Russell's error and Russell's reaction to P3 are different remarks."
   }
  ],
  "processed": [
@@ -38413,7 +39227,6 @@
   "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/honda-reveals-key-f1-power-unit-change-for-2027/10875538/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/how-nico-rosberg-beat-lewis-hamilton-and-his-demon-to-clinch-f1-world-title/10878126/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/how-rough-diamond-camara-feels-ahead-of-very-surprising-f1-home-debut/10871811/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/how-the-racing-bulls-pendulum-is-swinging-back-towards-lawson/10873320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/ill-try-to-win-somehow-can-lewis-hamilton-and-max-verstappen-fight-back-for-f1-brazilian-gp-victory/10872922/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/inside-turkeys-revamp-for-the-return-of-a-modern-f1-classic/10874610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -38423,7 +39236,6 @@
   "https://www.autosport.com/f1/news/lawson-to-stay-in-f1-as-racing-bulls-announces-2027-driver-pairing/10874063/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/leclerc-furious-with-integrity-being-questioned-after-hamilton-clashes/10877960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/leclerc-penalised-for-lawson-clash-antonelli-and-oliver-bearman-also-punished-after-f1-brazilian-gp/10873166/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/lewis-hamilton-backs-claims-charles-leclerc-races-him-harder-than-f1-rivals/10871859/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/lewis-hamilton-charles-leclerc-and-max-verstappen-hit-with-f1-grid-penalties-for-brazilian-gp/10872564/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/lewis-hamilton-insists-ferrari-tensions-with-charles-leclerc-are-over-weve-squashed-it/10872775/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/lewis-hamilton-insists-there-are-no-trust-problems-at-ferrari/10875609/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -38432,6 +39244,7 @@
   "https://www.autosport.com/f1/news/max-verstappen-reveals-he-is-considering-2027-daytona-24-hours-entry/10877159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/max-verstappens-snarky-revenge-on-george-russell-karma-is-a-bitch/10876811/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/mclaren-to-upgrade-mcl40-f1-car-at-its-bogey-track-las-vegas/10874450/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/my-mistake-was-to-lift-why-antonelli-lost-power-in-las-vegas-gp-victory-battle/10876786/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -38514,6 +39327,7 @@
   "https://www.bbc.co.uk/sport/formula1/articles/c6j9mepj0j1go?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6j9mw2dkzrxo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6n0l14rjlw4o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c804w7nxr61zo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c83vg92x21vzo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c9gklmdmnzydo?at_medium=RSS&at_campaign=rss",
@@ -38805,6 +39619,10 @@
   "https://www.crash.net/f1/news/1111959/1/pirelli-reveals-new-f1-tyres-2027",
   "https://www.crash.net/f1/news/1111960/1/lewis-hamilton-branded-hypocrite-elon-musk-after-calling-out-trillionaire",
   "https://www.crash.net/f1/news/1111966/1/mclaren-reveals-plan-place-red-bull-gianpiero-lambiase-move",
+  "https://www.crash.net/f1/news/1112093/1/jenson-button-suggests-max-verstappen-rattled-isack-hadjar-pole-abu-dhabi-gp",
+  "https://www.crash.net/f1/news/1112096/1/lando-norris-delivers-brutal-mclaren-abu-dhabi-qualifying-verdict-after-false",
+  "https://www.crash.net/f1/news/1112098/1/mercedes-turnaround-friday-pace-struggles-explained",
+  "https://www.crash.net/f1/news/1112100/1/lewis-hamilton-savages-helmut-marko-after-isack-hadjar-pole-they-got-rid-old-guy",
   "https://www.crash.net/f1/race-report/1110730/1/max-verstappen-wins-pulsating-las-vegas-gp-ferraris-collide",
   "https://www.crash.net/f1/race-report/1111534/1/kimi-antonelli-wins-qatar-gp-after-damage-robs-george-russell",
   "https://www.crash.net/f1/results/1110009/1/f1-brazil-grand-prix-full-race-results",
@@ -38828,10 +39646,8 @@
   "https://www.espn.com/f1/story/_/id/49535228/formula-1-2026-results-kimi-antonelli-lewis-hamilton-george-russell-winners-podium-final-positions-every-race",
   "https://www.espn.com/f1/story/_/id/50196394/how-kimi-antonelli-george-russell-ferrari-f1-youngest-champion",
   "https://www.espn.com/f1/story/_/id/50320342/max-verstappen-f1-kimi-antonelli-exclusive",
-  "https://www.espn.com/f1/story/_/id/50354613/kimi-antonelli-f1-champion-why-trophy-2026",
   "https://www.espn.com/f1/story/_/id/50361788/kimi-antonelli-f1-mercedes-number-one-championship-win",
   "https://www.espn.com/f1/story/_/id/50367782/lewis-hamilton-kimi-antonelli-title-mercedes",
-  "https://www.espn.com/f1/story/_/id/50371747/esteban-ocon-haas-f1-aayo-komatsu",
   "https://www.espn.com/f1/story/_/id/50389071/lewis-hamilton-gaza-israel",
   "https://www.espn.com/f1/story/_/id/50389072/max-verstappen-sao-paulo-grand-prix-brazil-formula-1",
   "https://www.espn.com/f1/story/_/id/50389094/liam-lawson-arvid-lindblad-racing-bulls-formula-1",
@@ -38880,6 +39696,7 @@
   "https://www.fia.com/news/accepted-breach-agreement-between-alpine-racing-limited-and-fia-procedural-breach-fia-formula-1",
   "https://www.fia.com/news/accepted-breach-agreement-between-williams-grand-prix-engineering-limited-and-fia-breach-fia",
   "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript",
+  "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-qualifying-press-conference-transcript",
   "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript",
   "https://www.fia.com/news/f1-2026-las-vegas-gp-schedule-press-conferences",
   "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-qualifying-press-conference-transcript",
@@ -38921,6 +39738,7 @@
   "https://www.formula1.com/en/latest/article/a-bit-of-a-difficult-day-verstappen-and-red-bull-left-looking-for-car-balance-after-friday-in-qatar.zvqj1nQ6dBT2PSxEzzKWP",
   "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o",
   "https://www.formula1.com/en/latest/article/a-couple-of-good-findings-hamilton-reflects-on-ferraris-wet-practice-running-in-las-vegas.4lQStkjoi1h32oQJng6ZMm",
+  "https://www.formula1.com/en/latest/article/a-great-reward-for-him-f1-rivals-applaud-hadjars-maiden-pole-position-in-abu-dhabi.ccK1Wciu5vL49ySMmoZu0",
   "https://www.formula1.com/en/latest/article/a-very-poor-qualifying-leclerc-and-hamilton-lament-ferraris-performance-in-las-vegas.5NIhyjb93o9jPrK39GLuRe",
   "https://www.formula1.com/en/latest/article/abu-dhabi-grand-prix-race-betting-guide-and-what-the-markets-expect-to-happen.5cVqfn5u9fwY0XfTKhOkAR",
   "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-abu-dhabi-paddock-talking.36GggklnmQf0MbGE3T8d0D",
@@ -38999,6 +39817,7 @@
   "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc",
   "https://www.formula1.com/en/latest/article/hamilton-frustrated-by-really-harsh-las-vegas-penalty-as-hes-quizzed-on-leclerc-clash.5ASq9S5FeEJNdNi6Igej0Z",
   "https://www.formula1.com/en/latest/article/hamilton-identifies-main-focus-ahead-of-las-vegas-as-ferrari-eye-big-changes-for-2027.7nMnDgPqgxIf8GVZxywkzR",
+  "https://www.formula1.com/en/latest/article/he-was-on-fire-verstappen-praises-hadjar-after-maiden-pole-position-ahead-of-abu-dhabi-grand-prix.2f9uYYg4ZtvvrFJuRzo7hu",
   "https://www.formula1.com/en/latest/article/hes-from-a-different-planet-mekies-praises-verstappen-after-las-vegas-gp-victory.TXH10rYL99f2dIZqnVbCq",
   "https://www.formula1.com/en/latest/article/hes-not-like-any-sportsman-ive-interacted-with-jack-whitehall-on-why-antonelli-surprised-him-in-first-meeting.2AZ1Cm2uN2NeNKwiQknWZY",
   "https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna",
@@ -39018,10 +39837,12 @@
   "https://www.formula1.com/en/latest/article/i-want-to-fight-for-the-victory-russell-confident-in-his-las-vegas-chances-as-he-opens-up-on-call-not-to-take-new-turbo.7umaum2qrpemrxRVZhHfEN",
   "https://www.formula1.com/en/latest/article/im-looking-forward-to-the-future-bearman-reflects-on-new-haas-deal-and-hopes-of-dream-ferrari-drive.2HEQCXu8ItvVTJrmYBR5H1",
   "https://www.formula1.com/en/latest/article/im-part-of-a-family-mercedes-first-female-junior-fluxa-cross-on-her-f1-academy-debut-and-silver-arrows-support.4u3ANQLRWs1389wP4d2fKj",
+  "https://www.formula1.com/en/latest/article/im-really-happy-with-the-turnaround-antonelli-praises-mercedes-after-securing-front-row-start-in-abu-dhabi-qualifying.4Bu7oohEdnIKeUEOF1yXeC",
   "https://www.formula1.com/en/latest/article/inside-the-f1-drivers-dinner-that-became-a-season-ending-tradition-from-lewis-hamiltons-idea-to-george-russell-being-pranked.2r4TH6PIj8CC7I1ykWY2Rk",
   "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de",
   "https://www.formula1.com/en/latest/article/it-felt-like-the-time-was-right-for-something-new-piastri-opens-up-on-decision-to-split-with-management-team.4v3F2IJjTzAoRC9OIkyLgG",
   "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm",
+  "https://www.formula1.com/en/latest/article/it-just-couldnt-go-any-quicker-ferrari-drivers-offer-contrasting-abu-dhabi-qualifying-views.27s1fECsk0lRhScMDrp1Zj",
   "https://www.formula1.com/en/latest/article/it-looks-like-a-very-difficult-weekend-leclerc-searching-for-answers-after-tricky-friday-in-qatar.34CxxcaWerPPLl84sU9cZq",
   "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB",
   "https://www.formula1.com/en/latest/article/it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT",
@@ -39036,6 +39857,8 @@
   "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
   "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-las-vegas-grand-prix.3fjavheTbHD8fjZI0i7BWd",
   "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-qatar-grand-prix.1bXINUYO8R8X3K7DjINr1A",
+  "https://www.formula1.com/en/latest/article/its-very-frustrating-bortoleto-reacts-to-qualifying-issue-amid-audis-battle-with-haas-in-abu-dhabi.2LmPjIsk3kWuWYEd4x3IjN",
+  "https://www.formula1.com/en/latest/article/just-not-quick-enough-norris-and-piastri-rue-mclarens-qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU",
   "https://www.formula1.com/en/latest/article/komatsu-insists-there-is-no-doubt-over-bearmans-2027-haas-seat-after-britons-frustrations.1lCOdGv5mDv2FcqDshxnYB",
   "https://www.formula1.com/en/latest/article/las-vegas-grand-prix-race-betting-guide-and-what-the-markets-expect-to-happen.5sEja0aYqYkyfdSZ9sTibF",
   "https://www.formula1.com/en/latest/article/las-vegas-lowdown-all-the-key-moments-as-verstappen-wins-remarkable-race-and-ferraris-drivers-collide-again.62D9SeuQXSboAspMm7N0pN",
@@ -39090,6 +39913,7 @@
   "https://www.formula1.com/en/latest/article/save-the-date-f1-unlocked-season-finale-watch-party.22ZXTQut4A8OosqH0ldCTM",
   "https://www.formula1.com/en/latest/article/slater-to-drive-for-audi-in-abu-dhabi-post-season-test.vpzPMVWHL9FedzM0uZF9m",
   "https://www.formula1.com/en/latest/article/so-far-below-my-level-verstappen-responds-to-russell-comments-in-las-vegas-as-rivalry-reignites.4li166pkqaJAmwAXx5CZnr",
+  "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
   "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-las-vegas-gp.4k41CN1CbogRoqk1kkOb9C",
   "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
   "https://www.formula1.com/en/latest/article/tag-heuer-retain-megan-bruce-for-2027-f1-academy-season.53BtKd6JXbzETbZzpG96Ho",
@@ -39112,6 +39936,7 @@
   "https://www.formula1.com/en/latest/article/the-state-of-play-in-f2-as-title-deciding-abu-dhabi-weekend-awaits.1E5WTqCbAguTwOMaiGrFAU",
   "https://www.formula1.com/en/latest/article/there-is-something-not-working-leclerc-explains-the-problem-that-impacted-his-qatar-qualifying.3pRfCOwi1D8Incz1sqMlWB",
   "https://www.formula1.com/en/latest/article/theres-no-excuses-for-that-bearman-frustrated-by-delay-in-confirming-haas-future.3B6g2yqgJgf3g8UNtsYU5L",
+  "https://www.formula1.com/en/latest/article/theres-no-way-we-could-have-predicted-this-russell-hails-mercedes-for-abu-dhabi-turnaround-after-p3-in-qualifying.2PxwBIyLvRQ1NhaH9rAsdh",
   "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U",
   "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV",
   "https://www.formula1.com/en/latest/article/this-is-another-level-alonso-opens-up-on-daunting-dakar-rally-challenge-as-he-prepares-for-return.6bm7UWyTcLVjB2T1gVLRPL",
@@ -39141,6 +39966,7 @@
   "https://www.formula1.com/en/latest/article/what-is-the-weather-forecast-for-the-2026-las-vegas-grand-prix.1ki78WcweOZ8vq2zQ1HOJX",
   "https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-abu-dhabi-2026.3EdrjRE3VUBzfMz7XoLzsR",
   "https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-qatar-2026.4NjrvUy3Zc6X6YN4i896S6",
+  "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX",
   "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-las-vegas-2026.3nVBux5Arj5K1MNogvg9j9",
   "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-qatar-2026.4edXRsCozPVWBb7op3mc7S",
   "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-las-vegas-2026.2UjFcltnN1WABnZawPqeyP",
@@ -39149,6 +39975,7 @@
   "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7",
   "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-las-vegas-grand-prix-and-how-can-i-watch-it.5klYngWOQMjROxZ3nEp5Pr",
   "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-qatar-grand-prix-and-how-can-i-watch-it.XirX9Qy8hRZnH3O1Qhcch",
+  "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-abu-dhabi-grand-prix.2vxmhQHVPoK8Y86OCqux4D",
   "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-las-vegas-grand-prix.3k1glJW46dgLm2gZkIsSYo",
   "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE",
   "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7",
@@ -39446,6 +40273,9 @@
   "https://www.gpfans.com/en/f1-news/1093790/lewis-hamilton-f1-ferrari-fred-vasseur-reality-check/",
   "https://www.gpfans.com/en/f1-news/1093797/fia-lance-stroll-punishment-f1-abu-dhabi-grand-prix-2026/",
   "https://www.gpfans.com/en/f1-news/1093799/f1-news-today-lewis-hamilton-ferrari-reality-check-kendall-jenner-dating-rumours/",
+  "https://www.gpfans.com/en/f1-news/1093811/f1-teams-2026-development-rate-season/",
+  "https://www.gpfans.com/en/f1-news/1093833/max-verstappen-unhappy-red-bull-qualifying-radio-complaints-isack-hadjar-pole/",
+  "https://www.gpfans.com/en/f1-news/1093837/lewis-hamilton-pole-laps-abu-dhabi-grand-prix-not-good-enough/",
   "https://www.motorsport.com/dakar/news/fernando-alonso-returns-to-dakar-why-his-first-rally-raid-experience-was-a-shock-to-the-system/10875881/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/dakar/news/fernando-alonso-to-return-to-dakar-rally-with-aston-martin-in-2027/10874907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-more-extreme-than-pirelli-expected/10878479/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -39475,6 +40305,7 @@
   "https://www.motorsport.com/f1/news/charles-leclerc-explains-qatar-spin-after-painfully-slow-day-for-ferrari/10878445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-ferrari-must-find-fix-to-unacceptable-feud-after-lewis-hamilton-clash/10876782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-frustrated-after-qualifying-exposes-huge-ferrari-deficit-in-vegas/10876297/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-on-journalist-ban-i-was-surprised-by-the-choice-of-words/10875509/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-urges-to-find-solution-after-several-clashes-with-lewis-hamilton/10877951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -39544,6 +40375,7 @@
   "https://www.motorsport.com/f1/news/fred-vasseur-refuses-to-shield-leclerc-over-hamilton-collision-the-decision-of-the-fia-was-quite-cl/10877483/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fred-vasseur-warns-mercedes-george-russell-wont-accept-to-stay-behind-kimi-antonelli/10880463/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/future-imperfect-whats-behind-the-abortive-2030-f1-rules-announcement/10875283/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/george-russell-bet-kimi-antonelli-1-million-he-couldnt-dunk-in-qatar-then-immediately-regretted-it/10878724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/george-russell-bottom-of-the-cycle-after-incredibly-bruising-f1-2026/10880183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/george-russell-credits-toto-wolffs-loyalty-for-mercedes-f1-title-return-nobody-was-hired-or-fired/10873975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -39642,6 +40474,7 @@
   "https://www.motorsport.com/f1/news/lewis-hamilton-claims-ferrari-is-up-to-40-bhp-down-as-frederic-vasseur-reveals-2027-rethink/10879354/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-confirms-positive-talks-with-charles-leclerc-after-las-vegas-clash/10878021/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-criticises-ex-f1-drivers-for-talking-smack-and-young-stars/10874726/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-ferraris-top-speed-deficit-was-brutal-at-f1-las-vegas-gp/10876908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-charles-leclerc/10880093/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-insists-there-are-no-trust-problems-at-ferrari/10875582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -39652,6 +40485,7 @@
   "https://www.motorsport.com/f1/news/lewis-hamilton-opens-up-on-f1-feeling-isolating-and-lonely-after-seeing-his-own-las-vegas-grandstand/10875545/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-opens-up-on-toll-of-f1-season-jokes-i-dont-know-how-im-still-doing-this/10879191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-plans-gta-vi-session-after-vegas-fp2-im-like-a-big-kid/10875895/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-responds-to-nico-rosberg-360000-mercedes-bill-claim/10880069/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-crazy-steering-wheel-issue-that-cost-him-up-to-eight-seconds-in-qatar-gp/10879272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-floor-damage-cost-him-in-f1-las-vegas-qualifying/10876261/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -39665,6 +40499,7 @@
   "https://www.motorsport.com/f1/news/liam-lawson-retained-by-racing-bulls-for-2027-alongside-arvid-lindblad/10874061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/like-a-fidget-spinner-george-russell-reveals-staggering-lap-2-damage-after-saying-qatar-gp-sums-up-/10879413/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lisa-becomes-first-artist-to-design-f1-clothing-collection/10875419/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-and-kelly-piquet-announce-second-child-together-ahead-of-f1-abu-dhabi-gp/10880048/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-calls-george-russells-2026-f1-season-a-complete-disaster-after-vegas-clash/10876885/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-confirms-final-f1-race-with-gianpiero-lambiase-but-our-friendship-will-remain/10880104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -39697,6 +40532,7 @@
   "https://www.motorsport.com/f1/news/max-verstappens-snarky-revenge-on-george-russell-hes-so-far-below-my-level/10876804/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mclaren-flags-the-crucial-early-stop-trap-inside-qatars-raised-27-lap-tire-rule/10877828/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mclaren-pushes-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878970/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mclaren-to-upgrade-mcl40-car-at-its-bogey-f1-track-las-vegas/10874307/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mercedes-and-audi-unveil-adidas-collections-for-f1-las-vegas-grand-prix/10874493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -39776,6 +40612,7 @@
   "https://www.motorsport.com/f1/news/two-years-later-george-russell-softens-stance-on-max-verstappens-infamous-2024-in-the-wall-threat/10878305/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/unacceptable-george-russell-questions-lack-of-vsc-as-debris-leads-to-qatar-f1-heartbreak/10879161/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/unaired-radio-reveals-red-bull-told-max-verstappen-to-consider-giving-antonelli-the-lead-before-las/10877450/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/valtteri-bottas-retains-cadillac-f1-seat-for-2027-ahead-of-colton-herta/10875159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/verstappen-admits-he-would-rather-stay-at-home-ahead-of-qatar-and-abu-dhabi-despite-f1-safety-guara/10877645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/verstappen-outlines-his-ideal-2030-f1-formula-lighter-cars-simpler-engines-and-push-to-pass-over-en/10878035/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -39818,6 +40655,7 @@
   "https://www.planetf1.com/alpine/franco-colapinto-alpine-upgrades",
   "https://www.planetf1.com/f1-data/ferrari-las-vegas-telemetry-double-q2-exit",
   "https://www.planetf1.com/f1-data/ferrari-true-pace-qatar-gp-misleading-result",
+  "https://www.planetf1.com/f1-data/isack-hadjar-max-verstappen-red-bull-data-f1-2026-abu-dhabi-grand-prix",
   "https://www.planetf1.com/f1-data/kimi-antonelli-las-vegas-pole-telemetry-analysis",
   "https://www.planetf1.com/f1-data/max-verstappen-deployment-f1-2026-las-vegas-grand-prix",
   "https://www.planetf1.com/f1-data/mclaren-las-vegas-gp-2026-fp2-findings",
@@ -39870,6 +40708,7 @@
   "https://www.planetf1.com/news/carlos-sainz-fia-rethink-f1-penalty-rules-hamilton",
   "https://www.planetf1.com/news/carlos-sainz-franco-colapinto-race-qatar-grand-prix",
   "https://www.planetf1.com/news/carlos-sainz-williams-deficit-f1-2026",
+  "https://www.planetf1.com/news/charles-leclerc-ferrari-abu-dhabi-grand-prix-2026-qualifying-reaction",
   "https://www.planetf1.com/news/charles-leclerc-ferrari-las-vegas-prospects-revealed",
   "https://www.planetf1.com/news/charles-leclerc-ferrari-number-one-contract-clause",
   "https://www.planetf1.com/news/charles-leclerc-ferrari-to-haas-guenther-steiner",
@@ -39966,6 +40805,7 @@
   "https://www.planetf1.com/news/fia-las-vegas-grand-prix-2026-active-aero",
   "https://www.planetf1.com/news/fia-las-vegas-grand-prix-2026-investigation-double",
   "https://www.planetf1.com/news/fia-las-vegas-grand-prix-2026-penalty",
+  "https://www.planetf1.com/news/fia-lewis-hamilton-hypocrite",
   "https://www.planetf1.com/news/fia-lewis-hamilton-las-vegas-grand-prix-2026-penalty-retire",
   "https://www.planetf1.com/news/fia-lewis-hamilton-qatar-grand-prix-2026-investigation-double",
   "https://www.planetf1.com/news/fia-major-age-limits-rule-change-to-be-proposed",
@@ -40011,6 +40851,7 @@
   "https://www.planetf1.com/news/haas-oliver-bearman-contract-delay-frustration-response",
   "https://www.planetf1.com/news/haas-oliver-bearman-eaten-alive-warning",
   "https://www.planetf1.com/news/haas-rear-wing-abu-dhabi-grand-prix-2026-upgrade",
+  "https://www.planetf1.com/news/helmut-marko-lewis-hamilton-red-bull-old-guy",
   "https://www.planetf1.com/news/honda-lance-stroll-battery-issue-expected-brazilian-gp",
   "https://www.planetf1.com/news/imola-reveals-future-f1-return-plan",
   "https://www.planetf1.com/news/isack-hadjar-abu-dhabi-grand-prix-2026-fp1",
@@ -40041,6 +40882,7 @@
   "https://www.planetf1.com/news/lance-stroll-honda-power-deficit-las-vegas-warning",
   "https://www.planetf1.com/news/lance-stroll-injury-aston-martin-fitness-update",
   "https://www.planetf1.com/news/lance-stroll-lower-back-injury-qatar-grand-prix-practice",
+  "https://www.planetf1.com/news/lando-norris-abu-dhabi-gp-2026-qualifying-mclaren",
   "https://www.planetf1.com/news/lando-norris-andrea-stella-las-vegas-qualifying",
   "https://www.planetf1.com/news/lando-norris-celebration-champagne-change",
   "https://www.planetf1.com/news/lando-norris-details-mclaren-las-vegas-issue",
@@ -40086,6 +40928,7 @@
   "https://www.planetf1.com/news/lewis-hamilton-las-vegas-gp-penalty-charles-leclerc",
   "https://www.planetf1.com/news/lewis-hamilton-leadership-questioned-max-verstappen-ferrari-solution",
   "https://www.planetf1.com/news/lewis-hamilton-max-verstappen-attitude-comparison-george-russell",
+  "https://www.planetf1.com/news/lewis-hamilton-pole-laps-ferrari-2026-abu-dhabi-grand-prix-qualifying",
   "https://www.planetf1.com/news/lewis-hamilton-qatar-grand-prix-2026-reaction-changes",
   "https://www.planetf1.com/news/lewis-hamilton-reveals-charles-leclerc-ferrari-differences-plan",
   "https://www.planetf1.com/news/lewis-hamilton-rues-ferrari-qatar-qualifying",
@@ -40128,6 +40971,7 @@
   "https://www.planetf1.com/news/max-verstappen-race-engineer-gianpiero-lambiase-red-bull-farewell",
   "https://www.planetf1.com/news/max-verstappen-red-bull-balance-issue-las-vegas-gp",
   "https://www.planetf1.com/news/max-verstappen-red-bull-damage-isack-hadjar-qatar-grand-prix",
+  "https://www.planetf1.com/news/max-verstappen-red-bull-issues-abu-dhabi-pole",
   "https://www.planetf1.com/news/max-verstappen-red-bull-jonathan-wheatley-jon-caller",
   "https://www.planetf1.com/news/max-verstappen-reveals-red-bull-issues-insight",
   "https://www.planetf1.com/news/max-verstappen-rivals-strike-back-mental-games-lewis-hamilton",
@@ -40148,6 +40992,7 @@
   "https://www.planetf1.com/news/mercedes-george-russell-role-kimi-antonelli-f1-success",
   "https://www.planetf1.com/news/mercedes-george-russell-talks-max-verstappen-spat",
   "https://www.planetf1.com/news/mercedes-macarena-wing-upgrade-antonelli-russell-upgrades",
+  "https://www.planetf1.com/news/mercedes-qatar-pace-tarmac-kimi-antonelli",
   "https://www.planetf1.com/news/mercedes-reveals-brazilian-gp-investigation-findings",
   "https://www.planetf1.com/news/mercedes-reveals-george-russell-qatar-gp-damage",
   "https://www.planetf1.com/news/mercedes-reveals-w17-upgrades-consequences",
@@ -40373,8 +41218,11 @@
   "https://www.racefans.net/2026/12/03/verstappen-says-theres-always-a-place-for-antonelli-in-his-nurburgring-24-hours-team/",
   "https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/",
   "https://www.racefans.net/2026/12/04/we-have-two-drivers-fighting-to-win-its-less-the-case-at-red-bull-vasseur/",
+  "https://www.racefans.net/2026/12/05/antonelli-was-distracted-by-russells-error-at-turn-five-on-final-flying-lap/",
+  "https://www.racefans.net/2026/12/05/mclarens-towing-tactics-didnt-pay-off-says-piastri-after-qualifying-disappointment/",
   "https://www.racefans.net/2026/12/05/on-this-day-2021-saudi-arabian-grand-prix/",
   "https://www.racefans.net/2026/12/05/theyre-little-traumatised-kids-wolffs-take-on-why-f1-drivers-find-it-hard-to-put-the-team-first/",
+  "https://www.racefans.net/2026/12/05/verstappen-feels-limited-by-cars-balance-after-qualifying-behind-hadjar-again/",
   "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
   "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
   "https://www.skysports.com/f1/live-blog/12433/13613211/f1-las-vegas-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-in-the-usa",
@@ -40457,6 +41305,7 @@
   "https://www.skysports.com/f1/news/12433/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
   "https://www.skysports.com/f1/news/12433/13619454/f1-drivers-dinner-kimi-antonelli-vows-to-pick-up-2026-meal-tab-as-max-verstappen-jokingly-demands-whole-menu-is-ordered",
   "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
+  "https://www.skysports.com/f1/news/12433/13620182/abu-dhabi-gp-will-isack-hadjar-convert-pole-position-into-maiden-formula-1-victory-at-yas-marina-circuit",
   "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
   "https://www.skysports.com/football/news/12433/13611406/the-fast-and-the-curious-an-f1-podcast-with-greg-james-betty-glover-and-christian-hewgill",
   "https://www.the-race.com/business/50-year-old-structure-led-williams-to-f1-cost-cap-breach/",
@@ -40493,6 +41342,8 @@
   "https://www.the-race.com/formula-1/everything-we-learned-on-day-one-of-f1s-2026-qatar-grand-prix/",
   "https://www.the-race.com/formula-1/ex-red-bull-hire-cadillac-stole-from-alpine-finally-joins/",
   "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-friday-practice-winners-losers/",
+  "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-qualifying-winners-losers/",
+  "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-starting-grid/",
   "https://www.the-race.com/formula-1/f1-2026-las-vegas-gp-at-least-five-drivers-carrying-grid-penalties/",
   "https://www.the-race.com/formula-1/f1-2026-las-vegas-gp-starting-grid-after-five-penalties/",
   "https://www.the-race.com/formula-1/f1-2026-las-vegas-gp-wet-practice-everything-we-learned/",
@@ -40562,8 +41413,10 @@
   "https://www.the-race.com/formula-1/russell-wont-accept-being-screwed-over-by-verstappen/",
   "https://www.the-race.com/formula-1/stefano-domenicali-on-why-f1-is-going-back-to-v8s/",
   "https://www.the-race.com/formula-1/the-cadillac-weakness-still-frustrating-perez/",
+  "https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap/",
   "https://www.the-race.com/formula-1/the-repeat-weakness-bigger-than-antonellis-mercedes-gripe/",
   "https://www.the-race.com/formula-1/this-is-not-f1-verstappen-criticises-las-vegas-overtaking-frenzy/",
+  "https://www.the-race.com/formula-1/three-factors-behind-f1-abu-dhabi-pecking-order-shake-up/",
   "https://www.the-race.com/formula-1/tsolov-gets-twin-f1-2027-reserve-role-to-prepare-him-for-race-seat/",
   "https://www.the-race.com/formula-1/unusual-reason-f1-engine-freeze-could-return/",
   "https://www.the-race.com/formula-1/vegas-gives-camara-chance-to-put-messy-debut-behind-him/",

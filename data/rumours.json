@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:10:26Z",
+ "updated": "2026-12-05T19:54:44Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -108,7 +108,7 @@
     "Hankook"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-28T08:00:03Z",
    "last_seen": "2026-11-30T12:57:00Z",
    "sources": [
@@ -481,38 +481,6 @@
      "detail": "First seen: GPFans (2026-11-24)",
      "reason": "No known rumour covers Bearman's contract or future; the closest, the Ferrari 2027 line-up deadlock, is a different claim about seats and the favourite's mood.",
      "card": "Ollie Bearman's future unclear as contract delay continues"
-    }
-   ]
-  },
-  {
-   "id": "r8cc65c6c",
-   "claim": "Aston Martin could reportedly announce the return of a former F1 driver in an upcoming driver announcement.",
-   "people": [
-    "Aston Martin"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-21T12:57:00Z",
-   "last_seen": "2026-11-21T12:57:00Z",
-   "sources": [
-    {
-     "title": "Aston Martin 'set to announce F1 driver return'",
-     "source": "GPFans",
-     "date": "2026-11-21T12:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093148/f1-aston-martin-esteban-ocon-signed-abu-dhabi-test/"
-    }
-   ],
-   "cards": [
-    "c439176ac"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-30T19:02:28Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-11-21)",
-     "reason": "No known rumour covers an Aston Martin driver announcement or a return of an F1 star to that team.",
-     "card": "Aston Martin reportedly set to announce F1 driver return"
     }
    ]
   },
@@ -1076,6 +1044,44 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "r8cc65c6c",
+   "claim": "Aston Martin could reportedly announce the return of a former F1 driver in an upcoming driver announcement.",
+   "people": [
+    "Aston Martin"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-21T12:57:00Z",
+   "last_seen": "2026-11-21T12:57:00Z",
+   "sources": [
+    {
+     "title": "Aston Martin 'set to announce F1 driver return'",
+     "source": "GPFans",
+     "date": "2026-11-21T12:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093148/f1-aston-martin-esteban-ocon-signed-abu-dhabi-test/"
+    }
+   ],
+   "cards": [
+    "c439176ac"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-30T19:02:28Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-21)",
+     "reason": "No known rumour covers an Aston Martin driver announcement or a return of an F1 star to that team.",
+     "card": "Aston Martin reportedly set to announce F1 driver return"
+    },
+    {
+     "time": "2026-12-05T19:54:44Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -1645,7 +1651,6 @@
   "c0a13a578": "1|Reported",
   "cd25c59c2": "3|Reported",
   "c03ec9289": "1|Reported",
-  "cce033974": "1|Confirmed",
   "c336f1e34": "1|Reported",
   "c05ef0db0": "1|Reported",
   "caf7c433e": "1|Reported",
@@ -2342,6 +2347,25 @@
   "ce6979627": "2|Reported",
   "c8a904005": "3|Reported",
   "cb90ab36d": "1|Reported",
-  "ce601280e": "1|Reported"
+  "ce601280e": "1|Reported",
+  "ca1e1dc3a": "1|Reported",
+  "cf60cd1bc": "3|Reported",
+  "c05e871c6": "5|Reported",
+  "ccf2b39d0": "3|Reported",
+  "ce6a80761": "4|Reported",
+  "c018955eb": "1|Confirmed",
+  "cfc5fe726": "1|Reported",
+  "c56183183": "3|Reported",
+  "c74c98d6c": "2|Reported",
+  "c1d8753cf": "2|Reported",
+  "c4fd890d9": "1|Reported",
+  "c1025386c": "1|Reported",
+  "c4547c1c2": "1|Reported",
+  "cfdc6f250": "1|Reported",
+  "c0b7054d5": "2|Confirmed",
+  "cd5da2d2f": "2|Reported",
+  "c10062131": "1|Reported",
+  "cff5bbe67": "1|Reported",
+  "c95bd493b": "1|Reported"
  }
 }
