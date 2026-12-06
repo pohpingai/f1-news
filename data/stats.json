@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-05T20:49:10+00:00",
+ "updated_at": "2026-12-06T20:50:19+00:00",
  "source": "Jolpica F1 API (api.jolpi.ca), Ergast-compatible",
  "note": "Standings points include sprint races. 'races' lists Grand Prix results only (no sprints, no qualifying), so adding up race points can be less than the standings.",
  "season": "2026",
  "after_round": 23,
- "last_race": "Qatar Grand Prix",
+ "last_race": "Abu Dhabi Grand Prix",
  "driver_standings": [
   {
    "position": 1,
@@ -13,7 +13,7 @@
    "code": "ANT",
    "number": "12",
    "team": "Mercedes",
-   "points": 427.0,
+   "points": 442.0,
    "wins": 10
   },
   {
@@ -23,8 +23,8 @@
    "code": "VER",
    "number": "3",
    "team": "Red Bull",
-   "points": 316.0,
-   "wins": 4
+   "points": 341.0,
+   "wins": 5
   },
   {
    "position": 3,
@@ -33,28 +33,28 @@
    "code": "RUS",
    "number": "63",
    "team": "Mercedes",
-   "points": 282.0,
+   "points": 292.0,
    "wins": 3
   },
   {
    "position": 4,
-   "driver": "Lewis Hamilton",
-   "driver_id": "hamilton",
-   "code": "HAM",
-   "number": "44",
-   "team": "Ferrari",
-   "points": 275.0,
-   "wins": 1
-  },
-  {
-   "position": 5,
    "driver": "Lando Norris",
    "driver_id": "norris",
    "code": "NOR",
    "number": "1",
    "team": "McLaren",
-   "points": 274.0,
+   "points": 286.0,
    "wins": 3
+  },
+  {
+   "position": 5,
+   "driver": "Lewis Hamilton",
+   "driver_id": "hamilton",
+   "code": "HAM",
+   "number": "44",
+   "team": "Ferrari",
+   "points": 283.0,
+   "wins": 1
   },
   {
    "position": 6,
@@ -63,7 +63,7 @@
    "code": "LEC",
    "number": "16",
    "team": "Ferrari",
-   "points": 256.0,
+   "points": 262.0,
    "wins": 1
   },
   {
@@ -73,7 +73,7 @@
    "code": "PIA",
    "number": "81",
    "team": "McLaren",
-   "points": 182.0,
+   "points": 200.0,
    "wins": 0
   },
   {
@@ -83,7 +83,7 @@
    "code": "HAD",
    "number": "6",
    "team": "Red Bull",
-   "points": 126.0,
+   "points": 130.0,
    "wins": 0
   },
   {
@@ -103,7 +103,7 @@
    "code": "GAS",
    "number": "10",
    "team": "Alpine F1 Team",
-   "points": 52.0,
+   "points": 54.0,
    "wins": 0
   },
   {
@@ -133,7 +133,7 @@
    "code": "BEA",
    "number": "87",
    "team": "Haas F1 Team",
-   "points": 23.0,
+   "points": 24.0,
    "wins": 0
   },
   {
@@ -262,29 +262,29 @@
    "position": 1,
    "team": "Mercedes",
    "team_id": "mercedes",
-   "points": 709.0,
+   "points": 734.0,
    "wins": 13
   },
   {
    "position": 2,
    "team": "Ferrari",
    "team_id": "ferrari",
-   "points": 531.0,
+   "points": 545.0,
    "wins": 2
   },
   {
    "position": 3,
-   "team": "Red Bull",
-   "team_id": "red_bull",
-   "points": 456.0,
-   "wins": 4
+   "team": "McLaren",
+   "team_id": "mclaren",
+   "points": 486.0,
+   "wins": 3
   },
   {
    "position": 4,
-   "team": "McLaren",
-   "team_id": "mclaren",
-   "points": 456.0,
-   "wins": 3
+   "team": "Red Bull",
+   "team_id": "red_bull",
+   "points": 485.0,
+   "wins": 5
   },
   {
    "position": 5,
@@ -297,14 +297,14 @@
    "position": 6,
    "team": "Alpine F1 Team",
    "team_id": "alpine",
-   "points": 87.0,
+   "points": 89.0,
    "wins": 0
   },
   {
    "position": 7,
    "team": "Haas F1 Team",
    "team_id": "haas",
-   "points": 31.0,
+   "points": 32.0,
    "wins": 0
   },
   {
@@ -7308,6 +7308,323 @@
      "time": null,
      "points": 0.0,
      "fastest_lap_rank": "21"
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "race": "Abu Dhabi Grand Prix",
+   "date": "2026-12-06",
+   "circuit": "Yas Marina Circuit",
+   "country": "UAE",
+   "results": [
+    {
+     "position": 1,
+     "position_text": "1",
+     "driver": "Max Verstappen",
+     "driver_id": "max_verstappen",
+     "code": "VER",
+     "team": "Red Bull",
+     "grid": 4,
+     "laps": 58,
+     "status": "Finished",
+     "time": "1:27:36.635",
+     "points": 25.0,
+     "fastest_lap_rank": "1"
+    },
+    {
+     "position": 2,
+     "position_text": "2",
+     "driver": "Oscar Piastri",
+     "driver_id": "piastri",
+     "code": "PIA",
+     "team": "McLaren",
+     "grid": 5,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+1.672",
+     "points": 18.0,
+     "fastest_lap_rank": "6"
+    },
+    {
+     "position": 3,
+     "position_text": "3",
+     "driver": "Andrea Kimi Antonelli",
+     "driver_id": "antonelli",
+     "code": "ANT",
+     "team": "Mercedes",
+     "grid": 2,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+2.315",
+     "points": 15.0,
+     "fastest_lap_rank": "8"
+    },
+    {
+     "position": 4,
+     "position_text": "4",
+     "driver": "Lando Norris",
+     "driver_id": "norris",
+     "code": "NOR",
+     "team": "McLaren",
+     "grid": 7,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+8.790",
+     "points": 12.0,
+     "fastest_lap_rank": "4"
+    },
+    {
+     "position": 5,
+     "position_text": "5",
+     "driver": "George Russell",
+     "driver_id": "russell",
+     "code": "RUS",
+     "team": "Mercedes",
+     "grid": 3,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+9.533",
+     "points": 10.0,
+     "fastest_lap_rank": "3"
+    },
+    {
+     "position": 6,
+     "position_text": "6",
+     "driver": "Lewis Hamilton",
+     "driver_id": "hamilton",
+     "code": "HAM",
+     "team": "Ferrari",
+     "grid": 6,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+15.802",
+     "points": 8.0,
+     "fastest_lap_rank": "2"
+    },
+    {
+     "position": 7,
+     "position_text": "7",
+     "driver": "Charles Leclerc",
+     "driver_id": "leclerc",
+     "code": "LEC",
+     "team": "Ferrari",
+     "grid": 8,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+17.050",
+     "points": 6.0,
+     "fastest_lap_rank": "5"
+    },
+    {
+     "position": 8,
+     "position_text": "8",
+     "driver": "Isack Hadjar",
+     "driver_id": "hadjar",
+     "code": "HAD",
+     "team": "Red Bull",
+     "grid": 1,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+23.772",
+     "points": 4.0,
+     "fastest_lap_rank": "7"
+    },
+    {
+     "position": 9,
+     "position_text": "9",
+     "driver": "Pierre Gasly",
+     "driver_id": "gasly",
+     "code": "GAS",
+     "team": "Alpine F1 Team",
+     "grid": 11,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+1:14.443",
+     "points": 2.0,
+     "fastest_lap_rank": "19"
+    },
+    {
+     "position": 10,
+     "position_text": "10",
+     "driver": "Oliver Bearman",
+     "driver_id": "bearman",
+     "code": "BEA",
+     "team": "Haas F1 Team",
+     "grid": 14,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+1:23.174",
+     "points": 1.0,
+     "fastest_lap_rank": "13"
+    },
+    {
+     "position": 11,
+     "position_text": "11",
+     "driver": "Franco Colapinto",
+     "driver_id": "colapinto",
+     "code": "COL",
+     "team": "Alpine F1 Team",
+     "grid": 13,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+1:25.366",
+     "points": 0.0,
+     "fastest_lap_rank": "10"
+    },
+    {
+     "position": 12,
+     "position_text": "12",
+     "driver": "Nico Hülkenberg",
+     "driver_id": "hulkenberg",
+     "code": "HUL",
+     "team": "Audi",
+     "grid": 12,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+1:26.310",
+     "points": 0.0,
+     "fastest_lap_rank": "12"
+    },
+    {
+     "position": 13,
+     "position_text": "13",
+     "driver": "Liam Lawson",
+     "driver_id": "lawson",
+     "code": "LAW",
+     "team": "RB F1 Team",
+     "grid": 10,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+1:26.852",
+     "points": 0.0,
+     "fastest_lap_rank": "17"
+    },
+    {
+     "position": 14,
+     "position_text": "14",
+     "driver": "Carlos Sainz",
+     "driver_id": "sainz",
+     "code": "SAI",
+     "team": "Williams",
+     "grid": 15,
+     "laps": 57,
+     "status": "Lapped",
+     "time": "+25.512",
+     "points": 0.0,
+     "fastest_lap_rank": "15"
+    },
+    {
+     "position": 15,
+     "position_text": "15",
+     "driver": "Rafael Camara",
+     "driver_id": "rafael_camara",
+     "code": "CAM",
+     "team": "Haas F1 Team",
+     "grid": 18,
+     "laps": 57,
+     "status": "Lapped",
+     "time": "+27.573",
+     "points": 0.0,
+     "fastest_lap_rank": "11"
+    },
+    {
+     "position": 16,
+     "position_text": "16",
+     "driver": "Fernando Alonso",
+     "driver_id": "alonso",
+     "code": "ALO",
+     "team": "Aston Martin",
+     "grid": 19,
+     "laps": 57,
+     "status": "Lapped",
+     "time": "+28.556",
+     "points": 0.0,
+     "fastest_lap_rank": "14"
+    },
+    {
+     "position": 17,
+     "position_text": "17",
+     "driver": "Alexander Albon",
+     "driver_id": "albon",
+     "code": "ALB",
+     "team": "Williams",
+     "grid": 17,
+     "laps": 57,
+     "status": "Lapped",
+     "time": "+29.295",
+     "points": 0.0,
+     "fastest_lap_rank": "9"
+    },
+    {
+     "position": 18,
+     "position_text": "18",
+     "driver": "Lance Stroll",
+     "driver_id": "stroll",
+     "code": "STR",
+     "team": "Aston Martin",
+     "grid": 20,
+     "laps": 57,
+     "status": "Lapped",
+     "time": "+47.508",
+     "points": 0.0,
+     "fastest_lap_rank": "16"
+    },
+    {
+     "position": 19,
+     "position_text": "19",
+     "driver": "Sergio Pérez",
+     "driver_id": "perez",
+     "code": "PER",
+     "team": "Cadillac F1 Team",
+     "grid": 22,
+     "laps": 56,
+     "status": "Lapped",
+     "time": "+11.733",
+     "points": 0.0,
+     "fastest_lap_rank": "20"
+    },
+    {
+     "position": 20,
+     "position_text": "R",
+     "driver": "Gabriel Bortoleto",
+     "driver_id": "bortoleto",
+     "code": "BOR",
+     "team": "Audi",
+     "grid": 16,
+     "laps": 36,
+     "status": "Retired",
+     "time": null,
+     "points": 0.0,
+     "fastest_lap_rank": "18"
+    },
+    {
+     "position": 21,
+     "position_text": "R",
+     "driver": "Valtteri Bottas",
+     "driver_id": "bottas",
+     "code": "BOT",
+     "team": "Cadillac F1 Team",
+     "grid": 21,
+     "laps": 23,
+     "status": "Retired",
+     "time": null,
+     "points": 0.0,
+     "fastest_lap_rank": "21"
+    },
+    {
+     "position": 22,
+     "position_text": "R",
+     "driver": "Arvid Lindblad",
+     "driver_id": "arvid_lindblad",
+     "code": "LIN",
+     "team": "RB F1 Team",
+     "grid": 9,
+     "laps": 0,
+     "status": "Retired",
+     "time": null,
+     "points": 0.0,
+     "fastest_lap_rank": null
     }
    ]
   }
