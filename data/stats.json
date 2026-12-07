@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T20:50:19+00:00",
+ "updated_at": "2026-12-07T08:48:20+00:00",
  "source": "Jolpica F1 API (api.jolpi.ca), Ergast-compatible",
  "note": "Standings points include sprint races. 'races' lists Grand Prix results only (no sprints, no qualifying), so adding up race points can be less than the standings.",
  "season": "2026",
@@ -33,7 +33,7 @@
    "code": "RUS",
    "number": "63",
    "team": "Mercedes",
-   "points": 292.0,
+   "points": 294.0,
    "wins": 3
   },
   {
@@ -43,7 +43,7 @@
    "code": "NOR",
    "number": "1",
    "team": "McLaren",
-   "points": 286.0,
+   "points": 284.0,
    "wins": 3
   },
   {
@@ -262,7 +262,7 @@
    "position": 1,
    "team": "Mercedes",
    "team_id": "mercedes",
-   "points": 734.0,
+   "points": 736.0,
    "wins": 13
   },
   {
@@ -274,17 +274,17 @@
   },
   {
    "position": 3,
-   "team": "McLaren",
-   "team_id": "mclaren",
-   "points": 486.0,
-   "wins": 3
-  },
-  {
-   "position": 4,
    "team": "Red Bull",
    "team_id": "red_bull",
    "points": 485.0,
    "wins": 5
+  },
+  {
+   "position": 4,
+   "team": "McLaren",
+   "team_id": "mclaren",
+   "points": 484.0,
+   "wins": 3
   },
   {
    "position": 5,
@@ -7363,20 +7363,6 @@
     {
      "position": 4,
      "position_text": "4",
-     "driver": "Lando Norris",
-     "driver_id": "norris",
-     "code": "NOR",
-     "team": "McLaren",
-     "grid": 7,
-     "laps": 58,
-     "status": "Finished",
-     "time": "+8.790",
-     "points": 12.0,
-     "fastest_lap_rank": "4"
-    },
-    {
-     "position": 5,
-     "position_text": "5",
      "driver": "George Russell",
      "driver_id": "russell",
      "code": "RUS",
@@ -7385,8 +7371,22 @@
      "laps": 58,
      "status": "Finished",
      "time": "+9.533",
-     "points": 10.0,
+     "points": 12.0,
      "fastest_lap_rank": "3"
+    },
+    {
+     "position": 5,
+     "position_text": "5",
+     "driver": "Lando Norris",
+     "driver_id": "norris",
+     "code": "NOR",
+     "team": "McLaren",
+     "grid": 7,
+     "laps": 58,
+     "status": "Finished",
+     "time": "+13.790",
+     "points": 10.0,
+     "fastest_lap_rank": "4"
     },
     {
      "position": 6,
@@ -7930,17 +7930,7 @@
    "seconds": 83.956
   }
  ],
- "next_race": {
-  "season": "2026",
-  "round": 23,
-  "race": "Abu Dhabi Grand Prix",
-  "date": "2026-12-06",
-  "qualifying_date": "2026-12-05",
-  "circuit_id": "yas_marina",
-  "circuit": "Yas Marina Circuit",
-  "locality": "Abu Dhabi",
-  "country": "UAE"
- },
+ "next_race": null,
  "game_poles": {
   "vegas": {
    "season": "2026",
