@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:15:44Z",
+ "updated": "2026-12-08T12:50:18Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -449,39 +449,6 @@
      "detail": "First seen: PlanetF1 (2026-11-24)",
      "reason": "The known rumour about an F2 Qatar debut concerns Ugo Ugochukwu, not Freddie Slater, so this is a different claim.",
      "card": "Freddie Slater set for imminent F2 debut in Qatar"
-    }
-   ]
-  },
-  {
-   "id": "rf4fa9f80",
-   "claim": "Ollie Bearman's future at Ferrari is reportedly unclear while his contract remains delayed.",
-   "people": [
-    "Ollie Bearman",
-    "Ferrari"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-24T07:14:00Z",
-   "last_seen": "2026-11-24T07:14:00Z",
-   "sources": [
-    {
-     "title": "F1 star's contract delay exposes major problem at Ferrari",
-     "source": "GPFans",
-     "date": "2026-11-24T07:14:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093296/f1-star-ollie-bearman-contract-delay-exposes-major-problem-ferrari/"
-    }
-   ],
-   "cards": [
-    "cb6e5c6f0"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-24T12:02:04Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-11-24)",
-     "reason": "No known rumour covers Bearman's contract or future; the closest, the Ferrari 2027 line-up deadlock, is a different claim about seats and the favourite's mood.",
-     "card": "Ollie Bearman's future unclear as contract delay continues"
     }
    ]
   },
@@ -1214,6 +1181,45 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "rf4fa9f80",
+   "claim": "Ollie Bearman's future at Ferrari is reportedly unclear while his contract remains delayed.",
+   "people": [
+    "Ollie Bearman",
+    "Ferrari"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-24T07:14:00Z",
+   "last_seen": "2026-11-24T07:14:00Z",
+   "sources": [
+    {
+     "title": "F1 star's contract delay exposes major problem at Ferrari",
+     "source": "GPFans",
+     "date": "2026-11-24T07:14:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093296/f1-star-ollie-bearman-contract-delay-exposes-major-problem-ferrari/"
+    }
+   ],
+   "cards": [
+    "cb6e5c6f0"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-24T12:02:04Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-24)",
+     "reason": "No known rumour covers Bearman's contract or future; the closest, the Ferrari 2027 line-up deadlock, is a different claim about seats and the favourite's mood.",
+     "card": "Ollie Bearman's future unclear as contract delay continues"
+    },
+    {
+     "time": "2026-12-08T12:50:18Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2542,7 +2548,7 @@
   "c725992c6": "1|Reported",
   "c0420c5cd": "1|Reported",
   "c7c127ef8": "3|Reported",
-  "c97106361": "5|Reported",
+  "c97106361": "6|Reported",
   "c8e1b21d5": "1|Reported",
   "c232ac5d5": "5|Confirmed",
   "ce78a2cdc": "10|Confirmed",
@@ -2601,14 +2607,14 @@
   "c6f9c4436": "1|Confirmed",
   "cd06e885b": "1|Reported",
   "c7550981e": "4|Reported",
-  "c73ca4f43": "2|Reported",
+  "c73ca4f43": "3|Reported",
   "cb190c117": "1|Reported",
   "c3e05deb4": "1|Reported",
   "cd10e686c": "6|Reported",
   "c7449252c": "1|Reported",
   "ce3d8473a": "1|Reported",
   "ccd61b72c": "2|Reported",
-  "cf369f5cb": "2|Reported",
+  "cf369f5cb": "3|Reported",
   "c158d2cce": "2|Reported",
   "c310beb61": "1|Reported",
   "c31e3d6b2": "1|Reported",
@@ -2624,13 +2630,30 @@
   "cfb853445": "1|Reported",
   "cf223d267": "2|Reported",
   "c81d2a150": "1|Reported",
-  "c48fbc3df": "2|Reported",
+  "c48fbc3df": "3|Reported",
   "c3d3e4f07": "1|Reported",
   "c950f1ec7": "1|Reported",
   "cab4c5ae7": "1|Reported",
   "c0e89582d": "1|Reported",
   "cb5e34373": "1|Reported",
   "c953e6b41": "1|Reported",
-  "c41b83b2e": "1|Reported"
+  "c41b83b2e": "1|Reported",
+  "c470b214f": "2|Reported",
+  "c96bf8952": "2|Confirmed",
+  "c60756332": "1|Reported",
+  "c46761e87": "1|Reported",
+  "c191e0c5f": "2|Reported",
+  "cc0b2a10f": "1|Reported",
+  "c666ae0f0": "1|Confirmed",
+  "c870e83a1": "2|Reported",
+  "c6ff6e0ec": "2|Confirmed",
+  "c4948d1a1": "5|Confirmed",
+  "c04c6023c": "1|Reported",
+  "c8d00bd3c": "3|Confirmed",
+  "cc80aa24b": "1|Reported",
+  "c920940b8": "1|Reported",
+  "ca51be5b9": "1|Reported",
+  "c056e16ce": "1|Reported",
+  "c3d59d0cd": "2|Confirmed"
  }
 }
