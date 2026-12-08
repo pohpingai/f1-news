@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:02:27Z",
+ "updated": "2026-12-08T01:15:44Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -66,39 +66,6 @@
      "detail": "First seen: GPFans (2026-12-04)",
      "reason": "The card reports struggles with Honda's engine partnership with Aston Martin, which is not covered by any known rumour about Aston Martin, Krack, Ocon or other listed topics.",
      "card": "Honda's bad news for Aston Martin's 2027 engine"
-    }
-   ]
-  },
-  {
-   "id": "ra54e439a",
-   "claim": "Aston Martin team chief Mike Krack could reportedly leave the team ahead of the 2027 season, with a replacement reportedly lined up.",
-   "people": [
-    "Mike Krack",
-    "Aston Martin"
-   ],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-12-03T20:44:00Z",
-   "last_seen": "2026-12-03T20:44:00Z",
-   "sources": [
-    {
-     "title": "Aston Martin F1 team chief set to 'leave' as blockbuster replacement lined up",
-     "source": "GPFans",
-     "date": "2026-12-03T20:44:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093742/aston-martin-f1-team-chief-set-to-leave-mike-krack-jonathan-wheatley-lined-up/"
-    }
-   ],
-   "cards": [
-    "cbaceea44"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-04T07:07:01Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-03)",
-     "reason": "No known rumour covers Krack leaving Aston Martin; the known Aston Martin rumour concerns a former driver's return, which is a different claim.",
-     "card": "Aston Martin's Mike Krack set to leave ahead of 2027"
     }
    ]
   },
@@ -515,6 +482,175 @@
      "detail": "First seen: GPFans (2026-11-24)",
      "reason": "No known rumour covers Bearman's contract or future; the closest, the Ferrari 2027 line-up deadlock, is a different claim about seats and the favourite's mood.",
      "card": "Ollie Bearman's future unclear as contract delay continues"
+    }
+   ]
+  },
+  {
+   "id": "ra54e439a",
+   "claim": "Aston Martin team chief Mike Krack could reportedly leave the team ahead of the 2027 season, with a replacement reportedly lined up.",
+   "people": [
+    "Mike Krack",
+    "Aston Martin"
+   ],
+   "status": "Confirmed",
+   "trend": "rising",
+   "first_seen": "2026-12-03T20:44:00Z",
+   "last_seen": "2026-12-08T01:11:54Z",
+   "sources": [
+    {
+     "title": "Aston Martin F1 team chief set to 'leave' as blockbuster replacement lined up",
+     "source": "GPFans",
+     "date": "2026-12-03T20:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093742/aston-martin-f1-team-chief-set-to-leave-mike-krack-jonathan-wheatley-lined-up/"
+    },
+    {
+     "title": "Mike Krack leaves Aston Martin after five seasons as major team changes loom",
+     "source": "PlanetF1",
+     "date": "2026-12-07T11:30:37Z",
+     "link": "https://www.planetf1.com/news/mike-krack-aston-martin-exit-formula-1-sabbatical"
+    },
+    {
+     "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
+     "source": "Autosport",
+     "date": "2026-12-07T11:31:18Z",
+     "link": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+     "title": "Mike Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
+     "source": "Motorsport.com",
+     "date": "2026-12-07T11:31:35Z",
+     "link": "https://www.motorsport.com/f1/news/mike-krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881237/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Krack leaves Aston Martin, Wheatley expected to join",
+     "source": "The Race",
+     "date": "2026-12-07T11:34:44Z",
+     "link": "https://www.the-race.com/formula-1/krack-leaves-aston-martin-wheatley-expected-to-join/"
+    },
+    {
+     "title": "Aston Martin chief leaves F1 team after disastrous 2026 season",
+     "source": "Crash.net",
+     "date": "2026-12-07T11:44:35Z",
+     "link": "https://www.crash.net/f1/news/1112240/1/aston-martin-chief-leaves-f1-team-after-disastrous-2026-season"
+    },
+    {
+     "title": "Social Media: Aston Martin’s chief trackside officer Krack leaves team | Brief",
+     "source": "RaceFans",
+     "date": "2026-12-07T11:49:50Z",
+     "link": "https://www.racefans.net/2026/12/07/social-media-aston-martins-chief-trackside-officer-krack-leaves-team/"
+    },
+    {
+     "title": "Ex-team principal Krack to leave Aston Martin",
+     "source": "BBC Sport",
+     "date": "2026-12-07T11:54:05Z",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "Aston Martin chief's exit confirmed as new team principal set to be announced 'this week'",
+     "source": "GPFans",
+     "date": "2026-12-07T12:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093921/aston-martin-chief-exit-mike-krack-new-team-principal-jonathan-wheatley-incoming/"
+    },
+    {
+     "title": "Why Krack has stepped away after five years at Aston Martin",
+     "source": "Formula1.com",
+     "date": "2026-12-08T01:11:54Z",
+     "link": "https://www.formula1.com/en/latest/article/analysis-why-krack-has-chosen-to-step-away-after-five-years-at-aston-martin.6Jt6u9YjNxelAIpxi0aUIp"
+    },
+    {
+     "title": "Krack confirms departure from Aston Martin ahead of 2027",
+     "source": "Formula1.com",
+     "date": "2026-12-08T01:11:54Z",
+     "link": "https://www.formula1.com/en/latest/article/krack-confirms-departure-from-aston-martin-ahead-of-2027.5rqSfD73TUARjk6nlUFepT"
+    }
+   ],
+   "cards": [
+    "cbaceea44",
+    "c402f2fd8"
+   ],
+   "proof": {
+    "status": "Confirmed",
+    "card": "Mike Krack leaves Aston Martin after five seasons",
+    "evidence": "Mike Krack is leaving Aston Martin.",
+    "reason": "The official Aston Martin confirmation confirms the rumoured departure of Mike Krack ahead of 2027. The replacement part of the rumour (a successor lined up) is not yet officially confirmed; the card only says Jonathan Wheatley is expected to join.",
+    "time": "2026-12-08T01:15:44Z",
+    "links": [
+     {
+      "title": "Mike Krack leaves Aston Martin after five seasons as major team changes loom",
+      "source": "PlanetF1",
+      "date": "2026-12-07T11:30:37Z",
+      "link": "https://www.planetf1.com/news/mike-krack-aston-martin-exit-formula-1-sabbatical"
+     },
+     {
+      "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
+      "source": "Autosport",
+      "date": "2026-12-07T11:31:18Z",
+      "link": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+     },
+     {
+      "title": "Mike Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
+      "source": "Motorsport.com",
+      "date": "2026-12-07T11:31:35Z",
+      "link": "https://www.motorsport.com/f1/news/mike-krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881237/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+     },
+     {
+      "title": "Krack leaves Aston Martin, Wheatley expected to join",
+      "source": "The Race",
+      "date": "2026-12-07T11:34:44Z",
+      "link": "https://www.the-race.com/formula-1/krack-leaves-aston-martin-wheatley-expected-to-join/"
+     },
+     {
+      "title": "Aston Martin chief leaves F1 team after disastrous 2026 season",
+      "source": "Crash.net",
+      "date": "2026-12-07T11:44:35Z",
+      "link": "https://www.crash.net/f1/news/1112240/1/aston-martin-chief-leaves-f1-team-after-disastrous-2026-season"
+     },
+     {
+      "title": "Social Media: Aston Martin’s chief trackside officer Krack leaves team | Brief",
+      "source": "RaceFans",
+      "date": "2026-12-07T11:49:50Z",
+      "link": "https://www.racefans.net/2026/12/07/social-media-aston-martins-chief-trackside-officer-krack-leaves-team/"
+     },
+     {
+      "title": "Ex-team principal Krack to leave Aston Martin",
+      "source": "BBC Sport",
+      "date": "2026-12-07T11:54:05Z",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "title": "Aston Martin chief's exit confirmed as new team principal set to be announced 'this week'",
+      "source": "GPFans",
+      "date": "2026-12-07T12:30:00Z",
+      "link": "https://www.gpfans.com/en/f1-news/1093921/aston-martin-chief-exit-mike-krack-new-team-principal-jonathan-wheatley-incoming/"
+     },
+     {
+      "title": "Why Krack has stepped away after five years at Aston Martin",
+      "source": "Formula1.com",
+      "date": "2026-12-08T01:11:54Z",
+      "link": "https://www.formula1.com/en/latest/article/analysis-why-krack-has-chosen-to-step-away-after-five-years-at-aston-martin.6Jt6u9YjNxelAIpxi0aUIp"
+     },
+     {
+      "title": "Krack confirms departure from Aston Martin ahead of 2027",
+      "source": "Formula1.com",
+      "date": "2026-12-08T01:11:54Z",
+      "link": "https://www.formula1.com/en/latest/article/krack-confirms-departure-from-aston-martin-ahead-of-2027.5rqSfD73TUARjk6nlUFepT"
+     }
+    ]
+   },
+   "history": [
+    {
+     "time": "2026-12-04T07:07:01Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-03)",
+     "reason": "No known rumour covers Krack leaving Aston Martin; the known Aston Martin rumour concerns a former driver's return, which is a different claim.",
+     "card": "Aston Martin's Mike Krack set to leave ahead of 2027"
+    },
+    {
+     "time": "2026-12-08T01:15:44Z",
+     "event": "confirmed",
+     "detail": "Proof: \"Mike Krack is leaving Aston Martin.\" (PlanetF1 (2026-12-07); Autosport (2026-12-07); Motorsport.com (2026-12-07); The Race (2026-12-07); Crash.net (2026-12-07); RaceFans (2026-12-07); BBC Sport (2026-12-07); GPFans (2026-12-07); Formula1.com (2026-12-08); Formula1.com (2026-12-08))",
+     "reason": "The official Aston Martin confirmation confirms the rumoured departure of Mike Krack ahead of 2027. The replacement part of the rumour (a successor lined up) is not yet officially confirmed; the card only says Jonathan Wheatley is expected to join.",
+     "card": "Mike Krack leaves Aston Martin after five seasons"
     }
    ]
   },
@@ -1684,8 +1820,6 @@
   "c0a13a578": "1|Reported",
   "cd25c59c2": "3|Reported",
   "c03ec9289": "1|Reported",
-  "c336f1e34": "1|Reported",
-  "c05ef0db0": "1|Reported",
   "caf7c433e": "1|Reported",
   "c8fe5e384": "1|Reported",
   "c8ef7f13c": "1|Reported",
@@ -2325,7 +2459,7 @@
   "cbbc0755f": "4|Confirmed",
   "c538221bf": "3|Reported",
   "c8eeaa153": "9|Reported",
-  "c5f97a2ab": "15|Reported",
+  "c5f97a2ab": "16|Reported",
   "c9c14f8df": "1|Reported",
   "c81821e69": "1|Reported",
   "c87a96210": "4|Confirmed",
@@ -2435,7 +2569,7 @@
   "cb65304c4": "1|Reported",
   "c460d474b": "1|Confirmed",
   "c28f8f6c1": "1|Reported",
-  "c88c4ae6a": "18|Confirmed",
+  "c88c4ae6a": "24|Confirmed",
   "c282bc2e6": "1|Confirmed",
   "cdabda844": "1|Reported",
   "c8c9576f0": "1|Reported",
@@ -2463,22 +2597,40 @@
   "c098af5c0": "9|Reported",
   "c4de4206a": "13|Confirmed",
   "c83fababa": "1|Reported",
-  "c8a305b4b": "1|Reported",
+  "c8a305b4b": "2|Reported",
   "c6f9c4436": "1|Confirmed",
   "cd06e885b": "1|Reported",
-  "c7550981e": "2|Reported",
-  "c73ca4f43": "1|Reported",
+  "c7550981e": "4|Reported",
+  "c73ca4f43": "2|Reported",
   "cb190c117": "1|Reported",
   "c3e05deb4": "1|Reported",
-  "cd10e686c": "1|Reported",
+  "cd10e686c": "6|Reported",
   "c7449252c": "1|Reported",
   "ce3d8473a": "1|Reported",
-  "ccd61b72c": "1|Reported",
-  "cf369f5cb": "1|Reported",
-  "c158d2cce": "1|Reported",
+  "ccd61b72c": "2|Reported",
+  "cf369f5cb": "2|Reported",
+  "c158d2cce": "2|Reported",
   "c310beb61": "1|Reported",
   "c31e3d6b2": "1|Reported",
   "ca9dee5a4": "1|Reported",
-  "c271163f2": "1|Reported"
+  "c271163f2": "1|Reported",
+  "c402f2fd8": "10|Confirmed",
+  "c3d7d06cf": "4|Confirmed",
+  "cbaabdd66": "1|Confirmed",
+  "ca1eff51d": "1|Reported",
+  "c064ebaec": "1|Reported",
+  "cd323154a": "1|Reported",
+  "ca531bd99": "2|Reported",
+  "cfb853445": "1|Reported",
+  "cf223d267": "2|Reported",
+  "c81d2a150": "1|Reported",
+  "c48fbc3df": "2|Reported",
+  "c3d3e4f07": "1|Reported",
+  "c950f1ec7": "1|Reported",
+  "cab4c5ae7": "1|Reported",
+  "c0e89582d": "1|Reported",
+  "cb5e34373": "1|Reported",
+  "c953e6b41": "1|Reported",
+  "c41b83b2e": "1|Reported"
  }
 }
