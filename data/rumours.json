@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:34:46Z",
+ "updated": "2026-12-09T14:15:38Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -335,40 +335,6 @@
    ]
   },
   {
-   "id": "r7eec877a",
-   "claim": "Lewis Hamilton and Charles Leclerc reportedly face potential sanctions from Ferrari after their clash at the Las Vegas Grand Prix.",
-   "people": [
-    "Lewis Hamilton",
-    "Charles Leclerc",
-    "Ferrari"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-25T07:11:35Z",
-   "last_seen": "2026-11-25T07:11:35Z",
-   "sources": [
-    {
-     "title": "Lewis Hamilton and Charles Leclerc face potential Ferrari sanctions – reports",
-     "source": "PlanetF1",
-     "date": "2026-11-25T07:11:35Z",
-     "link": "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-ferrari-punishment"
-    }
-   ],
-   "cards": [
-    "c18b1d3dc"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-29T05:30:28Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-11-25)",
-     "reason": "The known rumours cover Hamilton's growing influence and Ferrari's choice of lead driver, but none mention sanctions against the two drivers, so this is a new claim.",
-     "card": "Hamilton and Leclerc face potential Ferrari sanctions, reports say"
-    }
-   ]
-  },
-  {
    "id": "ra54e439a",
    "claim": "Aston Martin team chief Mike Krack could reportedly leave the team ahead of the 2027 season, with a replacement reportedly lined up.",
    "people": [
@@ -376,7 +342,7 @@
     "Aston Martin"
    ],
    "status": "Confirmed",
-   "trend": "rising",
+   "trend": "steady",
    "first_seen": "2026-12-03T20:44:00Z",
    "last_seen": "2026-12-08T01:11:54Z",
    "sources": [
@@ -1097,6 +1063,46 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "r7eec877a",
+   "claim": "Lewis Hamilton and Charles Leclerc reportedly face potential sanctions from Ferrari after their clash at the Las Vegas Grand Prix.",
+   "people": [
+    "Lewis Hamilton",
+    "Charles Leclerc",
+    "Ferrari"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-25T07:11:35Z",
+   "last_seen": "2026-11-25T07:11:35Z",
+   "sources": [
+    {
+     "title": "Lewis Hamilton and Charles Leclerc face potential Ferrari sanctions – reports",
+     "source": "PlanetF1",
+     "date": "2026-11-25T07:11:35Z",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-ferrari-punishment"
+    }
+   ],
+   "cards": [
+    "c18b1d3dc"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-29T05:30:28Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-11-25)",
+     "reason": "The known rumours cover Hamilton's growing influence and Ferrari's choice of lead driver, but none mention sanctions against the two drivers, so this is a new claim.",
+     "card": "Hamilton and Leclerc face potential Ferrari sanctions, reports say"
+    },
+    {
+     "time": "2026-12-09T14:15:38Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },

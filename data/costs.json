@@ -495,10 +495,10 @@
   },
   "2026-12-09": {
    "AI grouping + labels": {
-    "cost": 0.030983,
-    "requests": 3,
-    "tokens_in": 84517,
-    "tokens_out": 45064
+    "cost": 0.063356,
+    "requests": 6,
+    "tokens_in": 168238,
+    "tokens_out": 93064
    },
    "Headline of the day": {
     "cost": 0.00021,
@@ -514,7 +514,7 @@
    }
   }
  },
- "total_cost": 1.955088,
- "updated": "2026-12-09T00:34:49Z",
+ "total_cost": 1.987461,
+ "updated": "2026-12-09T14:15:38Z",
  "model": "anthropic/claude-haiku-5.5"
 }
