@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T08:48:20+00:00",
+ "updated_at": "2026-12-10T23:21:29+00:00",
  "source": "Jolpica F1 API (api.jolpi.ca), Ergast-compatible",
  "note": "Standings points include sprint races. 'races' lists Grand Prix results only (no sprints, no qualifying), so adding up race points can be less than the standings.",
  "season": "2026",
@@ -7912,9 +7912,9 @@
    "driver": "George Russell",
    "code": "RUS",
    "team": "Mercedes",
-   "session": null,
-   "time": null,
-   "seconds": null
+   "session": "Q3",
+   "time": "1:21.695",
+   "seconds": 81.695
   },
   {
    "season": "2026",
