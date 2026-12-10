@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-09T14:15:38Z",
+ "updated": "2026-12-10T06:08:54Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rc5021ed9",
+   "claim": "Lance Stroll reportedly has no desire to stay at Aston Martin, according to an F1 insider.",
+   "people": [
+    "Lance Stroll",
+    "Aston Martin"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-09T18:44:00Z",
+   "last_seen": "2026-12-09T18:44:00Z",
+   "sources": [
+    {
+     "title": "Lance Stroll 'has no desire to be at Aston Martin' claims F1 insider",
+     "source": "GPFans",
+     "date": "2026-12-09T18:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094030/f1-lance-stroll-aston-martin-desire-ralf-schumacher/"
+    }
+   ],
+   "cards": [
+    "c2241e863"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-10T06:08:54Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-09)",
+     "reason": "None of the known rumours is about Stroll's future or wish to leave Aston Martin; the closest, R1, concerns Mike Krack, and R5 concerns Esteban Ocon.",
+     "card": "Insider claims Lance Stroll has no desire to stay at Aston Martin"
+    }
+   ]
+  },
   {
    "id": "r52cecec0",
    "claim": "Kim Kardashian could reportedly replace Lewis Hamilton in his Ferrari at the Abu Dhabi Grand Prix.",
@@ -44,7 +77,7 @@
     "Aston Martin"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-04T16:28:00Z",
    "last_seen": "2026-12-04T16:28:00Z",
    "sources": [
@@ -1780,8 +1813,6 @@
   "c7bc6c301": "1|Reported",
   "cb529d5b5": "3|Rumour",
   "cbc435fa3": "1|Rumour",
-  "c5c50e95a": "1|Reported",
-  "cf6e82f46": "1|Reported",
   "ced43928a": "2|Confirmed",
   "cbb70f772": "1|Reported",
   "c747d32af": "1|Reported",
@@ -1805,7 +1836,7 @@
   "c9c23c4a4": "1|Reported",
   "c38fc0958": "1|Reported",
   "c0e6edd2f": "1|Reported",
-  "c95c2ab03": "2|Reported",
+  "c95c2ab03": "1|Reported",
   "c331c62ce": "1|Reported",
   "c7518bd43": "1|Reported",
   "c5cb32f36": "1|Reported",
@@ -1840,7 +1871,6 @@
   "c0a13a578": "1|Reported",
   "cd25c59c2": "3|Reported",
   "c03ec9289": "1|Reported",
-  "c8fe5e384": "1|Reported",
   "c8ef7f13c": "1|Reported",
   "c003d9ff5": "1|Reported",
   "c762ca0e9": "1|Reported",
@@ -2588,7 +2618,7 @@
   "cb65304c4": "1|Reported",
   "c460d474b": "1|Confirmed",
   "c28f8f6c1": "1|Reported",
-  "c88c4ae6a": "35|Confirmed",
+  "c88c4ae6a": "38|Confirmed",
   "c282bc2e6": "1|Confirmed",
   "cdabda844": "1|Reported",
   "c8c9576f0": "1|Reported",
@@ -2628,7 +2658,7 @@
   "ce3d8473a": "1|Reported",
   "ccd61b72c": "2|Reported",
   "cf369f5cb": "5|Reported",
-  "c158d2cce": "7|Reported",
+  "c158d2cce": "9|Reported",
   "c310beb61": "1|Reported",
   "c31e3d6b2": "1|Reported",
   "ca9dee5a4": "1|Reported",
@@ -2639,7 +2669,7 @@
   "ca1eff51d": "1|Reported",
   "c064ebaec": "1|Reported",
   "cd323154a": "1|Reported",
-  "ca531bd99": "3|Reported",
+  "ca531bd99": "5|Reported",
   "cfb853445": "1|Reported",
   "cf223d267": "2|Reported",
   "c81d2a150": "1|Reported",
@@ -2655,14 +2685,14 @@
   "c96bf8952": "2|Confirmed",
   "c60756332": "1|Reported",
   "c46761e87": "1|Reported",
-  "c191e0c5f": "2|Reported",
+  "c191e0c5f": "3|Reported",
   "cc0b2a10f": "1|Reported",
   "c666ae0f0": "1|Confirmed",
-  "c870e83a1": "2|Reported",
+  "c870e83a1": "3|Reported",
   "c6ff6e0ec": "2|Confirmed",
   "c4948d1a1": "5|Confirmed",
   "c04c6023c": "1|Reported",
-  "c8d00bd3c": "4|Confirmed",
+  "c8d00bd3c": "5|Confirmed",
   "cc80aa24b": "1|Reported",
   "c920940b8": "1|Reported",
   "ca51be5b9": "1|Reported",
@@ -2677,6 +2707,13 @@
   "c2b95d0c6": "3|Confirmed",
   "ce0d789df": "1|Reported",
   "c636551d9": "1|Reported",
-  "c8ed46009": "2|Confirmed"
+  "c8ed46009": "2|Confirmed",
+  "c2241e863": "1|Rumour",
+  "c08e81f4f": "1|Reported",
+  "c30a3ed70": "1|Reported",
+  "c98b9e901": "1|Reported",
+  "cbfe0da46": "1|Reported",
+  "c7c20cb60": "1|Reported",
+  "cb1dab307": "1|Reported"
  }
 }
