@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-10T06:08:54Z",
+ "updated": "2026-12-11T01:07:12Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rf5783fee",
+   "claim": "McLaren reportedly has opened talks with Mercedes about a 2030 F1 engine deal.",
+   "people": [
+    "McLaren",
+    "Mercedes"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-10T08:09:41Z",
+   "last_seen": "2026-12-10T08:09:41Z",
+   "sources": [
+    {
+     "title": "The latest on F1 2030's engine silly season",
+     "source": "The Race",
+     "date": "2026-12-10T08:09:41Z",
+     "link": "https://www.the-race.com/formula-1/mclaren-is-advancing-its-2030-mercedes-f1-engine-talks/"
+    }
+   ],
+   "cards": [
+    "ce9631447"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-11T01:07:12Z",
+     "event": "created",
+     "detail": "First seen: The Race (2026-12-10)",
+     "reason": "The known 2030 rumour concerns limiting power unit suppliers, not McLaren's talks with Mercedes.",
+     "card": "McLaren opens talks with Mercedes over 2030 engine deal"
+    }
+   ]
+  },
   {
    "id": "rc5021ed9",
    "claim": "Lance Stroll reportedly has no desire to stay at Aston Martin, according to an F1 insider.",
@@ -32,6 +65,39 @@
      "detail": "First seen: GPFans (2026-12-09)",
      "reason": "None of the known rumours is about Stroll's future or wish to leave Aston Martin; the closest, R1, concerns Mike Krack, and R5 concerns Esteban Ocon.",
      "card": "Insider claims Lance Stroll has no desire to stay at Aston Martin"
+    }
+   ]
+  },
+  {
+   "id": "r49609495",
+   "claim": "Alpine could reportedly reconsider Alex Dunne's future after his Formula 2 title.",
+   "people": [
+    "Alex Dunne",
+    "Alpine"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-09T11:27:20Z",
+   "last_seen": "2026-12-09T11:27:20Z",
+   "sources": [
+    {
+     "title": "Alex Dunne’s F2 title sparks fresh Alpine interest as 2027 future remains uncertain",
+     "source": "PlanetF1",
+     "date": "2026-12-09T11:27:20Z",
+     "link": "https://www.planetf1.com/news/alex-dunne-formula-2-champion-alpine-2027-role"
+    }
+   ],
+   "cards": [
+    "ce578c4ec"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-11T01:07:12Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-09)",
+     "reason": "No known rumour involves Alpine interest in Alex Dunne.",
+     "card": "Alex Dunne's F2 title renews Alpine interest in his future"
     }
    ]
   },
@@ -99,6 +165,40 @@
      "detail": "First seen: GPFans (2026-12-04)",
      "reason": "The card reports struggles with Honda's engine partnership with Aston Martin, which is not covered by any known rumour about Aston Martin, Krack, Ocon or other listed topics.",
      "card": "Honda's bad news for Aston Martin's 2027 engine"
+    }
+   ]
+  },
+  {
+   "id": "raa2c5c5e",
+   "claim": "Lawrence Stroll reportedly is in contact with Mercedes and other power unit suppliers ahead of the 2030 engine change.",
+   "people": [
+    "Lawrence Stroll",
+    "Mercedes",
+    "Aston Martin"
+   ],
+   "status": "Active",
+   "trend": "fading",
+   "first_seen": "2026-12-04T07:55:00Z",
+   "last_seen": "2026-12-04T07:55:00Z",
+   "sources": [
+    {
+     "title": "Lawrence Stroll 'in touch' with Mercedes and other Honda rivals over F1 power unit deal",
+     "source": "GPFans",
+     "date": "2026-12-04T07:55:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093727/lawrence-stroll-contact-mercedes-honda-rivals-f1-power-unit-deal/"
+    }
+   ],
+   "cards": [
+    "c61415573"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-11T01:07:12Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-04)",
+     "reason": "No known rumour covers Stroll contacting Mercedes about engines; the known Aston Martin engine rumour concerns Honda's 2027 unit.",
+     "card": "Stroll reportedly in touch with Mercedes over F1 engine deal"
     }
    ]
   },
@@ -331,39 +431,6 @@
      "detail": "First seen: GPFans (2026-11-27)",
      "reason": "The known rumours about Leclerc concern Ferrari tensions and Ferrari's lead-driver choice, not a move to Aston Martin.",
      "card": "Leclerc linked with Aston Martin move reportedly worth €70m a year"
-    }
-   ]
-  },
-  {
-   "id": "r490dcc8f",
-   "claim": "Ferrari could reportedly have agreed a deal extending Ollie Bearman's contract beyond 2027.",
-   "people": [
-    "Ollie Bearman",
-    "Ferrari"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-26T20:45:00Z",
-   "last_seen": "2026-11-26T20:45:00Z",
-   "sources": [
-    {
-     "title": "Ferrari 'strike up Ollie Bearman deal' after F1 seat confirmed",
-     "source": "GPFans",
-     "date": "2026-11-26T20:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093407/f1-ollie-bearman-ferrari-new-deal-2028-lewis-hamilton-charles-leclerc-haas/"
-    }
-   ],
-   "cards": [
-    "ca2a23529"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-28T01:07:30Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-11-26)",
-     "reason": "The known rumour about Bearman's Ferrari future says his contract is delayed and his future unclear, whereas this card claims an agreed extension beyond 2027, which is a different claim.",
-     "card": "Ferrari reportedly agree deal extending Bearman's contract beyond 2027"
     }
    ]
   },
@@ -973,7 +1040,7 @@
     "Ferrari"
    ],
    "status": "Denied",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-11-26T19:59:00Z",
    "last_seen": "2026-12-05T06:30:00Z",
    "sources": [
@@ -1096,6 +1163,45 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "r490dcc8f",
+   "claim": "Ferrari could reportedly have agreed a deal extending Ollie Bearman's contract beyond 2027.",
+   "people": [
+    "Ollie Bearman",
+    "Ferrari"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-26T20:45:00Z",
+   "last_seen": "2026-11-26T20:45:00Z",
+   "sources": [
+    {
+     "title": "Ferrari 'strike up Ollie Bearman deal' after F1 seat confirmed",
+     "source": "GPFans",
+     "date": "2026-11-26T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093407/f1-ollie-bearman-ferrari-new-deal-2028-lewis-hamilton-charles-leclerc-haas/"
+    }
+   ],
+   "cards": [
+    "ca2a23529"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-28T01:07:30Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-26)",
+     "reason": "The known rumour about Bearman's Ferrari future says his contract is delayed and his future unclear, whereas this card claims an agreed extension beyond 2027, which is a different claim.",
+     "card": "Ferrari reportedly agree deal extending Bearman's contract beyond 2027"
+    },
+    {
+     "time": "2026-12-11T01:07:12Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -1785,7 +1891,7 @@
   "cfa961911": "2|Confirmed",
   "ca6fae114": "1|Reported",
   "cd4afaa4d": "2|Reported",
-  "c70ab1528": "2|Reported",
+  "c70ab1528": "1|Reported",
   "cfcf98b82": "1|Confirmed",
   "cf7d299a8": "1|Confirmed",
   "ced7c2287": "1|Reported",
@@ -1797,7 +1903,7 @@
   "c37161d91": "1|Reported",
   "c679d8d18": "1|Reported",
   "ccb151298": "3|Reported",
-  "c7f3a5f64": "3|Confirmed",
+  "c7f3a5f64": "2|Confirmed",
   "ccdbc9441": "1|Reported",
   "c8569341f": "1|Reported",
   "c0e1792a0": "1|Reported",
@@ -1813,8 +1919,6 @@
   "c7bc6c301": "1|Reported",
   "cb529d5b5": "3|Rumour",
   "cbc435fa3": "1|Rumour",
-  "ced43928a": "2|Confirmed",
-  "cbb70f772": "1|Reported",
   "c747d32af": "1|Reported",
   "ce6897900": "1|Reported",
   "cd6add4b0": "6|Confirmed",
@@ -1848,7 +1952,7 @@
   "c5342c81c": "4|Confirmed",
   "ccd2269f9": "3|Reported",
   "cd7b949a5": "1|Reported",
-  "cff6e454c": "2|Confirmed",
+  "cff6e454c": "1|Confirmed",
   "cf9b8daaa": "11|Confirmed",
   "cb9153814": "1|Reported",
   "c5f3e6035": "3|Reported",
@@ -2618,7 +2722,7 @@
   "cb65304c4": "1|Reported",
   "c460d474b": "1|Confirmed",
   "c28f8f6c1": "1|Reported",
-  "c88c4ae6a": "38|Confirmed",
+  "c88c4ae6a": "61|Confirmed",
   "c282bc2e6": "1|Confirmed",
   "cdabda844": "1|Reported",
   "c8c9576f0": "1|Reported",
@@ -2658,7 +2762,7 @@
   "ce3d8473a": "1|Reported",
   "ccd61b72c": "2|Reported",
   "cf369f5cb": "5|Reported",
-  "c158d2cce": "9|Reported",
+  "c158d2cce": "13|Reported",
   "c310beb61": "1|Reported",
   "c31e3d6b2": "1|Reported",
   "ca9dee5a4": "1|Reported",
@@ -2669,7 +2773,7 @@
   "ca1eff51d": "1|Reported",
   "c064ebaec": "1|Reported",
   "cd323154a": "1|Reported",
-  "ca531bd99": "5|Reported",
+  "ca531bd99": "6|Reported",
   "cfb853445": "1|Reported",
   "cf223d267": "2|Reported",
   "c81d2a150": "1|Reported",
@@ -2688,11 +2792,11 @@
   "c191e0c5f": "3|Reported",
   "cc0b2a10f": "1|Reported",
   "c666ae0f0": "1|Confirmed",
-  "c870e83a1": "3|Reported",
+  "c870e83a1": "4|Reported",
   "c6ff6e0ec": "2|Confirmed",
   "c4948d1a1": "5|Confirmed",
   "c04c6023c": "1|Reported",
-  "c8d00bd3c": "5|Confirmed",
+  "c8d00bd3c": "6|Confirmed",
   "cc80aa24b": "1|Reported",
   "c920940b8": "1|Reported",
   "ca51be5b9": "1|Reported",
@@ -2714,6 +2818,111 @@
   "c98b9e901": "1|Reported",
   "cbfe0da46": "1|Reported",
   "c7c20cb60": "1|Reported",
-  "cb1dab307": "1|Reported"
+  "cb1dab307": "2|Reported",
+  "c61415573": "1|Rumour",
+  "ce578c4ec": "1|Rumour",
+  "ce9631447": "1|Rumour",
+  "cb3dca505": "1|Reported",
+  "c0294d5cf": "1|Reported",
+  "c81324a71": "4|Reported",
+  "cf2b55f9e": "1|Confirmed",
+  "cad6e9b9a": "2|Reported",
+  "caf22f1c5": "1|Reported",
+  "c3b6b4044": "4|Reported",
+  "c1a33e2fe": "2|Reported",
+  "ca596a636": "3|Reported",
+  "c16c36569": "10|Confirmed",
+  "cba6326d7": "1|Reported",
+  "c20835f32": "1|Reported",
+  "c8aa20f81": "1|Confirmed",
+  "cfdfdd5ed": "1|Reported",
+  "c98c15a8c": "1|Reported",
+  "cf0f043d8": "4|Confirmed",
+  "c869ee769": "1|Confirmed",
+  "cfb340efb": "8|Confirmed",
+  "cc9e74378": "1|Reported",
+  "ccdd4992c": "1|Reported",
+  "c4ec04a85": "1|Reported",
+  "cc416a495": "1|Reported",
+  "ca9744d1a": "2|Confirmed",
+  "c75665c9a": "1|Confirmed",
+  "cd156a1a5": "1|Reported",
+  "ce5143f08": "3|Reported",
+  "c87a37240": "1|Reported",
+  "c49f26461": "2|Reported",
+  "c41cb5f3b": "2|Reported",
+  "caceb7aa4": "4|Reported",
+  "c87bf2d61": "3|Reported",
+  "cd2aa794d": "1|Reported",
+  "cd214d1e1": "7|Confirmed",
+  "c3890535e": "2|Reported",
+  "c9a228418": "1|Reported",
+  "ce2819afa": "1|Reported",
+  "c169c9473": "1|Reported",
+  "c2c0492eb": "1|Reported",
+  "c8ee08003": "1|Reported",
+  "c374d56b6": "1|Reported",
+  "cda9780a2": "1|Reported",
+  "c42085bb3": "1|Reported",
+  "c5e80ee7c": "1|Reported",
+  "cc7325201": "1|Reported",
+  "c03590d89": "1|Reported",
+  "c022f4093": "1|Confirmed",
+  "ca4ed44b2": "1|Confirmed",
+  "c4befafd6": "1|Confirmed",
+  "c4460210e": "1|Reported",
+  "c8c9dd67b": "1|Reported",
+  "cccc210fd": "1|Confirmed",
+  "c750a8e75": "1|Reported",
+  "c5dfd82f8": "1|Reported",
+  "c66f0eebc": "1|Reported",
+  "c9597163b": "1|Reported",
+  "ce656ca73": "1|Reported",
+  "cad495171": "1|Reported",
+  "cab7ac0c5": "1|Reported",
+  "c8157bc4f": "1|Reported",
+  "cb579ca59": "1|Reported",
+  "cffb74c14": "2|Reported",
+  "c7f2e0ade": "1|Reported",
+  "c2d84c2be": "2|Reported",
+  "c997a05c4": "2|Reported",
+  "c603788b7": "1|Reported",
+  "c385346a1": "5|Confirmed",
+  "ccf370f30": "2|Reported",
+  "cb43f63a1": "1|Reported",
+  "c1eedcad8": "1|Reported",
+  "c1b399250": "1|Reported",
+  "c9c67c9a8": "1|Reported",
+  "c7def44c7": "1|Reported",
+  "ca0a19e11": "1|Reported",
+  "c0a5c84f4": "1|Reported",
+  "c3dea6e5a": "2|Confirmed",
+  "c70e7a19e": "1|Reported",
+  "c9f8ef005": "1|Reported",
+  "c07368ed0": "8|Confirmed",
+  "c671669ce": "1|Reported",
+  "c6cca17e0": "1|Reported",
+  "c7ff2c9f5": "2|Reported",
+  "c879abb51": "2|Reported",
+  "c88f00ab7": "1|Reported",
+  "c5151a400": "1|Reported",
+  "cd012ec00": "1|Reported",
+  "c15e6c05d": "1|Reported",
+  "c344cb98c": "1|Reported",
+  "cf9cb970c": "1|Reported",
+  "c5c6272c3": "1|Reported",
+  "c5048f5df": "4|Reported",
+  "c00e7ce55": "1|Reported",
+  "c00388251": "1|Confirmed",
+  "c3f0240ab": "1|Confirmed",
+  "c0b4b859a": "1|Reported",
+  "c84af5927": "10|Confirmed",
+  "c1c837f12": "2|Confirmed",
+  "c39839c26": "1|Reported",
+  "c18d948aa": "1|Reported",
+  "c603f61bb": "1|Reported",
+  "cf3f55b52": "1|Reported",
+  "c5dc3cb2f": "1|Reported",
+  "c8fe57525": "1|Confirmed"
  }
 }
