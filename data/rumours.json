@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:07:12Z",
+ "updated": "2026-12-11T17:36:53Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -110,7 +110,7 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-06T12:50:00Z",
    "last_seen": "2026-12-06T12:50:00Z",
    "sources": [
@@ -398,39 +398,6 @@
      "detail": "First seen: Crash.net (2026-11-28)",
      "reason": "The rival manufacturers are not named, so this cannot be confirmed as the same specific claim as the known rumour about Hankook's bid.",
      "card": "Rival tyre manufacturer emerges in F1 supply contract battle"
-    }
-   ]
-  },
-  {
-   "id": "r42c77922",
-   "claim": "Charles Leclerc could reportedly be set for a move to Aston Martin, reportedly worth €70m a year.",
-   "people": [
-    "Charles Leclerc",
-    "Aston Martin"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-27T07:58:00Z",
-   "last_seen": "2026-11-27T07:58:00Z",
-   "sources": [
-    {
-     "title": "Charles Leclerc linked with shock Aston Martin move with '€70m a year on the table'",
-     "source": "GPFans",
-     "date": "2026-11-27T07:58:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093401/f1-charles-leclerc-aston-martin-ferrari-lewis-hamilton-70m-year-adrian-newey/"
-    }
-   ],
-   "cards": [
-    "c8fd45f48"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-30T19:02:28Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-11-27)",
-     "reason": "The known rumours about Leclerc concern Ferrari tensions and Ferrari's lead-driver choice, not a move to Aston Martin.",
-     "card": "Leclerc linked with Aston Martin move reportedly worth €70m a year"
     }
    ]
   },
@@ -1163,6 +1130,45 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "r42c77922",
+   "claim": "Charles Leclerc could reportedly be set for a move to Aston Martin, reportedly worth €70m a year.",
+   "people": [
+    "Charles Leclerc",
+    "Aston Martin"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-27T07:58:00Z",
+   "last_seen": "2026-11-27T07:58:00Z",
+   "sources": [
+    {
+     "title": "Charles Leclerc linked with shock Aston Martin move with '€70m a year on the table'",
+     "source": "GPFans",
+     "date": "2026-11-27T07:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093401/f1-charles-leclerc-aston-martin-ferrari-lewis-hamilton-70m-year-adrian-newey/"
+    }
+   ],
+   "cards": [
+    "c8fd45f48"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-30T19:02:28Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-27)",
+     "reason": "The known rumours about Leclerc concern Ferrari tensions and Ferrari's lead-driver choice, not a move to Aston Martin.",
+     "card": "Leclerc linked with Aston Martin move reportedly worth €70m a year"
+    },
+    {
+     "time": "2026-12-11T17:36:53Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },

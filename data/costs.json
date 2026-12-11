@@ -558,9 +558,17 @@
     "tokens_in": 44437,
     "tokens_out": 4040
    }
+  },
+  "2026-12-12": {
+   "AI grouping + labels": {
+    "cost": 0.010396,
+    "requests": 1,
+    "tokens_in": 23965,
+    "tokens_out": 16000
+   }
   }
  },
- "total_cost": 2.073989,
- "updated": "2026-12-11T01:07:31Z",
+ "total_cost": 2.084385,
+ "updated": "2026-12-11T17:36:53Z",
  "model": "anthropic/claude-haiku-5.5"
 }
