@@ -1,7 +1,111 @@
 {
- "updated": "2026-12-11T17:36:53Z",
+ "updated": "2026-12-12T09:10:47Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rd37229d5",
+   "claim": "Liberty Media reportedly restructured the MotoGP championship's race times to avoid clashes with F1 in 2027.",
+   "people": [
+    "Liberty Media"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-12T08:55:00Z",
+   "last_seen": "2026-12-12T08:55:00Z",
+   "sources": [
+    {
+     "title": "MotoGP race times changed to avoid clashing with F1 in 2027",
+     "source": "GPFans",
+     "date": "2026-12-12T08:55:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094151/f1-motogp-2027-season-clashes-calendar-changes-liberty-media/"
+    }
+   ],
+   "cards": [
+    "c9f92c97c"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-12T09:10:47Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-12)",
+     "reason": "No known rumour covers MotoGP scheduling, so this is a new claim.",
+     "card": "MotoGP race times reportedly changed to avoid F1 clashes in 2027"
+    }
+   ]
+  },
+  {
+   "id": "rfed89aee",
+   "claim": "Sky F1 pundit Matteo Bobbi is reportedly set to join Kimi Antonelli's inner circle for next season, with Mercedes also reportedly signing him.",
+   "people": [
+    "Matteo Bobbi",
+    "Kimi Antonelli",
+    "Mercedes"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-12-11T20:44:00Z",
+   "last_seen": "2026-12-12T06:01:19Z",
+   "sources": [
+    {
+     "title": "Mercedes set to sign Sky F1 pundit to join Kimi Antonelli's inner circle",
+     "source": "GPFans",
+     "date": "2026-12-11T20:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094153/mercedes-set-sign-sky-f1-pundit-matteo-bobbi-kimi-antonelli-personal-staff/"
+    },
+    {
+     "title": "Sky F1 pundit to officially join Kimi Antonelli’s inner circle for F1 2027 season",
+     "source": "PlanetF1",
+     "date": "2026-12-12T06:01:19Z",
+     "link": "https://www.planetf1.com/news/sky-f1-kimi-antonelli-matteo-bobbi"
+    }
+   ],
+   "cards": [
+    "cc948620e"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-12T09:10:47Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-11); PlanetF1 (2026-12-12)",
+     "reason": "No known rumour concerns Matteo Bobbi or a role in Antonelli's team, so this is a new claim.",
+     "card": "Sky F1 pundit Matteo Bobbi set to join Antonelli's inner circle"
+    }
+   ]
+  },
+  {
+   "id": "rf88777f1",
+   "claim": "Christian Horner could reportedly remain out of F1 for a second season.",
+   "people": [
+    "Christian Horner"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-11T19:45:00Z",
+   "last_seen": "2026-12-11T19:45:00Z",
+   "sources": [
+    {
+     "title": "Christian Horner's F1 exile takes 'remarkable' turn",
+     "source": "GPFans",
+     "date": "2026-12-11T19:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094144/christian-horner-f1-exile-remarkable-turn-2027/"
+    }
+   ],
+   "cards": [
+    "cc24c3feb"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-12T09:10:47Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-11)",
+     "reason": "The card describes a possible second season without Horner in F1, which is a different claim from the known rumour about Horner being frozen out of a Cadillac deal.",
+     "card": "Christian Horner's F1 exile takes remarkable turn"
+    }
+   ]
+  },
   {
    "id": "rf5783fee",
    "claim": "McLaren reportedly has opened talks with Mercedes about a 2030 F1 engine deal.",
@@ -1925,8 +2029,6 @@
   "c7bc6c301": "1|Reported",
   "cb529d5b5": "3|Rumour",
   "cbc435fa3": "1|Rumour",
-  "c747d32af": "1|Reported",
-  "ce6897900": "1|Reported",
   "cd6add4b0": "6|Confirmed",
   "caefcd16d": "1|Confirmed",
   "c126baa80": "1|Reported",
@@ -2728,7 +2830,7 @@
   "cb65304c4": "1|Reported",
   "c460d474b": "1|Confirmed",
   "c28f8f6c1": "1|Reported",
-  "c88c4ae6a": "61|Confirmed",
+  "c88c4ae6a": "64|Confirmed",
   "c282bc2e6": "1|Confirmed",
   "cdabda844": "1|Reported",
   "c8c9576f0": "1|Reported",
@@ -2922,13 +3024,24 @@
   "c00388251": "1|Confirmed",
   "c3f0240ab": "1|Confirmed",
   "c0b4b859a": "1|Reported",
-  "c84af5927": "10|Confirmed",
+  "c84af5927": "12|Confirmed",
   "c1c837f12": "2|Confirmed",
   "c39839c26": "1|Reported",
   "c18d948aa": "1|Reported",
   "c603f61bb": "1|Reported",
   "cf3f55b52": "1|Reported",
   "c5dc3cb2f": "1|Reported",
-  "c8fe57525": "1|Confirmed"
+  "c8fe57525": "1|Confirmed",
+  "cc24c3feb": "1|Rumour",
+  "cc948620e": "2|Rumour",
+  "c9f92c97c": "1|Rumour",
+  "cb6a95ae7": "1|Reported",
+  "cfc5c01eb": "1|Reported",
+  "c85611426": "1|Confirmed",
+  "c368f8d05": "1|Reported",
+  "c68041423": "1|Reported",
+  "c47a0fdc5": "1|Reported",
+  "c3c4ce6e6": "1|Reported",
+  "c24a59349": "1|Confirmed"
  }
 }
