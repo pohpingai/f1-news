@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-13T01:48:50Z",
+ "updated": "2026-12-13T15:30:41Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r3b65d302",
+   "claim": "Guenther Steiner has reportedly warned that George Russell could be replaced at Mercedes, with Toto Wolff named as the possible replacement.",
+   "people": [
+    "George Russell",
+    "Guenther Steiner",
+    "Toto Wolff",
+    "Mercedes"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-13T07:57:00Z",
+   "last_seen": "2026-12-13T07:57:00Z",
+   "sources": [
+    {
+     "title": "George Russell facing Mercedes exit as F1 insider claims no way back",
+     "source": "GPFans",
+     "date": "2026-12-13T07:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094183/f1-george-russell-mercedes-replaced-toto-wolff-guenther-steiner/"
+    }
+   ],
+   "cards": [
+    "c7792ff16"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-13T15:30:41Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-13)",
+     "reason": "No known rumour covers a Russell replacement at Mercedes, so this is a new claim.",
+     "card": "Steiner warns George Russell could be replaced at Mercedes"
+    }
+   ]
+  },
   {
    "id": "rdec2d8c3",
    "claim": "Oscar Piastri reportedly has been told to prepare a pathway for leaving the McLaren F1 team.",
@@ -2035,15 +2070,9 @@
  "tracked_cards": {
   "c19cd8def": "1|Rumour",
   "c07c056d7": "1|Rumour",
-  "cff84922c": "1|Reported",
-  "c8bb5bfbe": "1|Reported",
-  "c9f00295d": "4|Confirmed",
-  "cc8fcb7b1": "2|Confirmed",
-  "cf814897e": 1,
-  "c59a29706": "1|Reported",
-  "c42d627b2": "1|Reported",
-  "cae6d33f0": "2|Reported",
-  "cc8f2a0d6": "2|Reported",
+  "c9f00295d": "2|Confirmed",
+  "cae6d33f0": "1|Reported",
+  "cc8f2a0d6": "1|Reported",
   "c449999e4": "1|Reported",
   "cfc79e07f": "1|Confirmed",
   "c0671b805": "1|Reported",
@@ -3093,7 +3122,7 @@
   "c24a59349": "1|Confirmed",
   "c40dc71da": "1|Rumour",
   "cb3a667cc": "1|Reported",
-  "c1e1d893a": "2|Confirmed",
+  "c1e1d893a": "4|Confirmed",
   "c18028632": "1|Confirmed",
   "cfb9f65c1": "2|Reported",
   "c8a06ec5b": "2|Reported",
@@ -3103,7 +3132,7 @@
   "c25b44c7c": "2|Reported",
   "cb7678354": "1|Reported",
   "cf9ba7029": "1|Reported",
-  "c1b8e0bec": "4|Confirmed",
+  "c1b8e0bec": "5|Confirmed",
   "cc1b0926d": "2|Reported",
   "cf464d6ba": "1|Reported",
   "c86bd9c35": "1|Reported",
@@ -3114,6 +3143,26 @@
   "ccad11a45": "2|Reported",
   "ce5d31649": "1|Reported",
   "ce5e69105": "1|Reported",
-  "c6aab860a": "1|Reported"
+  "c6aab860a": "1|Reported",
+  "c7792ff16": "1|Rumour",
+  "c628a37e1": "2|Reported",
+  "c73435bd1": "1|Reported",
+  "cc631bf00": "1|Reported",
+  "cc4a94c47": "1|Reported",
+  "c8eac0ac4": "1|Reported",
+  "c673c881e": "1|Reported",
+  "c16ecb8b1": "1|Reported",
+  "c1bc5f628": "1|Confirmed",
+  "cb173126d": "1|Reported",
+  "cab41617c": "1|Reported",
+  "c2842b91d": "1|Reported",
+  "cbc60e91b": "1|Reported",
+  "c0f1d7b59": "1|Reported",
+  "ce517f135": "1|Reported",
+  "c3296a777": "1|Reported",
+  "c6c70f0c3": "1|Reported",
+  "cc1fbf60b": "1|Reported",
+  "c57cf9a65": "1|Reported",
+  "c4607cbb5": "1|Reported"
  }
 }
