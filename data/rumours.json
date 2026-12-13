@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-12T09:10:47Z",
+ "updated": "2026-12-13T01:48:50Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rdec2d8c3",
+   "claim": "Oscar Piastri reportedly has been told to prepare a pathway for leaving the McLaren F1 team.",
+   "people": [
+    "Oscar Piastri",
+    "McLaren"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-12T20:45:00Z",
+   "last_seen": "2026-12-12T20:45:00Z",
+   "sources": [
+    {
+     "title": "Oscar Piastri urged to quit McLaren in stunning F1 transfer warning",
+     "source": "GPFans",
+     "date": "2026-12-12T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094177/oscar-piastri-mclaren-f1-transfer-warning-guenther-steiner/"
+    }
+   ],
+   "cards": [
+    "c40dc71da"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-13T01:48:50Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-12)",
+     "reason": "No known rumour covers Piastri being urged to prepare an exit from McLaren; the known rumour about Liam Lawson possibly joining McLaren is a different claim.",
+     "card": "Piastri reportedly urged to prepare a McLaren exit"
+    }
+   ]
+  },
   {
    "id": "rd37229d5",
    "claim": "Liberty Media reportedly restructured the MotoGP championship's race times to avoid clashes with F1 in 2027.",
@@ -398,114 +431,6 @@
    ]
   },
   {
-   "id": "r00d9791b",
-   "claim": "F1 drivers could reportedly be given two laps to surrender a position after gaining an advantage off track, under a proposed one-lap rule.",
-   "people": [
-    "F1 drivers"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-28T16:39:05Z",
-   "last_seen": "2026-11-28T16:39:05Z",
-   "sources": [
-    {
-     "title": "F1 drivers face proposed new one-lap rule after stewards meeting",
-     "source": "PlanetF1",
-     "date": "2026-11-28T16:39:05Z",
-     "link": "https://www.planetf1.com/news/f1-one-lap-rule-stewards"
-    }
-   ],
-   "cards": [
-    "c8c82bbbf"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-28T18:00:31Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-11-28)",
-     "reason": "This is a new proposal about driver position-surrender rules, not covered by any known rumour.",
-     "card": "Proposed one-lap rule could give drivers two laps to surrender positions"
-    }
-   ]
-  },
-  {
-   "id": "r90fdf7e9",
-   "claim": "The FIA reportedly is exploring a return of DRS alongside a push-to-pass system for the V8 engines planned for F1.",
-   "people": [
-    "FIA"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-28T12:04:31Z",
-   "last_seen": "2026-11-28T15:56:50Z",
-   "sources": [
-    {
-     "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
-     "source": "Autosport",
-     "date": "2026-11-28T12:04:31Z",
-     "link": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-     "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
-     "source": "Motorsport.com",
-     "date": "2026-11-28T12:04:46Z",
-     "link": "https://www.motorsport.com/f1/news/fia-considering-return-of-drs-alongside-push-to-pass-for-f1-in-2030/10878475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-    },
-    {
-     "title": "Spotlight: Formula 1 could reintroduce DRS along with V8 turbo hybrids in 2030 | Brief",
-     "source": "RaceFans",
-     "date": "2026-11-28T15:56:50Z",
-     "link": "https://www.racefans.net/2026/11/28/spotlight-formula-1-could-reintroduce-drs-along-with-v8-turbo-hybrids-in-2030/"
-    }
-   ],
-   "cards": [
-    "ccd9f62ad"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-28T18:00:31Z",
-     "event": "created",
-     "detail": "First seen: Autosport (2026-11-28); Motorsport.com (2026-11-28); RaceFans (2026-11-28)",
-     "reason": "This is a DRS and push-to-pass proposal, which is not covered by any known rumour about the V8 engine rules or power unit supplier limits.",
-     "card": "FIA explores DRS return alongside push-to-pass for V8 engines"
-    }
-   ]
-  },
-  {
-   "id": "r099beff8",
-   "claim": "Pirelli could reportedly face competition from two rival tyre manufacturers for F1's next tyre supply contract, as its current deal expires at the end of 2028.",
-   "people": [
-    "Pirelli"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-28T13:40:00Z",
-   "last_seen": "2026-11-28T13:40:00Z",
-   "sources": [
-    {
-     "title": "F1 set for tyre supply battle as rival manufacturer emerges",
-     "source": "Crash.net",
-     "date": "2026-11-28T13:40:00Z",
-     "link": "https://www.crash.net/f1/news/1111208/1/f1-set-tyre-supply-battle-rival-manufacturer-emerges"
-    }
-   ],
-   "cards": [
-    "c1d54b754"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-28T18:00:31Z",
-     "event": "created",
-     "detail": "First seen: Crash.net (2026-11-28)",
-     "reason": "The rival manufacturers are not named, so this cannot be confirmed as the same specific claim as the known rumour about Hankook's bid.",
-     "card": "Rival tyre manufacturer emerges in F1 supply contract battle"
-    }
-   ]
-  },
-  {
    "id": "ra54e439a",
    "claim": "Aston Martin team chief Mike Krack could reportedly leave the team ahead of the 2027 season, with a replacement reportedly lined up.",
    "people": [
@@ -513,7 +438,7 @@
     "Aston Martin"
    ],
    "status": "Confirmed",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-03T20:44:00Z",
    "last_seen": "2026-12-08T01:11:54Z",
    "sources": [
@@ -1234,6 +1159,132 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "r00d9791b",
+   "claim": "F1 drivers could reportedly be given two laps to surrender a position after gaining an advantage off track, under a proposed one-lap rule.",
+   "people": [
+    "F1 drivers"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-28T16:39:05Z",
+   "last_seen": "2026-11-28T16:39:05Z",
+   "sources": [
+    {
+     "title": "F1 drivers face proposed new one-lap rule after stewards meeting",
+     "source": "PlanetF1",
+     "date": "2026-11-28T16:39:05Z",
+     "link": "https://www.planetf1.com/news/f1-one-lap-rule-stewards"
+    }
+   ],
+   "cards": [
+    "c8c82bbbf"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-28T18:00:31Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-11-28)",
+     "reason": "This is a new proposal about driver position-surrender rules, not covered by any known rumour.",
+     "card": "Proposed one-lap rule could give drivers two laps to surrender positions"
+    },
+    {
+     "time": "2026-12-13T01:48:50Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "id": "r90fdf7e9",
+   "claim": "The FIA reportedly is exploring a return of DRS alongside a push-to-pass system for the V8 engines planned for F1.",
+   "people": [
+    "FIA"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-28T12:04:31Z",
+   "last_seen": "2026-11-28T15:56:50Z",
+   "sources": [
+    {
+     "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
+     "source": "Autosport",
+     "date": "2026-11-28T12:04:31Z",
+     "link": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+     "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
+     "source": "Motorsport.com",
+     "date": "2026-11-28T12:04:46Z",
+     "link": "https://www.motorsport.com/f1/news/fia-considering-return-of-drs-alongside-push-to-pass-for-f1-in-2030/10878475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Spotlight: Formula 1 could reintroduce DRS along with V8 turbo hybrids in 2030 | Brief",
+     "source": "RaceFans",
+     "date": "2026-11-28T15:56:50Z",
+     "link": "https://www.racefans.net/2026/11/28/spotlight-formula-1-could-reintroduce-drs-along-with-v8-turbo-hybrids-in-2030/"
+    }
+   ],
+   "cards": [
+    "ccd9f62ad"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-28T18:00:31Z",
+     "event": "created",
+     "detail": "First seen: Autosport (2026-11-28); Motorsport.com (2026-11-28); RaceFans (2026-11-28)",
+     "reason": "This is a DRS and push-to-pass proposal, which is not covered by any known rumour about the V8 engine rules or power unit supplier limits.",
+     "card": "FIA explores DRS return alongside push-to-pass for V8 engines"
+    },
+    {
+     "time": "2026-12-13T01:48:50Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "id": "r099beff8",
+   "claim": "Pirelli could reportedly face competition from two rival tyre manufacturers for F1's next tyre supply contract, as its current deal expires at the end of 2028.",
+   "people": [
+    "Pirelli"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-28T13:40:00Z",
+   "last_seen": "2026-11-28T13:40:00Z",
+   "sources": [
+    {
+     "title": "F1 set for tyre supply battle as rival manufacturer emerges",
+     "source": "Crash.net",
+     "date": "2026-11-28T13:40:00Z",
+     "link": "https://www.crash.net/f1/news/1111208/1/f1-set-tyre-supply-battle-rival-manufacturer-emerges"
+    }
+   ],
+   "cards": [
+    "c1d54b754"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-28T18:00:31Z",
+     "event": "created",
+     "detail": "First seen: Crash.net (2026-11-28)",
+     "reason": "The rival manufacturers are not named, so this cannot be confirmed as the same specific claim as the known rumour about Hankook's bid.",
+     "card": "Rival tyre manufacturer emerges in F1 supply contract battle"
+    },
+    {
+     "time": "2026-12-13T01:48:50Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2029,9 +2080,7 @@
   "c7bc6c301": "1|Reported",
   "cb529d5b5": "3|Rumour",
   "cbc435fa3": "1|Rumour",
-  "cd6add4b0": "6|Confirmed",
-  "caefcd16d": "1|Confirmed",
-  "c126baa80": "1|Reported",
+  "cd6add4b0": "4|Confirmed",
   "c50a579b0": "1|Reported",
   "c2dd1cf17": "1|Reported",
   "c7f22b08a": "1|Reported",
@@ -2083,7 +2132,6 @@
   "c0a13a578": "1|Reported",
   "cd25c59c2": "3|Reported",
   "c03ec9289": "1|Reported",
-  "c8ef7f13c": "1|Reported",
   "c003d9ff5": "1|Reported",
   "c762ca0e9": "1|Reported",
   "ce68e50e0": "1|Reported",
@@ -2830,7 +2878,7 @@
   "cb65304c4": "1|Reported",
   "c460d474b": "1|Confirmed",
   "c28f8f6c1": "1|Reported",
-  "c88c4ae6a": "64|Confirmed",
+  "c88c4ae6a": "76|Confirmed",
   "c282bc2e6": "1|Confirmed",
   "cdabda844": "1|Reported",
   "c8c9576f0": "1|Reported",
@@ -3042,6 +3090,30 @@
   "c68041423": "1|Reported",
   "c47a0fdc5": "1|Reported",
   "c3c4ce6e6": "1|Reported",
-  "c24a59349": "1|Confirmed"
+  "c24a59349": "1|Confirmed",
+  "c40dc71da": "1|Rumour",
+  "cb3a667cc": "1|Reported",
+  "c1e1d893a": "2|Confirmed",
+  "c18028632": "1|Confirmed",
+  "cfb9f65c1": "2|Reported",
+  "c8a06ec5b": "2|Reported",
+  "cc4dfe012": "1|Reported",
+  "c194ef4c7": "1|Reported",
+  "cb7f67ec0": "1|Confirmed",
+  "c25b44c7c": "2|Reported",
+  "cb7678354": "1|Reported",
+  "cf9ba7029": "1|Reported",
+  "c1b8e0bec": "4|Confirmed",
+  "cc1b0926d": "2|Reported",
+  "cf464d6ba": "1|Reported",
+  "c86bd9c35": "1|Reported",
+  "c852bbbad": "2|Reported",
+  "c18d8386f": "1|Reported",
+  "caaebb712": "1|Reported",
+  "cfff79b64": "1|Reported",
+  "ccad11a45": "2|Reported",
+  "ce5d31649": "1|Reported",
+  "ce5e69105": "1|Reported",
+  "c6aab860a": "1|Reported"
  }
 }
