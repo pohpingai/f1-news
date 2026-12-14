@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-13T15:30:41Z",
+ "updated": "2026-12-14T06:04:14Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rb58c4d07",
+   "claim": "A Dutch insider reportedly hints that a Max Verstappen transfer revelation, apparently involving Mercedes, will be made public soon.",
+   "people": [
+    "Max Verstappen",
+    "Mercedes",
+    "Jack Plooij"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-13T18:45:00Z",
+   "last_seen": "2026-12-13T18:45:00Z",
+   "sources": [
+    {
+     "title": "Max Verstappen Mercedes transfer revelation teased by Dutch F1 insider",
+     "source": "GPFans",
+     "date": "2026-12-13T18:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094187/max-verstappen-mercedes-f1-transfer-revelation-jack-plooij/"
+    }
+   ],
+   "cards": [
+    "c103e967d"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-14T06:04:14Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-13)",
+     "reason": "No known rumour covers a Verstappen move to Mercedes, so this is a new rumour, though it is only a teaser and gives few specifics.",
+     "card": "Dutch insider hints at a Verstappen Mercedes transfer revelation"
+    }
+   ]
+  },
   {
    "id": "r3b65d302",
    "claim": "Guenther Steiner has reportedly warned that George Russell could be replaced at Mercedes, with Toto Wolff named as the possible replacement.",
@@ -111,7 +145,7 @@
     "Mercedes"
    ],
    "status": "Active",
-   "trend": "rising",
+   "trend": "steady",
    "first_seen": "2026-12-11T20:44:00Z",
    "last_seen": "2026-12-12T06:01:19Z",
    "sources": [
@@ -2073,10 +2107,6 @@
   "c9f00295d": "2|Confirmed",
   "cae6d33f0": "1|Reported",
   "cc8f2a0d6": "1|Reported",
-  "c449999e4": "1|Reported",
-  "cfc79e07f": "1|Confirmed",
-  "c0671b805": "1|Reported",
-  "c35d9b31c": "1|Reported",
   "c99973b55": "1|Reported",
   "cfa961911": "2|Confirmed",
   "ca6fae114": "1|Reported",
@@ -2096,9 +2126,6 @@
   "c7f3a5f64": "2|Confirmed",
   "ccdbc9441": "1|Reported",
   "c8569341f": "1|Reported",
-  "c0e1792a0": "1|Reported",
-  "c53de82ed": "1|Reported",
-  "c4a18d75e": "1|Reported",
   "c157af946": "1|Reported",
   "cef48b734": "1|Reported",
   "c2fac4caf": "1|Reported",
@@ -2907,7 +2934,7 @@
   "cb65304c4": "1|Reported",
   "c460d474b": "1|Confirmed",
   "c28f8f6c1": "1|Reported",
-  "c88c4ae6a": "76|Confirmed",
+  "c88c4ae6a": "77|Confirmed",
   "c282bc2e6": "1|Confirmed",
   "cdabda844": "1|Reported",
   "c8c9576f0": "1|Reported",
@@ -3132,7 +3159,7 @@
   "c25b44c7c": "2|Reported",
   "cb7678354": "1|Reported",
   "cf9ba7029": "1|Reported",
-  "c1b8e0bec": "5|Confirmed",
+  "c1b8e0bec": "6|Confirmed",
   "cc1b0926d": "2|Reported",
   "cf464d6ba": "1|Reported",
   "c86bd9c35": "1|Reported",
@@ -3163,6 +3190,15 @@
   "c6c70f0c3": "1|Reported",
   "cc1fbf60b": "1|Reported",
   "c57cf9a65": "1|Reported",
-  "c4607cbb5": "1|Reported"
+  "c4607cbb5": "1|Reported",
+  "c103e967d": "1|Rumour",
+  "c780c3872": "1|Reported",
+  "c80bca65f": "1|Reported",
+  "c5dd542e4": "1|Reported",
+  "c3b50549e": "1|Reported",
+  "cace65394": "1|Reported",
+  "cf0c77494": "8|Confirmed",
+  "ceb38870a": "1|Confirmed",
+  "cf6db8c05": "1|Reported"
  }
 }
