@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:04:14Z",
+ "updated": "2026-12-15T04:28:15Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -249,7 +249,7 @@
     "Aston Martin"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-09T18:44:00Z",
    "last_seen": "2026-12-09T18:44:00Z",
    "sources": [
@@ -282,7 +282,7 @@
     "Alpine"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-09T11:27:20Z",
    "last_seen": "2026-12-09T11:27:20Z",
    "sources": [
@@ -438,64 +438,6 @@
      "detail": "First seen: PlanetF1 (2026-12-03)",
      "reason": "No known rumour covers an Ocon move to Aston Martin, and the card reports Aston Martin being pressed on a possible Ocon signing for 2027.",
      "card": "Aston Martin pressed on possible Esteban Ocon signing for 2027"
-    }
-   ]
-  },
-  {
-   "id": "rfede93e8",
-   "claim": "Hankook reportedly is preparing a bid to become Formula 1's official tyre supplier from 2029.",
-   "people": [
-    "Hankook"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-11-28T08:00:03Z",
-   "last_seen": "2026-11-30T12:57:00Z",
-   "sources": [
-    {
-     "title": "Hankook poised to enter race for F1 tyre supply contract",
-     "source": "Autosport",
-     "date": "2026-11-28T08:00:03Z",
-     "link": "https://www.autosport.com/f1/news/hankook-poised-to-enter-race-for-f1-tyre-supply-contract/10878399/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-     "title": "Hankook tipped to enter race for F1 tyre supply contract",
-     "source": "Motorsport.com",
-     "date": "2026-11-28T08:00:03Z",
-     "link": "https://www.motorsport.com/f1/news/hankook-tipped-to-enter-race-for-f1-tyre-supply-contract/10878383/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-    },
-    {
-     "title": "Hankook's bid for F1 tyre supply - what you need to know",
-     "source": "The Race",
-     "date": "2026-11-28T08:00:44Z",
-     "link": "https://www.the-race.com/formula-1/hankook-emerges-with-serious-f1-tyre-supply-push/"
-    },
-    {
-     "title": "New manufacturer plotting first-ever F1 entry in 2029",
-     "source": "GPFans",
-     "date": "2026-11-30T12:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093501/new-manufacturer-hankook-tyres-first-f1-entry-2029-bridgestone-pirelli/"
-    }
-   ],
-   "cards": [
-    "cc23acab9",
-    "c17777143"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-28T09:49:14Z",
-     "event": "created",
-     "detail": "First seen: Autosport (2026-11-28); Motorsport.com (2026-11-28); The Race (2026-11-28)",
-     "reason": "No known rumour covers a Hankook bid for the F1 tyre supply contract, so this is a new rumour.",
-     "card": "Hankook reportedly preparing bid for F1 tyre supply contract"
-    },
-    {
-     "time": "2026-12-03T09:50:37Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-11-30)",
-     "reason": "N1 says Hankook is reportedly plotting its first F1 tyre entry in 2029, which is the same claim as R4 that Hankook is preparing a bid to become the official tyre supplier from 2029.",
-     "card": "Hankook reportedly plotting first F1 tyre entry in 2029"
     }
    ]
   },
@@ -1228,6 +1170,70 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "rfede93e8",
+   "claim": "Hankook reportedly is preparing a bid to become Formula 1's official tyre supplier from 2029.",
+   "people": [
+    "Hankook"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-28T08:00:03Z",
+   "last_seen": "2026-11-30T12:57:00Z",
+   "sources": [
+    {
+     "title": "Hankook poised to enter race for F1 tyre supply contract",
+     "source": "Autosport",
+     "date": "2026-11-28T08:00:03Z",
+     "link": "https://www.autosport.com/f1/news/hankook-poised-to-enter-race-for-f1-tyre-supply-contract/10878399/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+     "title": "Hankook tipped to enter race for F1 tyre supply contract",
+     "source": "Motorsport.com",
+     "date": "2026-11-28T08:00:03Z",
+     "link": "https://www.motorsport.com/f1/news/hankook-tipped-to-enter-race-for-f1-tyre-supply-contract/10878383/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Hankook's bid for F1 tyre supply - what you need to know",
+     "source": "The Race",
+     "date": "2026-11-28T08:00:44Z",
+     "link": "https://www.the-race.com/formula-1/hankook-emerges-with-serious-f1-tyre-supply-push/"
+    },
+    {
+     "title": "New manufacturer plotting first-ever F1 entry in 2029",
+     "source": "GPFans",
+     "date": "2026-11-30T12:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093501/new-manufacturer-hankook-tyres-first-f1-entry-2029-bridgestone-pirelli/"
+    }
+   ],
+   "cards": [
+    "cc23acab9",
+    "c17777143"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-11-28T09:49:14Z",
+     "event": "created",
+     "detail": "First seen: Autosport (2026-11-28); Motorsport.com (2026-11-28); The Race (2026-11-28)",
+     "reason": "No known rumour covers a Hankook bid for the F1 tyre supply contract, so this is a new rumour.",
+     "card": "Hankook reportedly preparing bid for F1 tyre supply contract"
+    },
+    {
+     "time": "2026-12-03T09:50:37Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-11-30)",
+     "reason": "N1 says Hankook is reportedly plotting its first F1 tyre entry in 2029, which is the same claim as R4 that Hankook is preparing a bid to become the official tyre supplier from 2029.",
+     "card": "Hankook reportedly plotting first F1 tyre entry in 2029"
+    },
+    {
+     "time": "2026-12-15T04:28:15Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2102,43 +2108,18 @@
   }
  ],
  "tracked_cards": {
-  "c19cd8def": "1|Rumour",
-  "c07c056d7": "1|Rumour",
-  "c9f00295d": "2|Confirmed",
-  "cae6d33f0": "1|Reported",
-  "cc8f2a0d6": "1|Reported",
-  "c99973b55": "1|Reported",
-  "cfa961911": "2|Confirmed",
-  "ca6fae114": "1|Reported",
-  "cd4afaa4d": "2|Reported",
-  "c70ab1528": "1|Reported",
-  "cfcf98b82": "1|Confirmed",
-  "cf7d299a8": "1|Confirmed",
-  "ced7c2287": "1|Reported",
-  "cbf0828cd": "1|Reported",
-  "cfd29317c": "1|Reported",
-  "cd832ad6f": "1|Confirmed",
-  "cd9abd5b1": "1|Confirmed",
-  "c889a2d29": "1|Reported",
-  "c37161d91": "1|Reported",
-  "c679d8d18": "1|Reported",
-  "ccb151298": "3|Reported",
-  "c7f3a5f64": "2|Confirmed",
-  "ccdbc9441": "1|Reported",
+  "c9f00295d": "1|Confirmed",
+  "cd4afaa4d": "1|Reported",
+  "ccb151298": "2|Reported",
   "c8569341f": "1|Reported",
-  "c157af946": "1|Reported",
-  "cef48b734": "1|Reported",
-  "c2fac4caf": "1|Reported",
   "ce0b8e8da": "4|Reported",
   "c61b8b67b": "1|Reported",
   "cf35d4411": "1|Reported",
   "c187b61fd": "2|Reported",
   "c7bc6c301": "1|Reported",
-  "cb529d5b5": "3|Rumour",
+  "cb529d5b5": "2|Rumour",
   "cbc435fa3": "1|Rumour",
-  "cd6add4b0": "4|Confirmed",
-  "c50a579b0": "1|Reported",
-  "c2dd1cf17": "1|Reported",
+  "cd6add4b0": "3|Confirmed",
   "c7f22b08a": "1|Reported",
   "c64052817": "1|Reported",
   "c996a5204": "1|Reported",
@@ -3199,6 +3180,7 @@
   "cace65394": "1|Reported",
   "cf0c77494": "8|Confirmed",
   "ceb38870a": "1|Confirmed",
-  "cf6db8c05": "1|Reported"
+  "cf6db8c05": "1|Reported",
+  "c068a9247": "2|Confirmed"
  }
 }
