@@ -1,7 +1,82 @@
 {
- "updated": "2026-12-16T13:10:47Z",
+ "updated": "2026-12-16T22:03:30Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rab45af9c",
+   "claim": "Ralf Schumacher reportedly claims Lewis Hamilton would accept Christian Horner joining Ferrari as team boss.",
+   "people": [
+    "Ralf Schumacher",
+    "Lewis Hamilton",
+    "Christian Horner",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-12-16T16:19:54Z",
+   "last_seen": "2026-12-16T19:58:00Z",
+   "sources": [
+    {
+     "title": "Ralf Schumacher makes wild claim about Lewis Hamilton’s preferred next Ferrari boss",
+     "source": "Crash.net",
+     "date": "2026-12-16T16:19:54Z",
+     "link": "https://www.crash.net/f1/news/1112421/1/ralf-schumacher-makes-wild-claim-about-lewis-hamiltons-preferred-next-ferrari"
+    },
+    {
+     "title": "Lewis Hamilton 'wants' Christian Horner at Ferrari according to F1 insider",
+     "source": "GPFans",
+     "date": "2026-12-16T19:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094341/f1-lewis-hamilton-christian-horner-ralf-schumacher-ferrari-replace-fred-vasseur/"
+    }
+   ],
+   "cards": [
+    "c9cc30174"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-16T22:03:30Z",
+     "event": "created",
+     "detail": "First seen: Crash.net (2026-12-16); GPFans (2026-12-16)",
+     "reason": "This is a claim about Hamilton's attitude to Horner joining Ferrari, which differs from the known rumour that Horner is among the candidates being considered for the role.",
+     "card": "Ralf Schumacher claims Hamilton would accept Horner joining Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "rdd5a4b6d",
+   "claim": "Lewis Hamilton reportedly is in contact with Christian Horner over a possible Ferrari role.",
+   "people": [
+    "Lewis Hamilton",
+    "Christian Horner",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-16T15:09:00Z",
+   "last_seen": "2026-12-16T15:09:00Z",
+   "sources": [
+    {
+     "title": "Lewis Hamilton ‘in contact’ with Christian Horner as Ferrari rumour mill in overdrive",
+     "source": "PlanetF1",
+     "date": "2026-12-16T15:09:00Z",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-christian-horner-contact-ferrari-ralf-schumacher"
+    }
+   ],
+   "cards": [
+    "c465e9501"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-16T22:03:30Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-16)",
+     "reason": "This is a claim about Hamilton's contact with Horner, which is not the same as the known rumour that Horner is a candidate for Ferrari's team principal role.",
+     "card": "Report says Hamilton is in contact with Christian Horner over Ferrari"
+    }
+   ]
+  },
   {
    "id": "rd3f1d26a",
    "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
@@ -257,7 +332,7 @@
     "Christian Horner"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-11T19:45:00Z",
    "last_seen": "2026-12-11T19:45:00Z",
    "sources": [
@@ -2196,28 +2271,15 @@
   }
  ],
  "tracked_cards": {
-  "ccb151298": "1|Reported",
-  "ce0b8e8da": "1|Reported",
-  "cb529d5b5": "1|Rumour",
-  "cf9a1601b": "1|Reported",
-  "cbf24a633": "1|Reported",
   "c417d9865": "1|Rumour",
   "c5342c81c": "4|Confirmed",
   "ccd2269f9": "2|Reported",
-  "cf9b8daaa": "2|Confirmed",
-  "c5f3e6035": "2|Reported",
-  "c5dd5bf89": "3|Reported",
-  "cb0461321": "2|Confirmed",
-  "caccdbb2c": "1|Reported",
+  "cf9b8daaa": "1|Confirmed",
+  "c5dd5bf89": "1|Reported",
   "c2e9b147f": "1|Reported",
-  "ca0e66a87": "1|Reported",
-  "c50c870cb": "2|Rumour",
-  "c371a3883": "2|Confirmed",
-  "cab54b728": "10|Confirmed",
-  "c7beb77d4": "1|Reported",
-  "c0a13a578": "1|Reported",
-  "cd25c59c2": "3|Reported",
-  "c03ec9289": "1|Reported",
+  "c50c870cb": "1|Rumour",
+  "cab54b728": "6|Confirmed",
+  "cd25c59c2": "1|Reported",
   "c003d9ff5": "1|Reported",
   "c762ca0e9": "1|Reported",
   "ce68e50e0": "1|Reported",
@@ -3279,7 +3341,7 @@
   "c7d1620ae": "1|Reported",
   "c06a95e6f": "1|Reported",
   "ccd989b7c": "1|Reported",
-  "c26adfe12": "2|Reported",
+  "c26adfe12": "3|Reported",
   "cde2bac73": "1|Reported",
   "c19d88f19": "1|Reported",
   "c77855ecb": "1|Reported",
@@ -3289,10 +3351,10 @@
   "c9e0a2f49": "1|Confirmed",
   "cbb596149": "1|Reported",
   "c6c036b82": "1|Reported",
-  "c162cad8b": "5|Confirmed",
+  "c162cad8b": "6|Confirmed",
   "c92659f57": "1|Reported",
   "c392a9159": "5|Confirmed",
-  "cd9a7e83a": "10|Confirmed",
+  "cd9a7e83a": "12|Confirmed",
   "cfec1c0d9": "1|Reported",
   "c086e6757": "1|Reported",
   "c4859733f": "1|Reported",
@@ -3311,6 +3373,22 @@
   "cc7d0d5a7": "2|Reported",
   "c98eb5359": "1|Reported",
   "ceaa1df10": "1|Reported",
-  "c2e9646e1": "1|Confirmed"
+  "c2e9646e1": "1|Confirmed",
+  "c465e9501": "1|Rumour",
+  "c9cc30174": "2|Rumour",
+  "c8469df32": "1|Reported",
+  "c1646e06c": "3|Confirmed",
+  "cef333672": "1|Reported",
+  "c23dea14b": "1|Reported",
+  "c8aa28d88": "3|Confirmed",
+  "cbf775151": "1|Reported",
+  "c839360d0": "1|Reported",
+  "c24d00d72": "3|Confirmed",
+  "cc77d5495": "4|Reported",
+  "c8dbef990": "1|Reported",
+  "cba76b40f": "1|Reported",
+  "c7e49548a": "1|Reported",
+  "c79fac5a3": "1|Reported",
+  "c70a011ea": "1|Confirmed"
  }
 }
