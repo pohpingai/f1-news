@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-16T01:55:43Z",
+ "updated": "2026-12-16T13:10:47Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rd3f1d26a",
+   "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
+   "people": [
+    "Christian Horner",
+    "Ferrari",
+    "Brundle"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-16T07:07:59Z",
+   "last_seen": "2026-12-16T07:07:59Z",
+   "sources": [
+    {
+     "title": "Brundle quizzed on Christian Horner to Ferrari prospect as rumours swirl",
+     "source": "PlanetF1",
+     "date": "2026-12-16T07:07:59Z",
+     "link": "https://www.planetf1.com/news/christian-horner-ferrari-rumours-martin-brundle"
+    }
+   ],
+   "cards": [
+    "c937f079e"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-16T13:10:47Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-16)",
+     "reason": "No known rumour covers Horner as a candidate for Ferrari's team principal role; the known Horner rumours concern his time out of F1 and the Cadillac deal.",
+     "card": "Brundle quizzed on Christian Horner as Ferrari candidate"
+    }
+   ]
+  },
   {
    "id": "r139e66f3",
    "claim": "Massimo Rivola reportedly is emerging as the leading candidate to replace Fred Vasseur as Ferrari's team principal.",
@@ -256,7 +290,7 @@
     "Alpine"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-09T11:27:20Z",
    "last_seen": "2026-12-11T12:45:00Z",
    "sources": [
@@ -2163,31 +2197,19 @@
  ],
  "tracked_cards": {
   "ccb151298": "1|Reported",
-  "ce0b8e8da": "2|Reported",
+  "ce0b8e8da": "1|Reported",
   "cb529d5b5": "1|Rumour",
   "cf9a1601b": "1|Reported",
   "cbf24a633": "1|Reported",
-  "ca01456fa": "1|Rumour",
-  "c3a6011a1": "1|Rumour",
-  "c417d9865": "2|Rumour",
+  "c417d9865": "1|Rumour",
   "c5342c81c": "4|Confirmed",
-  "ccd2269f9": "3|Reported",
-  "cd7b949a5": "1|Reported",
-  "cff6e454c": "1|Confirmed",
-  "cf9b8daaa": "11|Confirmed",
-  "cb9153814": "1|Reported",
-  "c5f3e6035": "3|Reported",
-  "cd3e5b497": "1|Reported",
-  "c7eb7529d": "1|Reported",
-  "c5dd5bf89": "4|Reported",
-  "cb0461321": "3|Confirmed",
-  "caccdbb2c": "2|Reported",
-  "c02b7492b": "1|Reported",
-  "cdaffc3e7": "1|Reported",
-  "c6c1d4ab6": "1|Confirmed",
-  "c502fd1e2": "1|Reported",
-  "cfaa896f7": "1|Confirmed",
-  "c2e9b147f": "2|Reported",
+  "ccd2269f9": "2|Reported",
+  "cf9b8daaa": "2|Confirmed",
+  "c5f3e6035": "2|Reported",
+  "c5dd5bf89": "3|Reported",
+  "cb0461321": "2|Confirmed",
+  "caccdbb2c": "1|Reported",
+  "c2e9b147f": "1|Reported",
   "ca0e66a87": "1|Reported",
   "c50c870cb": "2|Rumour",
   "c371a3883": "2|Confirmed",
@@ -3261,22 +3283,34 @@
   "cde2bac73": "1|Reported",
   "c19d88f19": "1|Reported",
   "c77855ecb": "1|Reported",
-  "cf86abfb3": "9|Confirmed",
+  "cf86abfb3": "13|Confirmed",
   "cc5e8c491": "2|Reported",
   "c79925473": "1|Reported",
   "c9e0a2f49": "1|Confirmed",
   "cbb596149": "1|Reported",
   "c6c036b82": "1|Reported",
-  "c162cad8b": "4|Confirmed",
+  "c162cad8b": "5|Confirmed",
   "c92659f57": "1|Reported",
-  "c392a9159": "2|Confirmed",
+  "c392a9159": "5|Confirmed",
   "cd9a7e83a": "10|Confirmed",
   "cfec1c0d9": "1|Reported",
   "c086e6757": "1|Reported",
   "c4859733f": "1|Reported",
   "c0fa7e947": "1|Reported",
-  "cc133d388": "1|Reported",
-  "c8dcc3d16": "1|Reported",
-  "c10fc4e38": "1|Reported"
+  "cc133d388": "2|Reported",
+  "c8dcc3d16": "2|Reported",
+  "c10fc4e38": "2|Reported",
+  "c937f079e": "1|Rumour",
+  "c503bd117": "2|Reported",
+  "c4955e6c9": "1|Reported",
+  "c8d75dfd0": "2|Reported",
+  "cb0df78c0": "3|Confirmed",
+  "c7e554dfd": "1|Reported",
+  "c1e879154": "1|Reported",
+  "c600fa882": "1|Reported",
+  "cc7d0d5a7": "2|Reported",
+  "c98eb5359": "1|Reported",
+  "ceaa1df10": "1|Reported",
+  "c2e9646e1": "1|Confirmed"
  }
 }
