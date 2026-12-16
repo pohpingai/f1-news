@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-15T04:28:15Z",
+ "updated": "2026-12-16T01:55:43Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r139e66f3",
+   "claim": "Massimo Rivola reportedly is emerging as the leading candidate to replace Fred Vasseur as Ferrari's team principal.",
+   "people": [
+    "Massimo Rivola",
+    "Ferrari",
+    "Fred Vasseur"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-12-15T12:13:27Z",
+   "last_seen": "2026-12-15T13:07:02Z",
+   "sources": [
+    {
+     "title": "Major Fred Vasseur replacement update as leading Ferrari candidate emerges",
+     "source": "PlanetF1",
+     "date": "2026-12-15T12:13:27Z",
+     "link": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement"
+    },
+    {
+     "title": "Who is Massimo Rivola? The surprise contender to replace Fred Vasseur",
+     "source": "PlanetF1",
+     "date": "2026-12-15T13:07:02Z",
+     "link": "https://www.planetf1.com/news/massimo-rivola-ferrari-f1-aprilia-minardi"
+    }
+   ],
+   "cards": [
+    "c9753ba31"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-16T01:55:43Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-15); PlanetF1 (2026-12-15)",
+     "reason": "No known rumour covers Rivola or a Ferrari team principal replacement, so this is a new claim.",
+     "card": "Massimo Rivola emerges as leading candidate for Ferrari role"
+    }
+   ]
+  },
   {
    "id": "rb58c4d07",
    "claim": "A Dutch insider reportedly hints that a Max Verstappen transfer revelation, apparently involving Mercedes, will be made public soon.",
@@ -209,6 +249,53 @@
    ]
   },
   {
+   "id": "r49609495",
+   "claim": "Alpine could reportedly reconsider Alex Dunne's future after his Formula 2 title.",
+   "people": [
+    "Alex Dunne",
+    "Alpine"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-09T11:27:20Z",
+   "last_seen": "2026-12-11T12:45:00Z",
+   "sources": [
+    {
+     "title": "Alex Dunne’s F2 title sparks fresh Alpine interest as 2027 future remains uncertain",
+     "source": "PlanetF1",
+     "date": "2026-12-09T11:27:20Z",
+     "link": "https://www.planetf1.com/news/alex-dunne-formula-2-champion-alpine-2027-role"
+    },
+    {
+     "title": "Alpine in 'discussions' over last-minute change to F1 2027 driver lineup",
+     "source": "GPFans",
+     "date": "2026-12-11T12:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094093/alpine-discussions-alex-dunne-2027-f1-driver-lineup-reserve-driver/"
+    }
+   ],
+   "cards": [
+    "ce578c4ec",
+    "c8d64b90e"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-11T01:07:12Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-09)",
+     "reason": "No known rumour involves Alpine interest in Alex Dunne.",
+     "card": "Alex Dunne's F2 title renews Alpine interest in his future"
+    },
+    {
+     "time": "2026-12-16T01:55:43Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-11)",
+     "reason": "The card describes the same Alpine interest in Alex Dunne's 2027 future that is already tracked.",
+     "card": "Alpine in discussions over possible 2027 driver change"
+    }
+   ]
+  },
+  {
    "id": "rf5783fee",
    "claim": "McLaren reportedly has opened talks with Mercedes about a 2030 F1 engine deal.",
    "people": [
@@ -216,7 +303,7 @@
     "Mercedes"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-10T08:09:41Z",
    "last_seen": "2026-12-10T08:09:41Z",
    "sources": [
@@ -271,39 +358,6 @@
      "detail": "First seen: GPFans (2026-12-09)",
      "reason": "None of the known rumours is about Stroll's future or wish to leave Aston Martin; the closest, R1, concerns Mike Krack, and R5 concerns Esteban Ocon.",
      "card": "Insider claims Lance Stroll has no desire to stay at Aston Martin"
-    }
-   ]
-  },
-  {
-   "id": "r49609495",
-   "claim": "Alpine could reportedly reconsider Alex Dunne's future after his Formula 2 title.",
-   "people": [
-    "Alex Dunne",
-    "Alpine"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-09T11:27:20Z",
-   "last_seen": "2026-12-09T11:27:20Z",
-   "sources": [
-    {
-     "title": "Alex Dunne’s F2 title sparks fresh Alpine interest as 2027 future remains uncertain",
-     "source": "PlanetF1",
-     "date": "2026-12-09T11:27:20Z",
-     "link": "https://www.planetf1.com/news/alex-dunne-formula-2-champion-alpine-2027-role"
-    }
-   ],
-   "cards": [
-    "ce578c4ec"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-11T01:07:12Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-12-09)",
-     "reason": "No known rumour involves Alpine interest in Alex Dunne.",
-     "card": "Alex Dunne's F2 title renews Alpine interest in his future"
     }
    ]
   },
@@ -2108,38 +2162,11 @@
   }
  ],
  "tracked_cards": {
-  "c9f00295d": "1|Confirmed",
-  "cd4afaa4d": "1|Reported",
-  "ccb151298": "2|Reported",
-  "c8569341f": "1|Reported",
-  "ce0b8e8da": "4|Reported",
-  "c61b8b67b": "1|Reported",
-  "cf35d4411": "1|Reported",
-  "c187b61fd": "2|Reported",
-  "c7bc6c301": "1|Reported",
-  "cb529d5b5": "2|Rumour",
-  "cbc435fa3": "1|Rumour",
-  "cd6add4b0": "3|Confirmed",
-  "c7f22b08a": "1|Reported",
-  "c64052817": "1|Reported",
-  "c996a5204": "1|Reported",
-  "c537837f9": "1|Reported",
-  "c84bd951d": "1|Rumour",
-  "c63d2b2af": "1|Reported",
-  "cd070e826": "1|Reported",
-  "cf9a1601b": "2|Reported",
-  "ce03111b5": "1|Reported",
-  "c302c3d85": "1|Reported",
-  "c2281dc96": "1|Reported",
-  "c9c23c4a4": "1|Reported",
-  "c38fc0958": "1|Reported",
-  "c0e6edd2f": "1|Reported",
-  "c95c2ab03": "1|Reported",
-  "c331c62ce": "1|Reported",
-  "c7518bd43": "1|Reported",
-  "c5cb32f36": "1|Reported",
-  "c87e83b4a": "1|Reported",
-  "cbf24a633": "2|Reported",
+  "ccb151298": "1|Reported",
+  "ce0b8e8da": "2|Reported",
+  "cb529d5b5": "1|Rumour",
+  "cf9a1601b": "1|Reported",
+  "cbf24a633": "1|Reported",
   "ca01456fa": "1|Rumour",
   "c3a6011a1": "1|Rumour",
   "c417d9865": "2|Rumour",
@@ -3180,7 +3207,76 @@
   "cace65394": "1|Reported",
   "cf0c77494": "8|Confirmed",
   "ceb38870a": "1|Confirmed",
-  "cf6db8c05": "1|Reported",
-  "c068a9247": "2|Confirmed"
+  "cf6db8c05": "2|Reported",
+  "c068a9247": "3|Confirmed",
+  "c8d64b90e": "1|Rumour",
+  "c9753ba31": "2|Rumour",
+  "cde62a222": "1|Reported",
+  "c406f98a0": "1|Reported",
+  "cf1943a68": "1|Confirmed",
+  "c53eb7792": "1|Confirmed",
+  "c91ed9464": "4|Confirmed",
+  "c7a71aaa5": "1|Reported",
+  "c083a9acb": "2|Confirmed",
+  "c053466f5": "1|Reported",
+  "c6e7b9c72": "1|Reported",
+  "cf6aeeb4c": "2|Confirmed",
+  "c7b0532b1": "1|Reported",
+  "c193c742b": "2|Reported",
+  "c9b8de91e": "1|Reported",
+  "c29006fb2": "1|Reported",
+  "c26f89e22": "1|Reported",
+  "cfce62308": "3|Confirmed",
+  "c08c4e2d4": "1|Reported",
+  "cf8281ad7": "1|Reported",
+  "c8c697109": "1|Reported",
+  "c8db6cf6c": "1|Reported",
+  "c56717679": "1|Reported",
+  "c3b86ef99": "1|Reported",
+  "c329fb6fa": "1|Confirmed",
+  "c3b419635": "1|Reported",
+  "c734673c4": "1|Reported",
+  "c8cc9d1f4": "1|Reported",
+  "cc2a6b600": "2|Reported",
+  "c88564ba4": "1|Reported",
+  "c940a12c8": "1|Reported",
+  "c4d4a9a56": "2|Reported",
+  "c67ef2253": "1|Reported",
+  "ca14be275": "2|Confirmed",
+  "c07576c85": "1|Reported",
+  "c4d4cf6d9": "1|Reported",
+  "c181c1b83": "1|Reported",
+  "cb240687e": "1|Reported",
+  "c55d68244": "1|Confirmed",
+  "c0dda8ef6": "1|Reported",
+  "ca1115f4e": "1|Reported",
+  "c88ee8387": "1|Reported",
+  "cff694e7b": "1|Reported",
+  "cb77e5547": "2|Reported",
+  "c02f8026c": "1|Reported",
+  "c7d1620ae": "1|Reported",
+  "c06a95e6f": "1|Reported",
+  "ccd989b7c": "1|Reported",
+  "c26adfe12": "2|Reported",
+  "cde2bac73": "1|Reported",
+  "c19d88f19": "1|Reported",
+  "c77855ecb": "1|Reported",
+  "cf86abfb3": "9|Confirmed",
+  "cc5e8c491": "2|Reported",
+  "c79925473": "1|Reported",
+  "c9e0a2f49": "1|Confirmed",
+  "cbb596149": "1|Reported",
+  "c6c036b82": "1|Reported",
+  "c162cad8b": "4|Confirmed",
+  "c92659f57": "1|Reported",
+  "c392a9159": "2|Confirmed",
+  "cd9a7e83a": "10|Confirmed",
+  "cfec1c0d9": "1|Reported",
+  "c086e6757": "1|Reported",
+  "c4859733f": "1|Reported",
+  "c0fa7e947": "1|Reported",
+  "cc133d388": "1|Reported",
+  "c8dcc3d16": "1|Reported",
+  "c10fc4e38": "1|Reported"
  }
 }
