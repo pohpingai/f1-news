@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:03:30Z",
+ "updated": "2026-12-17T04:34:01Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -148,6 +148,39 @@
      "detail": "First seen: PlanetF1 (2026-12-15); PlanetF1 (2026-12-15)",
      "reason": "No known rumour covers Rivola or a Ferrari team principal replacement, so this is a new claim.",
      "card": "Massimo Rivola emerges as leading candidate for Ferrari role"
+    }
+   ]
+  },
+  {
+   "id": "re0af7fb2",
+   "claim": "Italian media reportedly suggest a new name has emerged as a candidate to replace Fred Vasseur as Ferrari's team principal.",
+   "people": [
+    "Fred Vasseur",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-14T12:37:38Z",
+   "last_seen": "2026-12-14T12:37:38Z",
+   "sources": [
+    {
+     "title": "Here’s who Italian media think is getting the top job at Ferrari as new name emerges",
+     "source": "Crash.net",
+     "date": "2026-12-14T12:37:38Z",
+     "link": "https://www.crash.net/f1/news/1112380/1/heres-who-italian-media-think-getting-top-job-ferrari-new-name-emerges"
+    }
+   ],
+   "cards": [
+    "c83ba6e49"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-17T04:34:01Z",
+     "event": "created",
+     "detail": "First seen: Crash.net (2026-12-14)",
+     "reason": "The card does not name the candidate, so it cannot be matched to the known rumour about Massimo Rivola or any other named candidate.",
+     "card": "Italian media tip new name for Ferrari top job"
     }
    ]
   },
@@ -2278,10 +2311,8 @@
   "c5dd5bf89": "1|Reported",
   "c2e9b147f": "1|Reported",
   "c50c870cb": "1|Rumour",
-  "cab54b728": "6|Confirmed",
+  "cab54b728": "5|Confirmed",
   "cd25c59c2": "1|Reported",
-  "c003d9ff5": "1|Reported",
-  "c762ca0e9": "1|Reported",
   "ce68e50e0": "1|Reported",
   "c14d978fd": "1|Reported",
   "c3f75be0a": "3|Reported",
@@ -3333,7 +3364,7 @@
   "cb240687e": "1|Reported",
   "c55d68244": "1|Confirmed",
   "c0dda8ef6": "1|Reported",
-  "ca1115f4e": "1|Reported",
+  "ca1115f4e": "2|Reported",
   "c88ee8387": "1|Reported",
   "cff694e7b": "1|Reported",
   "cb77e5547": "2|Reported",
@@ -3348,11 +3379,11 @@
   "cf86abfb3": "13|Confirmed",
   "cc5e8c491": "2|Reported",
   "c79925473": "1|Reported",
-  "c9e0a2f49": "1|Confirmed",
+  "c9e0a2f49": "2|Confirmed",
   "cbb596149": "1|Reported",
   "c6c036b82": "1|Reported",
   "c162cad8b": "6|Confirmed",
-  "c92659f57": "1|Reported",
+  "c92659f57": "2|Reported",
   "c392a9159": "5|Confirmed",
   "cd9a7e83a": "12|Confirmed",
   "cfec1c0d9": "1|Reported",
@@ -3389,6 +3420,22 @@
   "cba76b40f": "1|Reported",
   "c7e49548a": "1|Reported",
   "c79fac5a3": "1|Reported",
-  "c70a011ea": "1|Confirmed"
+  "c70a011ea": "1|Confirmed",
+  "c83ba6e49": "1|Rumour",
+  "cce64ab77": "3|Confirmed",
+  "c356c4639": "2|Reported",
+  "cd97d4bfa": "1|Reported",
+  "c9bdde2bb": "9|Confirmed",
+  "c8af28c7d": "2|Reported",
+  "cb202b115": "1|Reported",
+  "cfee72c51": "1|Reported",
+  "cea631414": "1|Reported",
+  "ce9aaf2b3": "1|Reported",
+  "c8321fc10": "1|Reported",
+  "c043ea129": "1|Reported",
+  "c00b7a8d6": "1|Confirmed",
+  "c84010418": "1|Reported",
+  "c8b4f724c": "1|Reported",
+  "cd6e990c7": "1|Reported"
  }
 }
