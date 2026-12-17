@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T18:49:23Z",
+ "updated": "2026-12-17T23:20:03Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
   "date": "2026-12-18",
-  "text": "Ferrari's search for a new team principal after Fred Vasseur's resignation dominates the day, with interim boss Benedetto Vigna ruling out a big-name signing and Rivola reportedly set to meet chairman John Elkann.",
-  "written": "2026-12-17T18:49:23Z"
+  "text": "Ferrari's search for a new team principal dominates F1 news after Fred Vasseur's surprise resignation, with Vigna ruling out a big-name signing and Hamilton's involvement urged.",
+  "written": "2026-12-17T23:20:03Z"
  },
  "cards": [
   {
@@ -25,6 +25,101 @@
    "disagreement": "",
    "label": "Opinion",
    "updated": "2026-12-10T06:05:06Z"
+  },
+  {
+   "id": "ce0984b80",
+   "created": "2026-12-17T23:20:03Z",
+   "stories": [
+    {
+     "title": "McLaren F1 chief releases statement following Fred Vasseur's Ferrari exit",
+     "source": "GPFans",
+     "date": "2026-12-17T21:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
+     "snippet": "McLaren CEO Zak Brown has reacted to the surprise departure of Fred Vasseur from Ferrari, putting out a respectful tribute to his former rival on social media."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "McLaren's Zak Brown pays tribute to Vasseur after Ferrari exit",
+   "summary": "McLaren CEO Zak Brown has reacted to Fred Vasseur's surprise departure from Ferrari. He posted a respectful tribute to his former rival on social media.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-17T23:20:03Z"
+  },
+  {
+   "id": "c366ec488",
+   "created": "2026-12-17T23:20:03Z",
+   "stories": [
+    {
+     "title": "Ferrari boss confirms deadline to hire Fred Vasseur replacement",
+     "source": "GPFans",
+     "date": "2026-12-17T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/",
+     "snippet": "Ferrari have revealed the deadline for when they will announce the replacement for departed team principal Fred Vasseur."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Ferrari confirms deadline for naming Vasseur's replacement",
+   "summary": "Ferrari has revealed the deadline for announcing a replacement for team principal Fred Vasseur. Vasseur left the role after resigning.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-17T23:20:03Z"
+  },
+  {
+   "id": "c319f9b2b",
+   "created": "2026-12-17T23:20:03Z",
+   "stories": [
+    {
+     "title": "Former F1 star faces six-year jail threat in €48m luxury car scandal",
+     "source": "GPFans",
+     "date": "2026-12-17T19:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094381/f1-adrian-sutil-48m-luxury-cars-stuttgart-trial-day-one/",
+     "snippet": "Former F1 driver Adrian Sutil is on trial facing accusations in relation to dealings with luxury cars with damages reported of around €48m (£37.8m)"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Former F1 driver Adrian Sutil on trial over €48m luxury car case",
+   "summary": "Adrian Sutil is on trial over accusations linked to his dealings in luxury cars. Reported damages are around €48m (£37.8m), and he faces a possible six-year jail sentence.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-17T23:20:03Z"
+  },
+  {
+   "id": "c87d5626c",
+   "created": "2026-12-17T23:20:03Z",
+   "stories": [
+    {
+     "title": "Fred Vasseur speaks out as Ferrari CEO addresses replacement reports – round-up",
+     "source": "PlanetF1",
+     "date": "2026-12-17T19:11:17Z",
+     "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-ceo-replacement-reports",
+     "snippet": "Fred Vasseur has spoken after his Ferrari departure, as has the Scuderia's CEO."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Vasseur speaks out after Ferrari exit, as CEO addresses replacement reports",
+   "summary": "Fred Vasseur has spoken publicly after his departure from Ferrari. Ferrari's CEO has also addressed reports about who will replace him.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-17T23:20:03Z"
+  },
+  {
+   "id": "c4037e97b",
+   "created": "2026-12-17T23:20:03Z",
+   "stories": [
+    {
+     "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
+     "source": "Motorsport.com",
+     "date": "2026-12-17T19:00:04Z",
+     "link": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Fred Vasseur’s abrupt 14 December resignation did not just leave Ferrari scrambling for leadership - it raised an uncomfortable question about what sits on Maranello’s drawing boards for 2027. With…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Vasseur's exit raises questions over Ferrari's 2027 car plans",
+   "summary": "Fred Vasseur's abrupt 14 December resignation has raised questions about what Ferrari has planned for its 2027 car. The Motorsport.com piece is an analysis of what the exit could mean for the car's development.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-17T23:20:03Z"
   },
   {
    "id": "c025c1ec5",
@@ -45688,13 +45783,6 @@
    "created": "2026-11-18T00:28:39Z",
    "stories": [
     {
-     "title": "Social Media: FIA president indicates agreement reached on next power unit formula | Brief",
-     "source": "RaceFans",
-     "date": "2026-11-17T20:37:09Z",
-     "link": "https://www.racefans.net/2026/11/17/social-media-fia-president-indicates-agreement-reached-on-next-power-unit-formula/",
-     "snippet": "V8 engines are coming to F1 \"soon\", claims Ben Sulayem"
-    },
-    {
      "title": "F1 fans react as FIA president releases audio clip hinting V8 engine return: 'Sounds like a blender'",
      "source": "GPFans",
      "date": "2026-11-18T12:55:00Z",
@@ -46254,111 +46342,6 @@
    "summary": "Mercedes clinched the constructors' championship at the São Paulo Grand Prix, a week after Kimi Antonelli won the drivers' title. Toto Wolff has detailed how the team's celebrations were subdued.",
    "disagreement": "",
    "label": "Reported",
-   "updated": "2026-11-18T00:28:39Z"
-  },
-  {
-   "id": "c969e6462",
-   "created": "2026-11-18T00:28:39Z",
-   "stories": [
-    {
-     "title": "McLaren explains reasons for Oscar Piastri deficit to Norris in 2026",
-     "source": "PlanetF1",
-     "date": "2026-11-17T21:03:07Z",
-     "link": "https://www.planetf1.com/news/mclaren-explains-oscar-piastri-norris-deficit",
-     "snippet": "Oscar Piastri has regularly been outpaced by McLaren teammate Lando Norris throughout 2026."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "McLaren explains reasons behind Piastri's 2026 deficit to Norris",
-   "summary": "Oscar Piastri has regularly been outpaced by teammate Lando Norris throughout 2026. McLaren has explained the reasons for the gap between its two drivers.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-18T00:28:39Z"
-  },
-  {
-   "id": "ca417b4bc",
-   "created": "2026-11-18T00:28:39Z",
-   "stories": [
-    {
-     "title": "Oscar Piastri told to become ‘Lando's wingman’ to secure McLaren future",
-     "source": "GPFans",
-     "date": "2026-11-17T20:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1092989/oscar-piastri-mclaren-f1-future-lando-norris-wingman-peter-windsor/",
-     "snippet": "Oscar Piastri has been told to play 'Mr Nice Guy' and become wingman for team-mate Lando Norris to secure his McLaren future."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Piastri urged to become Norris's wingman to secure future",
-   "summary": "GPFans suggests Oscar Piastri should play Mr Nice Guy and become a wingman for Lando Norris to secure his McLaren future. The piece is an opinion on his position.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-18T00:28:39Z"
-  },
-  {
-   "id": "c307479c9",
-   "created": "2026-11-18T00:28:39Z",
-   "stories": [
-    {
-     "title": "Kimi Antonelli is going to get PAID, Toto Wolff drops big contract hint",
-     "source": "GPFans",
-     "date": "2026-11-17T19:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1092998/kimi-antonelli-mercedes-f1-contract-toto-wolff/",
-     "snippet": "Newly-crowned F1 champion Kimi Antonelli has one of the smallest salaries on the 2026 grid, but that will change soon according to Mercedes boss Toto Wolff."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Wolff hints Antonelli will get a big pay rise",
-   "summary": "GPFans reports that Toto Wolff has dropped a big contract hint about Kimi Antonelli. Antonelli has one of the smallest salaries on the 2026 grid, which Wolff suggests will change soon.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-18T00:28:39Z"
-  },
-  {
-   "id": "c243f621a",
-   "created": "2026-11-18T00:28:39Z",
-   "stories": [
-    {
-     "title": "Ferrari warned of Piastri 2025 despite potential ‘catastrophic’ Hamilton v Leclerc rivalry",
-     "source": "PlanetF1",
-     "date": "2026-11-17T19:12:45Z",
-     "link": "https://www.planetf1.com/news/ferrari-lewis-hamilton-charles-leclerc-catastrophic-f1-2027-warning",
-     "snippet": "\"It has the potential to be really bad...\""
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Ferrari warned of Piastri 2025 repeat amid Hamilton-Leclerc tension",
-   "summary": "PlanetF1 warns that Ferrari could face a catastrophic Hamilton versus Leclerc rivalry, similar to the Piastri situation in 2025. The piece is an analysis of the risk.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-18T00:28:39Z"
-  },
-  {
-   "id": "c674f6248",
-   "created": "2026-11-18T00:28:39Z",
-   "stories": [
-    {
-     "title": "Lewis Hamilton replaced as Ferrari announce Las Vegas GP change for FP1",
-     "source": "GPFans",
-     "date": "2026-11-17T18:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093003/lewis-hamilton-replaced-f1-2026-las-vegas-grand-prix-fp1/",
-     "snippet": "Lewis Hamilton will sit out the first practice session for this weekend's Las Vegas Grand Prix."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-18T00:28:39Z",
-     "added": [
-      "https://www.planetf1.com/news/lewis-hamilton-ferrari-las-vegas-grand-prix-2026-fp1",
-      "https://www.gpfans.com/en/f1-news/1093003/lewis-hamilton-replaced-f1-2026-las-vegas-grand-prix-fp1/"
-     ],
-     "joined_existing": false,
-     "reason": "Both stories report the same Ferrari decision for Hamilton to miss first practice in Las Vegas."
-    }
-   ],
-   "title": "Hamilton to miss Las Vegas GP first practice, Ferrari confirm",
-   "summary": "Ferrari has announced that Lewis Hamilton will sit out FP1 at the Las Vegas Grand Prix, with a Ferrari junior taking his place. Both reports cover the same substitution.",
-   "disagreement": "",
-   "label": "Confirmed",
    "updated": "2026-11-18T00:28:39Z"
   },
   {
@@ -53521,6 +53504,51 @@
     }
    ],
    "reason": "The BBC Sport piece is a later interview about Alex Dunne's F1 ambitions, not a report of the IndyCar signing itself, so it was kept as its own story."
+  },
+  {
+   "time": "2026-12-17T23:20:03Z",
+   "items": [
+    {
+     "title": "McLaren F1 chief releases statement following Fred Vasseur's Ferrari exit",
+     "source": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/"
+    },
+    {
+     "card": "cf86abfb3",
+     "title": "Hamilton and Leclerc react to Vasseur's Ferrari resignation"
+    }
+   ],
+   "reason": "Zak Brown's tribute comes from a different person than the Hamilton and Leclerc reactions, so it stays separate."
+  },
+  {
+   "time": "2026-12-17T23:20:03Z",
+   "items": [
+    {
+     "title": "Ferrari boss confirms deadline to hire Fred Vasseur replacement",
+     "source": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/"
+    },
+    {
+     "card": "cc77d5495",
+     "title": "Vigna says Ferrari needs leadership, not big names, for new boss"
+    }
+   ],
+   "reason": "The deadline announcement is a separate statement from the Christmas-lunch comments on what Ferrari wants in its next boss, so it stays separate."
+  },
+  {
+   "time": "2026-12-17T23:20:03Z",
+   "items": [
+    {
+     "title": "Fred Vasseur speaks out as Ferrari CEO addresses replacement reports – round-up",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-ceo-replacement-reports"
+    },
+    {
+     "card": "ce832a835",
+     "title": "How Fred Vasseur's Ferrari exit developed"
+    }
+   ],
+   "reason": "The round-up of Vasseur's and the CEO's comments is a different piece from the timeline of how the exit developed, so they stay separate."
   }
  ],
  "processed": [
@@ -54496,12 +54524,9 @@
   "https://www.formula1.com/en/latest/article/you-need-to-have-a-review-on-the-season-vasseur-reflects-on-ferraris-2026-campaign-after-abu-dhabi-gp.4pnaYOwaTvSkXBFbBzG2vn",
   "https://www.gpfans.com/en/f1-news/1092985/f1-kimi-antonelli-toto-wolff-susie-wolff-movie-night-problem/",
   "https://www.gpfans.com/en/f1-news/1092987/f1-lewis-hamilton-bernie-ecclestone-retire-ferrari-too-late/",
-  "https://www.gpfans.com/en/f1-news/1092989/oscar-piastri-mclaren-f1-future-lando-norris-wingman-peter-windsor/",
   "https://www.gpfans.com/en/f1-news/1092996/f1-max-verstappen-retirement-decision-kimi-antonelli-record/",
-  "https://www.gpfans.com/en/f1-news/1092998/kimi-antonelli-mercedes-f1-contract-toto-wolff/",
   "https://www.gpfans.com/en/f1-news/1093001/f1-fernando-alonso-retirement-make-break-oscar-piastri-george-russell/",
   "https://www.gpfans.com/en/f1-news/1093002/christian-horner-statement-offers-major-insight-into-alpine-f1-return/",
-  "https://www.gpfans.com/en/f1-news/1093003/lewis-hamilton-replaced-f1-2026-las-vegas-grand-prix-fp1/",
   "https://www.gpfans.com/en/f1-news/1093004/f1-news-today-fred-vasseur-overwhelmed-ferrari-lewis-hamilton-replaced-las-vegas-gp/",
   "https://www.gpfans.com/en/f1-news/1093014/f1-fia-v8-engines-mohammed-ben-sulayem-return-audio-clip/",
   "https://www.gpfans.com/en/f1-news/1093015/f1-oscar-piastri-10-place-penalty-las-vegas-grand-prix-mclaren-engine-change/",
@@ -54904,10 +54929,13 @@
   "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
   "https://www.gpfans.com/en/f1-news/1094323/f1-max-verstappen-red-bull-dani-juncadella-mercedes-portimao-2026/",
   "https://www.gpfans.com/en/f1-news/1094328/f1-aston-martin-honda-president-keiichi-yasuda-comeback/",
+  "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
   "https://www.gpfans.com/en/f1-news/1094336/f1-mclaren-gianpiero-lambiase-andrea-stella-new-role-july-2027/",
   "https://www.gpfans.com/en/f1-news/1094338/f1-lewis-hamilton-charles-leclerc-unacceptable-ferrari-fred-vasseur/",
   "https://www.gpfans.com/en/f1-news/1094341/f1-lewis-hamilton-christian-horner-ralf-schumacher-ferrari-replace-fred-vasseur/",
+  "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/",
   "https://www.gpfans.com/en/f1-news/1094374/f1-tv-rtl-christian-danner-heiko-wasser-kai-ebel-axed-new-team-ralf-schumacher/",
+  "https://www.gpfans.com/en/f1-news/1094381/f1-adrian-sutil-48m-luxury-cars-stuttgart-trial-day-one/",
   "https://www.gpfans.com/en/f1-news/1094385/max-verstappen-tears-emotional-gianpiero-lambiase-video/",
   "https://www.motorsport.com/dakar/news/fernando-alonso-returns-to-dakar-why-his-first-rally-raid-experience-was-a-shock-to-the-system/10875881/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-more-extreme-than-pirelli-expected/10878479/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -55027,6 +55055,7 @@
   "https://www.motorsport.com/f1/news/fred-vasseur-refuses-to-shield-leclerc-over-hamilton-collision-the-decision-of-the-fia-was-quite-cl/10877483/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fred-vasseur-warns-mercedes-george-russell-wont-accept-to-stay-behind-kimi-antonelli/10880463/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/future-imperfect-whats-behind-the-abortive-2030-f1-rules-announcement/10875283/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -55591,7 +55620,6 @@
   "https://www.planetf1.com/news/ferrari-hamilton-leclerc-las-vegas-clash-unacceptable",
   "https://www.planetf1.com/news/ferrari-john-elkann-response-fred-vasseur-resignation",
   "https://www.planetf1.com/news/ferrari-junior-oliver-bearman-rafael-camara-shared-goal",
-  "https://www.planetf1.com/news/ferrari-lewis-hamilton-charles-leclerc-catastrophic-f1-2027-warning",
   "https://www.planetf1.com/news/ferrari-talks-lewis-hamilton-charles-leclerc-qatar-gp",
   "https://www.planetf1.com/news/ferrari-team-orders-qatar-gp-lewis-hamilton-charles-leclerc",
   "https://www.planetf1.com/news/ferrari-team-principal-contender-lewis-hamilton-reaction",
@@ -55651,6 +55679,7 @@
   "https://www.planetf1.com/news/formula-2-formula-3-new-engine-oreca",
   "https://www.planetf1.com/news/franco-colapinto-fia-online-abuse",
   "https://www.planetf1.com/news/fred-vasseur-christian-horner-ferrari-resignation",
+  "https://www.planetf1.com/news/fred-vasseur-ferrari-ceo-replacement-reports",
   "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-lewis-hamilton-verdict",
   "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-quotes",
   "https://www.planetf1.com/news/fred-vasseur-ferrari-press-conference-last",
@@ -55867,7 +55896,6 @@
   "https://www.planetf1.com/news/mclaren-auction-2027",
   "https://www.planetf1.com/news/mclaren-auction-mcl41-f1-car-sale-abu-dhabi",
   "https://www.planetf1.com/news/mclaren-driver-development-triple-departure",
-  "https://www.planetf1.com/news/mclaren-explains-oscar-piastri-norris-deficit",
   "https://www.planetf1.com/news/mclaren-explains-oscar-piastri-struggles-in-las-vegas-qualifying",
   "https://www.planetf1.com/news/mclaren-f1-2027-mercedes-power-unit",
   "https://www.planetf1.com/news/mclaren-fia-lando-norris-penalty-appeal",
@@ -55966,7 +55994,6 @@
   "https://www.planetf1.com/qatar-grand-prix/red-bull-isack-hadjar-qatar-issue-admission",
   "https://www.planetf1.com/racing-bulls/formula-1-driver-lego-figures",
   "https://www.planetf1.com/sponsored/f1-black-friday-deals-2026-best-mclaren-mercedes-red-bull-sales",
-  "https://www.racefans.net/2026/11/17/social-media-fia-president-indicates-agreement-reached-on-next-power-unit-formula/",
   "https://www.racefans.net/2026/11/18/featured-comment-f1-fans-underestimate-importance-of-getting-to-a-top-car/",
   "https://www.racefans.net/2026/11/18/mercedes-technical-director-explains-how-antonelli-leapt-ahead-of-russell-in-second-season/",
   "https://www.racefans.net/2026/11/18/official-bottas-to-stay-at-cadillacin-2027/",

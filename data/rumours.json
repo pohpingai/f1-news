@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:50:49Z",
+ "updated": "2026-12-17T23:21:21Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -275,7 +275,7 @@
     "McLaren"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-12T20:45:00Z",
    "last_seen": "2026-12-12T20:45:00Z",
    "sources": [
@@ -2330,13 +2330,10 @@
   "c3f75be0a": "3|Reported",
   "c77be571c": "1|Confirmed",
   "c67ec87ec": "2|Reported",
-  "c674f6248": "1|Confirmed",
   "c4a0bc4f4": "1|Reported",
   "c18ab9564": "5|Confirmed",
   "c04501f0b": "1|Reported",
-  "c307479c9": "1|Reported",
-  "c1c19362a": "2|Reported",
-  "c969e6462": "1|Reported",
+  "c1c19362a": "1|Reported",
   "c9aac1089": "1|Reported",
   "c521f1e41": "8|Confirmed",
   "c318ec4fb": "1|Reported",
@@ -3436,6 +3433,9 @@
   "cfd112b9f": "2|Reported",
   "cf8bac23a": "1|Reported",
   "c7c39e5c4": "1|Reported",
-  "c3872f19f": "1|Reported"
+  "c3872f19f": "1|Reported",
+  "c319f9b2b": "1|Reported",
+  "c366ec488": "1|Confirmed",
+  "ce0984b80": "1|Reported"
  }
 }
