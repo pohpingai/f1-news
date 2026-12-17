@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-17T12:20:03Z",
+ "updated": "2026-12-17T18:50:49Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r139e66f3",
+   "claim": "Massimo Rivola reportedly is emerging as the leading candidate to replace Fred Vasseur as Ferrari's team principal.",
+   "people": [
+    "Massimo Rivola",
+    "Ferrari",
+    "Fred Vasseur"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-15T12:13:27Z",
+   "last_seen": "2026-12-17T16:55:00Z",
+   "sources": [
+    {
+     "title": "Major Fred Vasseur replacement update as leading Ferrari candidate emerges",
+     "source": "PlanetF1",
+     "date": "2026-12-15T12:13:27Z",
+     "link": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement"
+    },
+    {
+     "title": "Who is Massimo Rivola? The surprise contender to replace Fred Vasseur",
+     "source": "PlanetF1",
+     "date": "2026-12-15T13:07:02Z",
+     "link": "https://www.planetf1.com/news/massimo-rivola-ferrari-f1-aprilia-minardi"
+    },
+    {
+     "title": "Ferrari chairman set for crucial talks with frontrunner to replace Fred Vasseur",
+     "source": "Crash.net",
+     "date": "2026-12-17T16:55:00Z",
+     "link": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur"
+    }
+   ],
+   "cards": [
+    "c9753ba31",
+    "cd1f9ef57"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-16T01:55:43Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-15); PlanetF1 (2026-12-15)",
+     "reason": "No known rumour covers Rivola or a Ferrari team principal replacement, so this is a new claim.",
+     "card": "Massimo Rivola emerges as leading candidate for Ferrari role"
+    },
+    {
+     "time": "2026-12-17T18:50:49Z",
+     "event": "new sources",
+     "detail": "1 new source(s): Crash.net (2026-12-17)",
+     "reason": "The card says Massimo Rivola is reportedly set to meet Ferrari chairman John Elkann as the frontrunner to replace Fred Vasseur, which is the same claim as the known rumour that Rivola is emerging as the leading candidate for the role.",
+     "card": "Ferrari chairman reportedly to meet Rivola over Vasseur successor"
+    }
+   ]
+  },
   {
    "id": "rab45af9c",
    "claim": "Ralf Schumacher reportedly claims Lewis Hamilton would accept Christian Horner joining Ferrari as team boss.",
@@ -108,46 +162,6 @@
      "detail": "First seen: PlanetF1 (2026-12-16)",
      "reason": "No known rumour covers Horner as a candidate for Ferrari's team principal role; the known Horner rumours concern his time out of F1 and the Cadillac deal.",
      "card": "Brundle quizzed on Christian Horner as Ferrari candidate"
-    }
-   ]
-  },
-  {
-   "id": "r139e66f3",
-   "claim": "Massimo Rivola reportedly is emerging as the leading candidate to replace Fred Vasseur as Ferrari's team principal.",
-   "people": [
-    "Massimo Rivola",
-    "Ferrari",
-    "Fred Vasseur"
-   ],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-12-15T12:13:27Z",
-   "last_seen": "2026-12-15T13:07:02Z",
-   "sources": [
-    {
-     "title": "Major Fred Vasseur replacement update as leading Ferrari candidate emerges",
-     "source": "PlanetF1",
-     "date": "2026-12-15T12:13:27Z",
-     "link": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement"
-    },
-    {
-     "title": "Who is Massimo Rivola? The surprise contender to replace Fred Vasseur",
-     "source": "PlanetF1",
-     "date": "2026-12-15T13:07:02Z",
-     "link": "https://www.planetf1.com/news/massimo-rivola-ferrari-f1-aprilia-minardi"
-    }
-   ],
-   "cards": [
-    "c9753ba31"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-16T01:55:43Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-12-15); PlanetF1 (2026-12-15)",
-     "reason": "No known rumour covers Rivola or a Ferrari team principal replacement, so this is a new claim.",
-     "card": "Massimo Rivola emerges as leading candidate for Ferrari role"
     }
    ]
   },
@@ -601,39 +615,6 @@
      "detail": "First seen: GPFans (2026-12-04)",
      "reason": "No known rumour covers Stroll contacting Mercedes about engines; the known Aston Martin engine rumour concerns Honda's 2027 unit.",
      "card": "Stroll reportedly in touch with Mercedes over F1 engine deal"
-    }
-   ]
-  },
-  {
-   "id": "rcae72f01",
-   "claim": "Esteban Ocon could reportedly sign for Aston Martin for the 2027 season.",
-   "people": [
-    "Esteban Ocon",
-    "Aston Martin"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-03T13:49:46Z",
-   "last_seen": "2026-12-03T13:49:46Z",
-   "sources": [
-    {
-     "title": "Aston Martin pressed on Esteban Ocon 2027 potential",
-     "source": "PlanetF1",
-     "date": "2026-12-03T13:49:46Z",
-     "link": "https://www.planetf1.com/news/esteban-ocon-aston-martin-2027"
-    }
-   ],
-   "cards": [
-    "cc1984277"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-04T07:07:01Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-12-03)",
-     "reason": "No known rumour covers an Ocon move to Aston Martin, and the card reports Aston Martin being pressed on a possible Ocon signing for 2027.",
-     "card": "Aston Martin pressed on possible Esteban Ocon signing for 2027"
     }
    ]
   },
@@ -1366,6 +1347,45 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "rcae72f01",
+   "claim": "Esteban Ocon could reportedly sign for Aston Martin for the 2027 season.",
+   "people": [
+    "Esteban Ocon",
+    "Aston Martin"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-03T13:49:46Z",
+   "last_seen": "2026-12-03T13:49:46Z",
+   "sources": [
+    {
+     "title": "Aston Martin pressed on Esteban Ocon 2027 potential",
+     "source": "PlanetF1",
+     "date": "2026-12-03T13:49:46Z",
+     "link": "https://www.planetf1.com/news/esteban-ocon-aston-martin-2027"
+    }
+   ],
+   "cards": [
+    "cc1984277"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-04T07:07:01Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-03)",
+     "reason": "No known rumour covers an Ocon move to Aston Martin, and the card reports Aston Martin being pressed on a possible Ocon signing for 2027.",
+     "card": "Aston Martin pressed on possible Esteban Ocon signing for 2027"
+    },
+    {
+     "time": "2026-12-17T18:50:49Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2304,45 +2324,21 @@
   }
  ],
  "tracked_cards": {
-  "c417d9865": "1|Rumour",
   "c5342c81c": "4|Confirmed",
-  "ccd2269f9": "2|Reported",
-  "cf9b8daaa": "1|Confirmed",
-  "c5dd5bf89": "1|Reported",
-  "c2e9b147f": "1|Reported",
-  "c50c870cb": "1|Rumour",
-  "cab54b728": "5|Confirmed",
-  "cd25c59c2": "1|Reported",
-  "ce68e50e0": "1|Reported",
-  "c14d978fd": "1|Reported",
+  "ccd2269f9": "1|Reported",
+  "cab54b728": "2|Confirmed",
   "c3f75be0a": "3|Reported",
-  "c94134fe8": "1|Rumour",
-  "cf61c5782": "1|Reported",
-  "caa2f6891": "1|Reported",
-  "c1394f2be": "1|Reported",
-  "c77be571c": "11|Confirmed",
-  "cc4b2ac53": "1|Reported",
-  "c441425a1": "1|Confirmed",
-  "c67ec87ec": "3|Reported",
-  "cf8b5fde0": "2|Confirmed",
-  "cec46fcab": "1|Confirmed",
-  "cee081101": "2|Reported",
-  "c674f6248": "2|Confirmed",
-  "c4a0bc4f4": "3|Reported",
-  "c7bca97b3": "1|Confirmed",
-  "cad42a732": "1|Confirmed",
-  "c15f59184": "1|Reported",
-  "c18ab9564": "8|Confirmed",
-  "cf4671225": "1|Reported",
-  "c46bfebac": "1|Confirmed",
-  "c04501f0b": "2|Reported",
-  "c4b67530a": "1|Confirmed",
+  "c77be571c": "1|Confirmed",
+  "c67ec87ec": "2|Reported",
+  "c674f6248": "1|Confirmed",
+  "c4a0bc4f4": "1|Reported",
+  "c18ab9564": "5|Confirmed",
+  "c04501f0b": "1|Reported",
   "c307479c9": "1|Reported",
   "c1c19362a": "2|Reported",
   "c969e6462": "1|Reported",
   "c9aac1089": "1|Reported",
   "c521f1e41": "8|Confirmed",
-  "c1ec98bf5": "1|Confirmed",
   "c318ec4fb": "1|Reported",
   "cb9e1abbf": "1|Reported",
   "c57057013": "1|Reported",
@@ -3326,7 +3322,6 @@
   "c068a9247": "3|Confirmed",
   "c8d64b90e": "1|Rumour",
   "c9753ba31": "2|Rumour",
-  "cde62a222": "1|Reported",
   "c406f98a0": "1|Reported",
   "cf1943a68": "1|Confirmed",
   "c53eb7792": "1|Confirmed",
@@ -3394,7 +3389,7 @@
   "c8dcc3d16": "2|Reported",
   "c10fc4e38": "2|Reported",
   "c937f079e": "1|Rumour",
-  "c503bd117": "2|Reported",
+  "c503bd117": "3|Reported",
   "c4955e6c9": "1|Reported",
   "c8d75dfd0": "2|Reported",
   "cb0df78c0": "3|Confirmed",
@@ -3415,7 +3410,7 @@
   "cbf775151": "1|Reported",
   "c839360d0": "1|Reported",
   "c24d00d72": "3|Confirmed",
-  "cc77d5495": "4|Reported",
+  "cc77d5495": "6|Reported",
   "c8dbef990": "1|Reported",
   "cba76b40f": "1|Reported",
   "c7e49548a": "1|Reported",
@@ -3436,6 +3431,11 @@
   "c00b7a8d6": "1|Confirmed",
   "c84010418": "1|Reported",
   "c8b4f724c": "1|Reported",
-  "cd6e990c7": "1|Reported"
+  "cd6e990c7": "1|Reported",
+  "cd1f9ef57": "1|Rumour",
+  "cfd112b9f": "2|Reported",
+  "cf8bac23a": "1|Reported",
+  "c7c39e5c4": "1|Reported",
+  "c3872f19f": "1|Reported"
  }
 }
