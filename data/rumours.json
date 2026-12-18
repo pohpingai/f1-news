@@ -1,38 +1,52 @@
 {
- "updated": "2026-12-18T10:18:56Z",
+ "updated": "2026-12-18T17:22:38Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
-   "id": "r7d0951df",
-   "claim": "Another key Ferrari figure reportedly is set to leave Maranello, following Fred Vasseur's departure and reportedly after disagreements involving Lewis Hamilton.",
+   "id": "rd3f1d26a",
+   "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
    "people": [
+    "Christian Horner",
     "Ferrari",
-    "Fred Vasseur",
-    "Lewis Hamilton"
+    "Brundle"
    ],
    "status": "Active",
    "trend": "steady",
-   "first_seen": "2026-12-18T07:58:00Z",
-   "last_seen": "2026-12-18T07:58:00Z",
+   "first_seen": "2026-12-16T07:07:59Z",
+   "last_seen": "2026-12-18T16:50:00Z",
    "sources": [
     {
-     "title": "Another key Ferrari figure set to exit Maranello after many Lewis Hamilton 'disagreements'",
-     "source": "GPFans",
-     "date": "2026-12-18T07:58:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094371/f1-ferrari-lewis-hamilton-ferrari-matteo-togninalli-disagreements-fred-vasseur-exit/"
+     "title": "Brundle quizzed on Christian Horner to Ferrari prospect as rumours swirl",
+     "source": "PlanetF1",
+     "date": "2026-12-16T07:07:59Z",
+     "link": "https://www.planetf1.com/news/christian-horner-ferrari-rumours-martin-brundle"
+    },
+    {
+     "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
+     "source": "Crash.net",
+     "date": "2026-12-18T16:50:00Z",
+     "link": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns"
     }
    ],
    "cards": [
-    "c4635e01f"
+    "c937f079e",
+    "c9ec4e39c"
    ],
    "proof": null,
    "history": [
     {
-     "time": "2026-12-18T10:18:56Z",
+     "time": "2026-12-16T13:10:47Z",
      "event": "created",
-     "detail": "First seen: GPFans (2026-12-18)",
-     "reason": "No known rumour covers a departure of a Ferrari figure other than Vasseur, and the existing Ferrari rumours are about team principal candidates, driver line-ups or Hamilton's influence.",
-     "card": "Another Ferrari figure reportedly set to leave Maranello"
+     "detail": "First seen: PlanetF1 (2026-12-16)",
+     "reason": "No known rumour covers Horner as a candidate for Ferrari's team principal role; the known Horner rumours concern his time out of F1 and the Cadillac deal.",
+     "card": "Brundle quizzed on Christian Horner as Ferrari candidate"
+    },
+    {
+     "time": "2026-12-18T17:22:38Z",
+     "event": "new sources",
+     "detail": "1 new source(s): Crash.net (2026-12-18)",
+     "reason": "The card says Ferrari is reportedly open to evaluating Christian Horner as a replacement for Fred Vasseur, which is the same claim as the known rumour that Horner is among the candidates being considered for Ferrari's team principal role.",
+     "card": "Ferrari reportedly open to evaluating Horner as Vasseur successor"
     }
    ]
   },
@@ -100,7 +114,7 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "rising",
+   "trend": "steady",
    "first_seen": "2026-12-16T16:19:54Z",
    "last_seen": "2026-12-16T19:58:00Z",
    "sources": [
@@ -162,40 +176,6 @@
      "detail": "First seen: PlanetF1 (2026-12-16)",
      "reason": "This is a claim about Hamilton's contact with Horner, which is not the same as the known rumour that Horner is a candidate for Ferrari's team principal role.",
      "card": "Report says Hamilton is in contact with Christian Horner over Ferrari"
-    }
-   ]
-  },
-  {
-   "id": "rd3f1d26a",
-   "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
-   "people": [
-    "Christian Horner",
-    "Ferrari",
-    "Brundle"
-   ],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-12-16T07:07:59Z",
-   "last_seen": "2026-12-16T07:07:59Z",
-   "sources": [
-    {
-     "title": "Brundle quizzed on Christian Horner to Ferrari prospect as rumours swirl",
-     "source": "PlanetF1",
-     "date": "2026-12-16T07:07:59Z",
-     "link": "https://www.planetf1.com/news/christian-horner-ferrari-rumours-martin-brundle"
-    }
-   ],
-   "cards": [
-    "c937f079e"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-16T13:10:47Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-12-16)",
-     "reason": "No known rumour covers Horner as a candidate for Ferrari's team principal role; the known Horner rumours concern his time out of F1 and the Cadillac deal.",
-     "card": "Brundle quizzed on Christian Horner as Ferrari candidate"
     }
    ]
   },
@@ -586,35 +566,148 @@
    ]
   },
   {
-   "id": "ra50e707d",
-   "claim": "Honda's 2027 engine could reportedly bring further problems for Aston Martin.",
+   "id": "r7d0951df",
+   "claim": "Another key Ferrari figure reportedly is set to leave Maranello, following Fred Vasseur's departure and reportedly after disagreements involving Lewis Hamilton.",
    "people": [
-    "Honda",
-    "Aston Martin"
+    "Ferrari",
+    "Fred Vasseur",
+    "Lewis Hamilton"
    ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-04T16:28:00Z",
-   "last_seen": "2026-12-04T16:28:00Z",
+   "status": "Confirmed",
+   "trend": "rising",
+   "first_seen": "2026-12-18T07:58:00Z",
+   "last_seen": "2026-12-18T10:34:02Z",
    "sources": [
     {
-     "title": "Honda has bad news for Aston Martin for their 2027 F1 engine",
+     "title": "Another key Ferrari figure set to exit Maranello after many Lewis Hamilton 'disagreements'",
      "source": "GPFans",
-     "date": "2026-12-04T16:28:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093724/f1-aston-martin-honda-expectations-start-season-updates-power-unit/"
+     "date": "2026-12-18T07:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094371/f1-ferrari-lewis-hamilton-ferrari-matteo-togninalli-disagreements-fred-vasseur-exit/"
+    },
+    {
+     "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
+     "source": "Motorsport.com",
+     "date": "2026-12-18T09:16:42Z",
+     "link": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+     "source": "Autosport",
+     "date": "2026-12-18T09:20:57Z",
+     "link": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+     "title": "Ferrari announces second high-profile departure in new statement",
+     "source": "PlanetF1",
+     "date": "2026-12-18T09:22:57Z",
+     "link": "https://www.planetf1.com/news/ferrari-departure-statement-matteo-togninalli"
+    },
+    {
+     "title": "Ferrari loses long-serving senior figure following Fred Vasseur's departure",
+     "source": "Crash.net",
+     "date": "2026-12-18T09:25:00Z",
+     "link": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure"
+    },
+    {
+     "title": "Ferrari release statement as another F1 team chief exit announced",
+     "source": "GPFans",
+     "date": "2026-12-18T09:54:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094415/f1-ferrari-statement-matteo-togninalli-exit-confirmed/"
+    },
+    {
+     "title": "Ferrari announce another senior departure after Vasseur exit",
+     "source": "Formula1.com",
+     "date": "2026-12-18T10:17:23Z",
+     "link": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf"
+    },
+    {
+     "title": "Ferrari fire head of track engineering Togninalli",
+     "source": "BBC Sport",
+     "date": "2026-12-18T10:23:24Z",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "Another Ferrari leader leaves amid speculation of Hamilton friction",
+     "source": "The Race",
+     "date": "2026-12-18T10:34:02Z",
+     "link": "https://www.the-race.com/formula-1/another-ferrari-leader-leaves-amid-speculation-of-hamilton-friction/"
     }
    ],
    "cards": [
-    "c9f2278e4"
+    "c4635e01f",
+    "cd77c54e0"
    ],
-   "proof": null,
+   "proof": {
+    "status": "Confirmed",
+    "card": "Ferrari confirms Matteo Togninalli departure as head of track engineering",
+    "evidence": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.",
+    "reason": "Ferrari officially confirmed that another key figure, Matteo Togninalli, has left the team after Vasseur's exit, which matches the core claim of R1; the reported link to disagreements involving Hamilton is not confirmed by this card.",
+    "time": "2026-12-18T17:22:38Z",
+    "links": [
+     {
+      "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
+      "source": "Motorsport.com",
+      "date": "2026-12-18T09:16:42Z",
+      "link": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+     },
+     {
+      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+      "source": "Autosport",
+      "date": "2026-12-18T09:20:57Z",
+      "link": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+     },
+     {
+      "title": "Ferrari announces second high-profile departure in new statement",
+      "source": "PlanetF1",
+      "date": "2026-12-18T09:22:57Z",
+      "link": "https://www.planetf1.com/news/ferrari-departure-statement-matteo-togninalli"
+     },
+     {
+      "title": "Ferrari loses long-serving senior figure following Fred Vasseur's departure",
+      "source": "Crash.net",
+      "date": "2026-12-18T09:25:00Z",
+      "link": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure"
+     },
+     {
+      "title": "Ferrari release statement as another F1 team chief exit announced",
+      "source": "GPFans",
+      "date": "2026-12-18T09:54:00Z",
+      "link": "https://www.gpfans.com/en/f1-news/1094415/f1-ferrari-statement-matteo-togninalli-exit-confirmed/"
+     },
+     {
+      "title": "Ferrari announce another senior departure after Vasseur exit",
+      "source": "Formula1.com",
+      "date": "2026-12-18T10:17:23Z",
+      "link": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf"
+     },
+     {
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "source": "BBC Sport",
+      "date": "2026-12-18T10:23:24Z",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "title": "Another Ferrari leader leaves amid speculation of Hamilton friction",
+      "source": "The Race",
+      "date": "2026-12-18T10:34:02Z",
+      "link": "https://www.the-race.com/formula-1/another-ferrari-leader-leaves-amid-speculation-of-hamilton-friction/"
+     }
+    ]
+   },
    "history": [
     {
-     "time": "2026-12-04T16:41:19Z",
+     "time": "2026-12-18T10:18:56Z",
      "event": "created",
-     "detail": "First seen: GPFans (2026-12-04)",
-     "reason": "The card reports struggles with Honda's engine partnership with Aston Martin, which is not covered by any known rumour about Aston Martin, Krack, Ocon or other listed topics.",
-     "card": "Honda's bad news for Aston Martin's 2027 engine"
+     "detail": "First seen: GPFans (2026-12-18)",
+     "reason": "No known rumour covers a departure of a Ferrari figure other than Vasseur, and the existing Ferrari rumours are about team principal candidates, driver line-ups or Hamilton's influence.",
+     "card": "Another Ferrari figure reportedly set to leave Maranello"
+    },
+    {
+     "time": "2026-12-18T17:22:38Z",
+     "event": "confirmed",
+     "detail": "Proof: \"Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.\" (Motorsport.com (2026-12-18); Autosport (2026-12-18); PlanetF1 (2026-12-18); Crash.net (2026-12-18); GPFans (2026-12-18); Formula1.com (2026-12-18); BBC Sport (2026-12-18); The Race (2026-12-18))",
+     "reason": "Ferrari officially confirmed that another key figure, Matteo Togninalli, has left the team after Vasseur's exit, which matches the core claim of R1; the reported link to disagreements involving Hamilton is not confirmed by this card.",
+     "card": "Ferrari confirms Matteo Togninalli departure as head of track engineering"
     }
    ]
   },
@@ -1347,6 +1440,45 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "ra50e707d",
+   "claim": "Honda's 2027 engine could reportedly bring further problems for Aston Martin.",
+   "people": [
+    "Honda",
+    "Aston Martin"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-04T16:28:00Z",
+   "last_seen": "2026-12-04T16:28:00Z",
+   "sources": [
+    {
+     "title": "Honda has bad news for Aston Martin for their 2027 F1 engine",
+     "source": "GPFans",
+     "date": "2026-12-04T16:28:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093724/f1-aston-martin-honda-expectations-start-season-updates-power-unit/"
+    }
+   ],
+   "cards": [
+    "c9f2278e4"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-04T16:41:19Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-04)",
+     "reason": "The card reports struggles with Honda's engine partnership with Aston Martin, which is not covered by any known rumour about Aston Martin, Krack, Ocon or other listed topics.",
+     "card": "Honda's bad news for Aston Martin's 2027 engine"
+    },
+    {
+     "time": "2026-12-18T17:22:38Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2365,20 +2497,11 @@
  ],
  "tracked_cards": {
   "c5342c81c": "4|Confirmed",
-  "ccd2269f9": "1|Reported",
-  "cab54b728": "1|Confirmed",
-  "c3f75be0a": "2|Reported",
+  "c3f75be0a": "1|Reported",
   "c77be571c": "1|Confirmed",
   "c18ab9564": "3|Confirmed",
-  "c1c19362a": "1|Reported",
-  "c521f1e41": "3|Confirmed",
-  "c6c1d86c3": "4|Reported",
-  "cb670ff64": "1|Reported",
-  "cfa2ff5ea": "2|Reported",
-  "c343c0c5b": "3|Reported",
-  "c49aa7a5f": "2|Confirmed",
-  "c29d58ee3": "1|Reported",
-  "cee494ae9": "1|Reported",
+  "c521f1e41": "2|Confirmed",
+  "c343c0c5b": "1|Reported",
   "c6b79467f": "3|Confirmed",
   "c8cd47a26": "1|Confirmed",
   "c4987cfb6": "1|Rumour",
@@ -3460,7 +3583,7 @@
   "c8b4f724c": "1|Reported",
   "cd6e990c7": "1|Reported",
   "cd1f9ef57": "1|Rumour",
-  "cfd112b9f": "2|Reported",
+  "cfd112b9f": "3|Reported",
   "cf8bac23a": "1|Reported",
   "c7c39e5c4": "1|Reported",
   "c3872f19f": "1|Reported",
@@ -3475,6 +3598,27 @@
   "cd37e1f86": "1|Confirmed",
   "cfb24f76b": "1|Reported",
   "c156e1f0e": "1|Reported",
-  "cd77c54e0": "6|Confirmed"
+  "cd77c54e0": "8|Confirmed",
+  "c9ec4e39c": "1|Rumour",
+  "cc9f3a211": "2|Reported",
+  "c87d5626c": "3|Reported",
+  "c4a0c6b84": "1|Confirmed",
+  "c9b2dbe3a": "1|Reported",
+  "c4ca85f8e": "1|Reported",
+  "cd5379ea2": "1|Reported",
+  "cecfbe4d6": "1|Reported",
+  "cebd59f2f": "1|Reported",
+  "c23a17f00": "1|Confirmed",
+  "cd6cd908c": "1|Reported",
+  "c608add2b": "1|Confirmed",
+  "c5f46b418": "1|Reported",
+  "c096053e6": "1|Confirmed",
+  "c0125fc08": "1|Reported",
+  "cd1dd2d24": "1|Reported",
+  "c3477c3f1": "1|Reported",
+  "c90cd7ed0": "1|Reported",
+  "cbfb9abca": "1|Reported",
+  "cad4e93f4": "1|Confirmed",
+  "ca34cddfa": "1|Reported"
  }
 }
