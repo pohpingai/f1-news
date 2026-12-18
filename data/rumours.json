@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-18T17:22:38Z",
+ "updated": "2026-12-18T21:34:43Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r34372c45",
+   "claim": "The axed Ferrari chief reportedly convinced Lewis Hamilton to start on the wrong tyres, costing him a race win.",
+   "people": [
+    "Lewis Hamilton",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-18T19:51:00Z",
+   "last_seen": "2026-12-18T19:51:00Z",
+   "sources": [
+    {
+     "title": "Axed Ferrari F1 chief 'convinced Lewis Hamilton to start on the wrong tyres', costing him race win",
+     "source": "GPFans",
+     "date": "2026-12-18T19:51:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/"
+    }
+   ],
+   "cards": [
+    "cc40c485e"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-18T21:34:43Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-18)",
+     "reason": "No known rumour covers the claim that a Ferrari chief steered Hamilton onto the wrong tyres at a race.",
+     "card": "Axed Ferrari chief reportedly steered Hamilton onto wrong tyres"
+    }
+   ]
+  },
+  {
+   "id": "rd8071165",
+   "claim": "Ferrari reportedly made a formal team principal offer to a leading candidate to succeed Fred Vasseur.",
+   "people": [
+    "Ferrari",
+    "Fred Vasseur"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-18T17:45:00Z",
+   "last_seen": "2026-12-18T17:45:00Z",
+   "sources": [
+    {
+     "title": "Ferrari 'make F1 team principal offer' to leading candidate",
+     "source": "GPFans",
+     "date": "2026-12-18T17:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/"
+    }
+   ],
+   "cards": [
+    "c5feeb7cf"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-18T21:34:43Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-18)",
+     "reason": "The card describes a formal offer already made, which is a newer development than the known rumours about who is the leading candidate, and it does not name the candidate.",
+     "card": "Ferrari reportedly make formal team principal offer to leading candidate"
+    }
+   ]
+  },
   {
    "id": "rd3f1d26a",
    "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
@@ -221,7 +287,7 @@
     "Jack Plooij"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-13T18:45:00Z",
    "last_seen": "2026-12-13T18:45:00Z",
    "sources": [
@@ -2496,19 +2562,10 @@
   }
  ],
  "tracked_cards": {
-  "c5342c81c": "4|Confirmed",
   "c3f75be0a": "1|Reported",
   "c77be571c": "1|Confirmed",
-  "c18ab9564": "3|Confirmed",
-  "c521f1e41": "2|Confirmed",
-  "c343c0c5b": "1|Reported",
-  "c6b79467f": "3|Confirmed",
-  "c8cd47a26": "1|Confirmed",
-  "c4987cfb6": "1|Rumour",
-  "cdf80d09e": "1|Reported",
-  "c698ce129": "20|Confirmed",
-  "cea70c766": "1|Reported",
-  "c655ed527": "1|Reported",
+  "c18ab9564": "1|Confirmed",
+  "c698ce129": "9|Confirmed",
   "c66509511": "1|Reported",
   "caf0db7f2": "4|Reported",
   "cab9e2ace": "5|Reported",
@@ -3619,6 +3676,15 @@
   "c90cd7ed0": "1|Reported",
   "cbfb9abca": "1|Reported",
   "cad4e93f4": "1|Confirmed",
-  "ca34cddfa": "1|Reported"
+  "ca34cddfa": "1|Reported",
+  "c5feeb7cf": "1|Rumour",
+  "cc40c485e": "1|Rumour",
+  "cb9877660": "1|Reported",
+  "c37477f6b": "1|Reported",
+  "c1071df27": "1|Reported",
+  "c98b09243": "3|Confirmed",
+  "cd98cd827": "1|Reported",
+  "c11de6e3e": "1|Confirmed",
+  "cdf7269ca": "1|Reported"
  }
 }
