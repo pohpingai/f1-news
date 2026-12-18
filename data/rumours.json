@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-18T03:51:05Z",
+ "updated": "2026-12-18T10:18:56Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r7d0951df",
+   "claim": "Another key Ferrari figure reportedly is set to leave Maranello, following Fred Vasseur's departure and reportedly after disagreements involving Lewis Hamilton.",
+   "people": [
+    "Ferrari",
+    "Fred Vasseur",
+    "Lewis Hamilton"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-18T07:58:00Z",
+   "last_seen": "2026-12-18T07:58:00Z",
+   "sources": [
+    {
+     "title": "Another key Ferrari figure set to exit Maranello after many Lewis Hamilton 'disagreements'",
+     "source": "GPFans",
+     "date": "2026-12-18T07:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094371/f1-ferrari-lewis-hamilton-ferrari-matteo-togninalli-disagreements-fred-vasseur-exit/"
+    }
+   ],
+   "cards": [
+    "c4635e01f"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-18T10:18:56Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-18)",
+     "reason": "No known rumour covers a departure of a Ferrari figure other than Vasseur, and the existing Ferrari rumours are about team principal candidates, driver line-ups or Hamilton's influence.",
+     "card": "Another Ferrari figure reportedly set to leave Maranello"
+    }
+   ]
+  },
   {
    "id": "r139e66f3",
    "claim": "Massimo Rivola reportedly is emerging as the leading candidate to replace Fred Vasseur as Ferrari's team principal.",
@@ -242,7 +276,7 @@
     "Mercedes"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-13T07:57:00Z",
    "last_seen": "2026-12-13T07:57:00Z",
    "sources": [
@@ -581,40 +615,6 @@
      "detail": "First seen: GPFans (2026-12-04)",
      "reason": "The card reports struggles with Honda's engine partnership with Aston Martin, which is not covered by any known rumour about Aston Martin, Krack, Ocon or other listed topics.",
      "card": "Honda's bad news for Aston Martin's 2027 engine"
-    }
-   ]
-  },
-  {
-   "id": "raa2c5c5e",
-   "claim": "Lawrence Stroll reportedly is in contact with Mercedes and other power unit suppliers ahead of the 2030 engine change.",
-   "people": [
-    "Lawrence Stroll",
-    "Mercedes",
-    "Aston Martin"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-04T07:55:00Z",
-   "last_seen": "2026-12-04T07:55:00Z",
-   "sources": [
-    {
-     "title": "Lawrence Stroll 'in touch' with Mercedes and other Honda rivals over F1 power unit deal",
-     "source": "GPFans",
-     "date": "2026-12-04T07:55:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093727/lawrence-stroll-contact-mercedes-honda-rivals-f1-power-unit-deal/"
-    }
-   ],
-   "cards": [
-    "c61415573"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-11T01:07:12Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-04)",
-     "reason": "No known rumour covers Stroll contacting Mercedes about engines; the known Aston Martin engine rumour concerns Honda's 2027 unit.",
-     "card": "Stroll reportedly in touch with Mercedes over F1 engine deal"
     }
    ]
   },
@@ -1347,6 +1347,46 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "raa2c5c5e",
+   "claim": "Lawrence Stroll reportedly is in contact with Mercedes and other power unit suppliers ahead of the 2030 engine change.",
+   "people": [
+    "Lawrence Stroll",
+    "Mercedes",
+    "Aston Martin"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-04T07:55:00Z",
+   "last_seen": "2026-12-04T07:55:00Z",
+   "sources": [
+    {
+     "title": "Lawrence Stroll 'in touch' with Mercedes and other Honda rivals over F1 power unit deal",
+     "source": "GPFans",
+     "date": "2026-12-04T07:55:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093727/lawrence-stroll-contact-mercedes-honda-rivals-f1-power-unit-deal/"
+    }
+   ],
+   "cards": [
+    "c61415573"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-11T01:07:12Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-04)",
+     "reason": "No known rumour covers Stroll contacting Mercedes about engines; the known Aston Martin engine rumour concerns Honda's 2027 unit.",
+     "card": "Stroll reportedly in touch with Mercedes over F1 engine deal"
+    },
+    {
+     "time": "2026-12-18T10:18:56Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2327,18 +2367,11 @@
   "c5342c81c": "4|Confirmed",
   "ccd2269f9": "1|Reported",
   "cab54b728": "1|Confirmed",
-  "c3f75be0a": "3|Reported",
+  "c3f75be0a": "2|Reported",
   "c77be571c": "1|Confirmed",
-  "c67ec87ec": "2|Reported",
-  "c4a0bc4f4": "1|Reported",
-  "c18ab9564": "4|Confirmed",
-  "c04501f0b": "1|Reported",
+  "c18ab9564": "3|Confirmed",
   "c1c19362a": "1|Reported",
-  "c521f1e41": "7|Confirmed",
-  "c57057013": "1|Reported",
-  "c0999cd35": "1|Reported",
-  "cb5eb87a9": "1|Reported",
-  "c9e0a52aa": "1|Reported",
+  "c521f1e41": "3|Confirmed",
   "c6c1d86c3": "4|Reported",
   "cb670ff64": "1|Reported",
   "cfa2ff5ea": "2|Reported",
@@ -3389,7 +3422,7 @@
   "cb0df78c0": "3|Confirmed",
   "c7e554dfd": "1|Reported",
   "c1e879154": "1|Reported",
-  "c600fa882": "1|Reported",
+  "c600fa882": "2|Reported",
   "cc7d0d5a7": "2|Reported",
   "c98eb5359": "1|Reported",
   "ceaa1df10": "1|Reported",
@@ -3434,6 +3467,14 @@
   "c319f9b2b": "1|Reported",
   "c366ec488": "1|Confirmed",
   "ce0984b80": "1|Reported",
-  "c07f41e86": "1|Confirmed"
+  "c07f41e86": "1|Confirmed",
+  "c4635e01f": "1|Rumour",
+  "c33d97247": "1|Confirmed",
+  "c3bae3901": "1|Reported",
+  "c4c69a468": "1|Reported",
+  "cd37e1f86": "1|Confirmed",
+  "cfb24f76b": "1|Reported",
+  "c156e1f0e": "1|Reported",
+  "cd77c54e0": "6|Confirmed"
  }
 }
