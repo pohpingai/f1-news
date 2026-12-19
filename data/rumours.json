@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:34:43Z",
+ "updated": "2026-12-19T07:26:17Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -10,15 +10,21 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "rising",
    "first_seen": "2026-12-18T19:51:00Z",
-   "last_seen": "2026-12-18T19:51:00Z",
+   "last_seen": "2026-12-19T06:30:00Z",
    "sources": [
     {
      "title": "Axed Ferrari F1 chief 'convinced Lewis Hamilton to start on the wrong tyres', costing him race win",
      "source": "GPFans",
      "date": "2026-12-18T19:51:00Z",
      "link": "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/"
+    },
+    {
+     "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-19T06:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/"
     }
    ],
    "cards": [
@@ -31,6 +37,13 @@
      "event": "created",
      "detail": "First seen: GPFans (2026-12-18)",
      "reason": "No known rumour covers the claim that a Ferrari chief steered Hamilton onto the wrong tyres at a race.",
+     "card": "Axed Ferrari chief reportedly steered Hamilton onto wrong tyres"
+    },
+    {
+     "time": "2026-12-19T07:26:17Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-19)",
+     "reason": "Both N1 snippets describe the axed Ferrari chief reportedly costing Lewis Hamilton a race win by convincing him to start on the wrong tyres, which is the same claim as the known rumour about the axed chief and the wrong tyres.",
      "card": "Axed Ferrari chief reportedly steered Hamilton onto wrong tyres"
     }
    ]
@@ -2565,9 +2578,8 @@
   "c3f75be0a": "1|Reported",
   "c77be571c": "1|Confirmed",
   "c18ab9564": "1|Confirmed",
-  "c698ce129": "9|Confirmed",
-  "c66509511": "1|Reported",
-  "caf0db7f2": "4|Reported",
+  "c698ce129": "6|Confirmed",
+  "caf0db7f2": "3|Reported",
   "cab9e2ace": "5|Reported",
   "c733740e9": "1|Reported",
   "c5e2fd1f1": "1|Reported",
@@ -2575,7 +2587,7 @@
   "cbadb0d54": "1|Reported",
   "ca5d0e533": "1|Reported",
   "c030f1444": "3|Reported",
-  "c74ed3342": "4|Reported",
+  "c74ed3342": "2|Reported",
   "c53047ae6": "1|Reported",
   "c3a81c5e5": "1|Reported",
   "ccb547894": "2|Reported",
@@ -2655,33 +2667,10 @@
   "ce141cbe9": "6|Confirmed",
   "c1917b7f5": "1|Reported",
   "c31f47490": "1|Confirmed",
-  "ca4a6373e": "4|Reported",
-  "c891fd077": "1|Reported",
-  "c712ec92b": "1|Confirmed",
-  "c70f2813a": "1|Reported",
-  "c943111bf": "2|Reported",
-  "c22e835e4": "1|Reported",
-  "ca727ef8d": "1|Confirmed",
-  "c8b1978f5": "1|Reported",
-  "ca2c2fe6b": "3|Reported",
-  "c84593e39": "1|Reported",
-  "c8af35fc4": "2|Reported",
-  "c6c479ba2": "1|Reported",
-  "cca046e30": "2|Confirmed",
-  "c85a22c50": "1|Reported",
-  "cfc59a178": "1|Reported",
-  "cc59dbcda": "3|Reported",
-  "c3465e855": "1|Reported",
-  "c3ec8cacc": "4|Reported",
-  "c4fe24e9f": "1|Confirmed",
-  "c8998357e": "2|Reported",
-  "ca289c4d2": "1|Reported",
-  "c45ec56e4": "1|Reported",
-  "c394fd2b8": "1|Reported",
-  "c991479f6": "1|Reported",
-  "c21d6607f": "1|Reported",
-  "cd6643857": "1|Reported",
-  "cef33f88c": "2|Reported",
+  "ca4a6373e": "1|Reported",
+  "c943111bf": "1|Reported",
+  "c3ec8cacc": "2|Reported",
+  "cef33f88c": "1|Reported",
   "c2e47863e": "1|Reported",
   "cdc92a425": "1|Reported",
   "c0942304e": "2|Reported",
@@ -3678,13 +3667,15 @@
   "cad4e93f4": "1|Confirmed",
   "ca34cddfa": "1|Reported",
   "c5feeb7cf": "1|Rumour",
-  "cc40c485e": "1|Rumour",
+  "cc40c485e": "2|Rumour",
   "cb9877660": "1|Reported",
   "c37477f6b": "1|Reported",
   "c1071df27": "1|Reported",
   "c98b09243": "3|Confirmed",
   "cd98cd827": "1|Reported",
   "c11de6e3e": "1|Confirmed",
-  "cdf7269ca": "1|Reported"
+  "cdf7269ca": "1|Reported",
+  "c6e30954c": "1|Reported",
+  "cf331f5e5": "1|Reported"
  }
 }

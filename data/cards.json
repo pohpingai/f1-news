@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T21:33:22Z",
+ "updated": "2026-12-19T07:25:00Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
   "date": "2026-12-19",
-  "text": "Ferrari's leadership shake-up dominates the day, with Fred Vasseur breaking his silence after leaving and reports that a successor has been identified and offered the role.",
-  "written": "2026-12-18T21:33:22Z"
+  "text": "Ferrari's Fred Vasseur has left the team, with the CEO addressing his replacement, while Cadillac opened its US factory building GM engines for 2030.",
+  "written": "2026-12-19T07:25:00Z"
  },
  "cards": [
   {
@@ -25,6 +25,79 @@
    "disagreement": "",
    "label": "Opinion",
    "updated": "2026-12-10T06:05:06Z"
+  },
+  {
+   "id": "cf331f5e5",
+   "created": "2026-12-19T07:25:00Z",
+   "stories": [
+    {
+     "title": "Lewis Hamilton Ferrari contract missing key Michael Schumacher element, says Ralf",
+     "source": "PlanetF1",
+     "date": "2026-12-19T07:06:15Z",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-michael-schumacher-number-one-ralf-schumacher",
+     "snippet": "\"I really can’t explain why Lewis Hamilton doesn’t have something like that in his contract...\""
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Ralf Schumacher questions Lewis Hamilton's Ferrari contract terms",
+   "summary": "Ralf Schumacher says he cannot explain why Lewis Hamilton's Ferrari contract lacks a key element found in Michael Schumacher's deal. The comments are from a PlanetF1 round-up.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-19T07:25:00Z"
+  },
+  {
+   "id": "cc40c485e",
+   "created": "2026-12-18T21:33:22Z",
+   "stories": [
+    {
+     "title": "Axed Ferrari F1 chief 'convinced Lewis Hamilton to start on the wrong tyres', costing him race win",
+     "source": "GPFans",
+     "date": "2026-12-18T19:51:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/",
+     "snippet": "The F1 chief axed by Ferrari on Friday reportedly played a pivotal role in accidentally preventing a Lewis Hamilton victory."
+    },
+    {
+     "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-19T06:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
+     "snippet": "The F1 chief axed by Ferrari on Friday reportedly played a pivotal role in accidentally preventing a Lewis Hamilton race victory."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-19T07:25:00Z",
+     "added": [
+      "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/"
+     ],
+     "joined_existing": true,
+     "reason": "Both GPFans articles report the same claim that the axed Ferrari chief's tyre call cost Lewis Hamilton a race victory."
+    }
+   ],
+   "title": "Axed Ferrari chief reportedly steered Hamilton onto wrong tyres",
+   "summary": "The Ferrari chief axed on Friday reportedly convinced Lewis Hamilton to start on the wrong tyres, costing him a race win. A second GPFans report repeats the same claim and also frames Christian Horner as backed for the top job.",
+   "disagreement": "",
+   "label": "Rumour",
+   "updated": "2026-12-19T07:25:00Z"
+  },
+  {
+   "id": "c6e30954c",
+   "created": "2026-12-19T07:25:00Z",
+   "stories": [
+    {
+     "title": "Toto Wolff hits out at ‘absurd’ abuse in ‘harsh reminder’ for Kimi Antonelli",
+     "source": "PlanetF1",
+     "date": "2026-12-19T06:02:59Z",
+     "link": "https://www.planetf1.com/news/toto-wolff-absurd-abuse-kimi-antonelli-video",
+     "snippet": "Kimi Antonelli received online criticism after a video message was played at a political event."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Toto Wolff condemns online abuse aimed at Kimi Antonelli",
+   "summary": "Wolff hit out at what he called 'absurd' abuse of Kimi Antonelli, describing it as a harsh reminder. The criticism followed a video message played at a political event.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-19T07:25:00Z"
   },
   {
    "id": "cdf7269ca",
@@ -125,25 +198,6 @@
    "summary": "General Motors' new US facility that will build the works F1 engine for Cadillac from 2030 has officially opened. The site is part of GM Performance Power Units, a joint venture with TWG.",
    "disagreement": "",
    "label": "Confirmed",
-   "updated": "2026-12-18T21:33:22Z"
-  },
-  {
-   "id": "cc40c485e",
-   "created": "2026-12-18T21:33:22Z",
-   "stories": [
-    {
-     "title": "Axed Ferrari F1 chief 'convinced Lewis Hamilton to start on the wrong tyres', costing him race win",
-     "source": "GPFans",
-     "date": "2026-12-18T19:51:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/",
-     "snippet": "The F1 chief axed by Ferrari on Friday reportedly played a pivotal role in accidentally preventing a Lewis Hamilton victory."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Axed Ferrari chief reportedly steered Hamilton onto wrong tyres",
-   "summary": "A report claims the Ferrari chief axed on Friday convinced Lewis Hamilton to start on the wrong tyres. The report says this cost Hamilton a race win.",
-   "disagreement": "",
-   "label": "Rumour",
    "updated": "2026-12-18T21:33:22Z"
   },
   {
@@ -40815,20 +40869,6 @@
      "date": "2026-11-21T08:58:00Z",
      "link": "https://www.gpfans.com/en/f1-news/1093126/f1-charles-leclerc-journalist-ban-criticism-controversial-daily-mail/",
      "snippet": "Charles Leclerc has responded to one of the more unexpected controversies in F1 this year, a British journalist having his accreditation revoked for the final three races of the season for a column…"
-    },
-    {
-     "title": "Charles Leclerc speaks out on F1 journalist ban controversy after article criticism",
-     "source": "Crash.net",
-     "date": "2026-11-19T06:34:24Z",
-     "link": "https://www.crash.net/f1/news/1110180/1/charles-leclerc-speaks-out-f1-journalist-ban-controversy-after-article-criticism",
-     "snippet": "Charles Leclerc addresses an F1 journalist being banned by the FIA for criticising the Ferrari driver."
-    },
-    {
-     "title": "Charles Leclerc responds as journalist faces FIA repercussions over article commentary",
-     "source": "PlanetF1",
-     "date": "2026-11-19T07:12:55Z",
-     "link": "https://www.planetf1.com/news/charles-leclerc-journalist-banned",
-     "snippet": "\"I was quite surprised by the choice of words...\""
     }
    ],
    "merge_reasons": [
@@ -41886,20 +41926,6 @@
    "created": "2026-11-19T01:40:57Z",
    "stories": [
     {
-     "title": "Our verdict on Cadillac keeping Bottas over Herta for F1 2027",
-     "source": "The Race",
-     "date": "2026-11-18T21:33:27Z",
-     "link": "https://www.the-race.com/formula-1/our-verdict-on-cadillac-keeping-bottas-over-herta-for-f1-2027/",
-     "snippet": "Colton Herta has his superlicence, but Cadillac's committed to Valtteri Bottas for 2027. Here's our take on the decision"
-    },
-    {
-     "title": "Cadillac confirm Bottas will remain with the team in 2027",
-     "source": "Formula1.com",
-     "date": "2026-11-19T01:40:53Z",
-     "link": "https://www.formula1.com/en/latest/article/cadillac-confirm-bottas-will-remain-with-the-team-in-2027.2FzTQfliXlMixOPFUMpPB4",
-     "snippet": "Cadillac have completed their 2027 driver line-up, with Valtteri Bottas set to continue racing alongside Sergio Perez."
-    },
-    {
      "title": "'We can get rid of the noise' – Bottas after future confirmed",
      "source": "Formula1.com",
      "date": "2026-11-19T09:50:45Z",
@@ -41940,13 +41966,6 @@
      "date": "2026-11-20T21:57:00Z",
      "link": "https://www.gpfans.com/en/f1-news/1093092/valtteri-bottas-2027-cadillac-seat-announcement-really-unnecessary/",
      "snippet": "Valtteri Bottas WILL remain in F1 in 2027, but the Finnish star has been unimpressed by recent speculation about his future."
-    },
-    {
-     "title": "Valtteri Bottas makes feelings clear on Colton Herta rumours after Cadillac announcement",
-     "source": "PlanetF1",
-     "date": "2026-11-19T06:50:33Z",
-     "link": "https://www.planetf1.com/news/valtteri-bottas-colton-herta-cadillac-f1-2027-announcement",
-     "snippet": "Colton Herta was heavily linked with Valtteri Bottas's seat for 2027."
     }
    ],
    "merge_reasons": [
@@ -43959,13 +43978,6 @@
    "created": "2026-11-19T01:40:57Z",
    "stories": [
     {
-     "title": "Oliver Bearman frustrated by Haas contract delay as F1 2027 uncertainty continues",
-     "source": "PlanetF1",
-     "date": "2026-11-19T01:24:33Z",
-     "link": "https://www.planetf1.com/news/oliver-bearman-frustrated-by-haas-contract-delay-as-f1-2027-uncertainty-continues",
-     "snippet": "Oliver Bearman has made his frustration clear over his F1 2027 future, insisting there is no excuse for still being without a signed contract with two races remaining..."
-    },
-    {
      "title": "Bearman frustrated by delay in confirming Haas future",
      "source": "Formula1.com",
      "date": "2026-11-19T09:50:45Z",
@@ -45082,20 +45094,6 @@
    "created": "2026-11-22T13:59:15Z",
    "stories": [
     {
-     "title": "Verstappen isn't a fan of F1's 2027 biometric data plan",
-     "source": "The Race",
-     "date": "2026-11-19T06:13:10Z",
-     "link": "https://www.the-race.com/formula-1/f1-2027-biometric-data-plan-whoop-max-verstappen-not-a-fan/",
-     "snippet": "F1 is going to introduce biometric data into its broadcast package next year - but Max Verstappen doesn't want anything to do with it"
-    },
-    {
-     "title": "Max Verstappen on F1's WHOOP plan: \"It's nobody's business, I don't even know my heart rate\"",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T07:00:10Z",
-     "link": "https://www.motorsport.com/f1/news/max-verstappen-on-f1s-whoop-plan-its-nobodys-business-i-dont-even-know-my-heart-rate/10875480/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Ahead of the Las Vegas Grand Prix, Formula 1 announced a partnership with WHOOP. A number of drivers will wear the company's health trackers, with their data being shown live during TV broadcasts in…"
-    },
-    {
      "title": "Why Max Verstappen won’t be involved in F1’s new driver health data plan after WHOOP partnership",
      "source": "Crash.net",
      "date": "2026-11-19T07:49:02Z",
@@ -45152,27 +45150,6 @@
    "id": "ca4a6373e",
    "created": "2026-11-22T13:59:15Z",
    "stories": [
-    {
-     "title": "Why 'disappointed' Bearman still doesn’t have 2027 F1 deal",
-     "source": "The Race",
-     "date": "2026-11-19T02:04:50Z",
-     "link": "https://www.the-race.com/formula-1/ollie-bearman-strange-ferrari-f1-contract-situation-2027/",
-     "snippet": "Ollie Bearman is \"disappointed\" he is still without a confirmed 2027 F1 deal as his Ferrari future has become clouded by what he admits is a \"strange\" situation"
-    },
-    {
-     "title": "\"Disappointed\" and \"no excuses\" – Oliver Bearman frustrated by lack of 2027 F1 contract",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T04:02:45Z",
-     "link": "https://www.motorsport.com/f1/news/oliver-bearman-disappointed-and-frustrated-by-2027-f1-contract-delay-no-excuses/10875398/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Following confirmation that Liam Lawson and Valtteri Bottas will remain on the grid, only one seat formally remains vacant for the 2027 Formula 1 season. It is the Haas seat currently occupied by…"
-    },
-    {
-     "title": "Ollie Bearman “quite disappointed” by “strange” Ferrari contract situation amid Haas F1 2027 delay",
-     "source": "Crash.net",
-     "date": "2026-11-19T05:26:54Z",
-     "link": "https://www.crash.net/f1/news/1110178/1/ollie-bearman-quite-disappointed-strange-ferrari-contract-situation",
-     "snippet": "Ollie Bearman admits his lack of clarity over his F1 future is \"strange\" and disappointing."
-    },
     {
      "title": "People in the team are asking why my 2027 deal hasn’t been announced – Bearman | Formula 1",
      "source": "RaceFans",
@@ -45262,13 +45239,6 @@
    "created": "2026-11-22T13:59:15Z",
    "stories": [
     {
-     "title": "Lando Norris jokes he \"found the limit of a champagne bottle\" in Brazil podium mishap",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T03:14:46Z",
-     "link": "https://www.motorsport.com/f1/news/lando-norris-jokes-he-found-the-limit-of-a-champagne-bottle-in-brazil-podium-mishap/10875414/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "2025 Formula 1 champion Lando Norris has joked about how he \"found the limit of a champagne bottle\" for the first time in his career during his chaotic podium celebrations at the Brazilian Grand…"
-    },
-    {
      "title": "Lando Norris on Brazil podium celebration mishap: “Not my finest couple of seconds”",
      "source": "Crash.net",
      "date": "2026-11-19T08:12:14Z",
@@ -45335,13 +45305,6 @@
    "id": "cef33f88c",
    "created": "2026-11-22T13:59:15Z",
    "stories": [
-    {
-     "title": "Verstappen 'trusts' F1 over Middle East decision",
-     "source": "BBC Sport",
-     "date": "2026-11-19T07:11:36Z",
-     "link": "https://www.bbc.co.uk/sport/formula1/articles/c6n0l14rjlw4o?at_medium=RSS&at_campaign=rss",
-     "snippet": "Max Verstappen says he trusts in Formula 1 after their decision to end the season in the Middle East, despite the ongoing conflicts in the area."
-    },
     {
      "title": "Verstappen trusts F1 chiefs over plan to proceed with Middle East races",
      "source": "Sky Sports",
@@ -45442,639 +45405,6 @@
    "updated": "2026-11-22T13:59:15Z"
   },
   {
-   "id": "cca046e30",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Fernando Alonso to miss Las Vegas Grand Prix FP1 as Aston Martin reserve steps in",
-     "source": "PlanetF1",
-     "date": "2026-11-19T05:24:31Z",
-     "link": "https://www.planetf1.com/news/fernando-alonso-aston-martin-las-vegas-grand-prix-2026-fp1",
-     "snippet": "Fernando Alonso will sit out FP1 in Las Vegas."
-    },
-    {
-     "title": "Aston Martin confirm driver switch at Las Vegas Grand Prix",
-     "source": "GPFans",
-     "date": "2026-11-19T07:12:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093039/f1-aston-martin-las-vegas-grand-prix-fernando-alonso-jak-crawford-switch/",
-     "snippet": "Aston Martin have confirmed that, for the fifth time this season, Jak Crawford will get to drive in FP1 at the Las Vegas Grand Prix this weekend."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-22T13:59:15Z",
-     "added": [
-      "https://www.planetf1.com/news/fernando-alonso-aston-martin-las-vegas-grand-prix-2026-fp1",
-      "https://www.gpfans.com/en/f1-news/1093039/f1-aston-martin-las-vegas-grand-prix-fernando-alonso-jak-crawford-switch/"
-     ],
-     "joined_existing": false,
-     "reason": "Both report the same Aston Martin confirmation that Jak Crawford will drive in place of Alonso in Las Vegas FP1."
-    }
-   ],
-   "title": "Jak Crawford to drive Aston Martin in Las Vegas FP1 for Alonso",
-   "summary": "Aston Martin has confirmed Fernando Alonso will miss first practice at the Las Vegas Grand Prix. Reserve driver Jak Crawford will take his place, the fifth such FP1 driver switch this season.",
-   "disagreement": "",
-   "label": "Confirmed",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c030dbc13",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Everything we learned from day one at F1's Las Vegas GP",
-     "source": "The Race",
-     "date": "2026-11-19T07:09:32Z",
-     "link": "https://www.the-race.com/formula-1/everything-we-learned-from-day-one-at-f1s-las-vegas-gp/",
-     "snippet": "F1's Las Vegas Grand Prix weekend kicked off with a 2027 driver announcement and plenty of revelations"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Everything learned from day one at the Las Vegas Grand Prix",
-   "summary": "A round-up covers the Las Vegas Grand Prix weekend opening, which began with a 2027 driver announcement. It highlights several other revelations from the day.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "cd6643857",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Isack Hadjar reveals why he cannot follow Max Verstappen into racing outside F1",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T07:05:34Z",
-     "link": "https://www.motorsport.com/f1/news/isack-hadjar-reveals-why-he-cannot-follow-max-verstappen-into-racing-outside-f1/10875493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Red Bull Formula 1 driver Isack Hadjar says he would love to race in other categories during the off-season, but admits he does not \"have enough money\" to do so yet. Several of Hadjar's rivals…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Hadjar says he lacks money to race outside F1 in off-season",
-   "summary": "Isack Hadjar says he would love to race in other categories during the off-season. He admits he does not yet have enough money to do so.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "cc59dbcda",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Hamilton: No trust problem with Ferrari team",
-     "source": "Sky Sports",
-     "date": "2026-11-19T06:00:00Z",
-     "link": "https://www.skysports.com/f1/news/12433/13613635/lewis-hamilton-denies-lack-of-trust-with-ferrari-after-ignoring-instructions-from-pit-wall-twice-in-recent-races",
-     "snippet": "Lewis Hamilton has insisted there is no lack of trust between himself and his Ferrari team despite having overridden orders from the pit wall twice in recent races."
-    },
-    {
-     "title": "No trust problem with Ferrari team - Hamilton",
-     "source": "BBC Sport",
-     "date": "2026-11-19T06:56:13Z",
-     "link": "https://www.bbc.co.uk/sport/formula1/articles/cr8683z1wdp2o?at_medium=RSS&at_campaign=rss",
-     "snippet": "Lewis Hamilton says Ferrari are \"super united\" despite two recent incidents in which the British driver ignored a team call to pit for fresh tyres."
-    },
-    {
-     "title": "Lewis Hamilton denies broken trust with Ferrari despite twice overruling strategy",
-     "source": "Crash.net",
-     "date": "2026-11-19T07:01:03Z",
-     "link": "https://www.crash.net/f1/news/1110181/1/lewis-hamilton-denies-broken-trust-ferrari-despite-twice-overruling-strategy",
-     "snippet": "Lewis Hamilton insists the trust remains between himself and the Ferrari pit wall."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-22T13:59:15Z",
-     "added": [
-      "https://www.skysports.com/f1/news/12433/13613635/lewis-hamilton-denies-lack-of-trust-with-ferrari-after-ignoring-instructions-from-pit-wall-twice-in-recent-races",
-      "https://www.bbc.co.uk/sport/formula1/articles/cr8683z1wdp2o?at_medium=RSS&at_campaign=rss",
-      "https://www.crash.net/f1/news/1110181/1/lewis-hamilton-denies-broken-trust-ferrari-despite-twice-overruling-strategy"
-     ],
-     "joined_existing": false,
-     "reason": "All three report Hamilton's comments denying a trust problem with Ferrari after the overruled team calls."
-    }
-   ],
-   "title": "Hamilton insists there is no trust problem with Ferrari",
-   "summary": "Lewis Hamilton says there is no lack of trust between himself and Ferrari despite overriding pit wall orders twice. He describes the team as 'super united'.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c21d6607f",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Charles Leclerc brands Brazil penalty for Liam Lawson contact \"a bit harsh\"",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T06:39:03Z",
-     "link": "https://www.motorsport.com/f1/news/charles-leclerc-brazil-penalty-for-liam-lawson-contact-was-a-bit-harsh/10875477/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Ferrari Formula 1 driver Charles Leclerc has branded his five-second penalty that cost him seventh place at the Brazilian Grand Prix as \"harsh\", arguing that his contact with Racing Bulls driver Liam…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Leclerc calls Brazil penalty for Lawson contact 'a bit harsh'",
-   "summary": "Charles Leclerc says his five-second penalty at the Brazilian Grand Prix, which cost him seventh, was harsh. He argues his contact with Liam Lawson did not justify it.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c991479f6",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Sainz won’t tolerate “being a test driver on grand prix weekends” for long | Formula 1",
-     "source": "RaceFans",
-     "date": "2026-11-19T06:35:51Z",
-     "link": "https://www.racefans.net/2026/11/19/sainz-wont-tolerate-being-a-test-driver-on-grand-prix-weekends-for-long/",
-     "snippet": "Carlos Sainz Jnr said this has been his first season where even a perfect performance is unlikely to result in a points finish."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Sainz says he won't tolerate being a test driver on GP weekends",
-   "summary": "Carlos Sainz says this has been his first season where even a perfect performance is unlikely to earn points. He says he will not tolerate being a test driver on grand prix weekends for long.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c394fd2b8",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Charles Leclerc reveals the gadget he’s been \"hiding\" in his Ferrari",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T06:33:52Z",
-     "link": "https://www.motorsport.com/f1/news/charles-leclerc-admits-he-has-already-been-wearing-whoop-in-his-ferrari-f1-car/10875473/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Charles Leclerc has revealed that he has already been wearing a WHOOP fitness tracker while driving his Ferrari, and says he has \"nothing to hide\" as Formula 1 prepares to put drivers' heart rates on…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Leclerc reveals he has been wearing a WHOOP tracker in his Ferrari",
-   "summary": "Charles Leclerc says he has already been wearing a WHOOP fitness tracker while driving. He says he has 'nothing to hide' as F1 prepares to show drivers' heart rates.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c45ec56e4",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "F1 drivers back return of 'very cool' V8 engines in the future",
-     "source": "Sky Sports",
-     "date": "2026-11-19T06:30:00Z",
-     "link": "https://www.skysports.com/f1/news/12433/13613632/formula-1-drivers-back-return-of-very-cool-v8-engines-in-the-future-ahead-of-las-vegas-grand-prix",
-     "snippet": "Formula 1's drivers appear to be unanimous with the prospect of V8 engine returning to the sport in the 2030s."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "F1 drivers back the return of 'very cool' V8 engines",
-   "summary": "Formula 1 drivers appear unanimous in welcoming the return of V8 engines in the future. The reaction follows the FIA's agreed plans for 2030.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c8998357e",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Russell explains why he chose not to use Mercedes’ turbo upgrade in Las Vegas | Formula 1",
-     "source": "RaceFans",
-     "date": "2026-11-19T06:21:26Z",
-     "link": "https://www.racefans.net/2026/11/19/russell-explains-why-he-chose-not-to-use-mercedes-turbo-upgrade-in-las-vegas/",
-     "snippet": "George Russell isn't using Mercedes' new turbo this weekend because he would have to take another grid penalty."
-    },
-    {
-     "title": "George Russell to miss out on Mercedes upgrade as Oscar Piastri takes major grid penalty - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-11-19T06:27:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093041/f1-news-today-george-russell-miss-mercedes-upgrade-oscar-piastri-major-grid-penalty/",
-     "snippet": "Mercedes have confirmed that they will, finally, bring an ADUO enabled engine upgrade to the Las Vegas Grand Prix."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-22T13:59:15Z",
-     "added": [
-      "https://www.racefans.net/2026/11/19/russell-explains-why-he-chose-not-to-use-mercedes-turbo-upgrade-in-las-vegas/",
-      "https://www.gpfans.com/en/f1-news/1093041/f1-news-today-george-russell-miss-mercedes-upgrade-oscar-piastri-major-grid-penalty/"
-     ],
-     "joined_existing": false,
-     "reason": "Both report the Mercedes upgrade in Las Vegas and how it affects Russell's grid position."
-    }
-   ],
-   "title": "Russell skips Mercedes upgrade to avoid a grid penalty in Vegas",
-   "summary": "Mercedes is bringing an ADUO-enabled engine upgrade to Las Vegas, but George Russell is not using the new turbo. Russell says he would otherwise take another grid penalty, while Oscar Piastri takes a major grid penalty.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "ca289c4d2",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Max Verstappen calls Las Vegas GP energy management ‘painful’ in Red Bull simulator",
-     "source": "PlanetF1",
-     "date": "2026-11-19T06:24:43Z",
-     "link": "https://www.planetf1.com/news/max-verstappen-las-vegas-gp-energy-problem",
-     "snippet": "Max Verstappen wasn't impressed by what the Las Vegas circuit has in store for the current F1 power units..."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Verstappen calls Las Vegas energy management 'painful' in simulator",
-   "summary": "Max Verstappen says the energy management demands of the Las Vegas circuit are painful for current F1 power units. He gave the verdict after running in the Red Bull simulator.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c4fe24e9f",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Red Bull F1 e-bike in Max Verstappen's Suzuka livery hits the Las Vegas Strip",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T06:19:26Z",
-     "link": "https://www.motorsport.com/f1/news/red-bull-f1-e-bike-in-max-verstappens-suzuka-livery-hits-the-las-vegas-strip/10875470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Red Bull fans in Las Vegas this weekend can ride home on a piece of Max Verstappen's 2025 season, with the team's official e-bike going on sale at a pop-up shop on the Strip. Californian electric…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Red Bull e-bike in Suzuka livery goes on sale in Las Vegas",
-   "summary": "Red Bull's official e-bike, styled in Max Verstappen's Suzuka livery, is on sale at a pop-up shop on the Las Vegas Strip. The bike is a nod to his 2025 season.",
-   "disagreement": "",
-   "label": "Confirmed",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c3465e855",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Kimi Antonelli: Yo-yo racing to return at F1 Las Vegas GP",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T06:04:49Z",
-     "link": "https://www.motorsport.com/f1/news/kimi-antonelli-yo-yo-racing-to-return-at-f1-las-vegas-gp/10875460/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Formula 1 world champion Kimi Antonelli has predicted the return of “yo-yo” racing at this weekend’s Las Vegas Grand Prix thanks to its low-downforce characteristics. The new-for-2026 regulations…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Antonelli predicts yo-yo racing at Las Vegas GP",
-   "summary": "Kimi Antonelli predicts a return of 'yo-yo' racing at the Las Vegas Grand Prix. He links this to the low-downforce characteristics of the 2026 regulations.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "ca2c2fe6b",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Fernando Alonso rules out staying in F1 for V8 return: \"16 years of pure racing lost\"",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T03:50:06Z",
-     "link": "https://www.motorsport.com/f1/news/fernando-alonso-rules-out-staying-in-f1-for-v8-return-16-years-of-pure-racing-lost/10875410/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Although the FIA's formal confirmation on Tuesday was only online for a few minutes before being temporarily taken down again, it is clear to everyone in the paddock that V8 engines will return to…"
-    },
-    {
-     "title": "Alonso won't stay for V8 return: \"F1 has lost 16 years of pure racing\"",
-     "source": "Autosport",
-     "date": "2026-11-19T03:53:45Z",
-     "link": "https://www.autosport.com/f1/news/alonso-wont-stay-for-v8-return-f1-has-lost-16-years-of-pure-racing/10875426/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "snippet": "Although the FIA's formal confirmation on Tuesday was only online for a few minutes before being temporarily taken down again, it is clear to everyone in the paddock that V8 engines will return to…"
-    },
-    {
-     "title": "Fernando Alonso rules out staying in F1 for V8 return: “It’s frustrating”",
-     "source": "Crash.net",
-     "date": "2026-11-19T06:01:33Z",
-     "link": "https://www.crash.net/f1/news/1110179/1/fernando-alonso-rules-out-staying-f1-v8-return-its-frustrating",
-     "snippet": "Fernando Alonso confirms he will not be around to enjoy the return of V8 engines in F1."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-22T13:59:15Z",
-     "added": [
-      "https://www.motorsport.com/f1/news/fernando-alonso-rules-out-staying-in-f1-for-v8-return-16-years-of-pure-racing-lost/10875410/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.autosport.com/f1/news/alonso-wont-stay-for-v8-return-f1-has-lost-16-years-of-pure-racing/10875426/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "https://www.crash.net/f1/news/1110179/1/fernando-alonso-rules-out-staying-f1-v8-return-its-frustrating"
-     ],
-     "joined_existing": false,
-     "reason": "All three report Alonso's comments that he will not remain in F1 for the V8 return."
-    }
-   ],
-   "title": "Alonso rules out staying in F1 for the V8 engine return",
-   "summary": "Fernando Alonso has said he will not stay in F1 to see the return of V8 engines. He says the sport has lost 16 years of pure racing and calls the situation frustrating.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "cd48f1453",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Why Verstappen's ideal F1 rules would make some circuits off-limits",
-     "source": "Autosport",
-     "date": "2026-11-19T06:00:15Z",
-     "link": "https://www.autosport.com/f1/news/max-verstappen-if-they-let-me-write-the-rules-f1-wouldnt-be-allowed-in-certain-places/10875462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "snippet": "Although the FIA's announcement was only online for five minutes, there is no doubt in the paddock that V8 engines will return to Formula 1. An agreement in principle has been reached on a 2.1-litre…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Why Verstappen's ideal F1 rules would make some circuits off-limits",
-   "summary": "An analysis looks at Max Verstappen's ideal F1 rules and how they would rule out some circuits. It follows the agreement in principle on a 2.1-litre V8 engine.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "cfc59a178",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Beating Red Bull to third place matters, says Norris: “It’s a hell of a lot of money” | Formula 1",
-     "source": "RaceFans",
-     "date": "2026-11-19T05:59:40Z",
-     "link": "https://www.racefans.net/2026/11/19/beating-red-bull-to-third-place-matters-says-norris-its-a-hell-of-a-lot-of-money/",
-     "snippet": "Lando Norris says taking third place in the constructors' championship matters because it means more bonus money for the teams' staff."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Norris says beating Red Bull to third matters for bonus money",
-   "summary": "Lando Norris says finishing third in the constructors' championship matters because it brings more bonus money for team staff. He called it 'a hell of a lot of money'.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c85a22c50",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Max Verstappen: \"If they let me write the rules, F1 wouldn’t be allowed in certain places\"",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T05:49:22Z",
-     "link": "https://www.motorsport.com/f1/news/max-verstappen-if-they-let-me-write-the-rules-f1-wouldnt-be-allowed-in-certain-places/10875445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Although the FIA's announcement was only online for five minutes, there is no doubt in the paddock that V8 engines will return to Formula 1. An agreement in principle has been reached on a 2.1-litre…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Verstappen says F1 wouldn't race in certain places under his rules",
-   "summary": "Max Verstappen says that if he wrote the rules, F1 would not be allowed in certain places. The comments came after an agreement in principle on a 2.1-litre V8 engine.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c8af35fc4",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Liam Lawson lifts lid on ‘background conversations’ after Racing Bulls contract delay",
-     "source": "PlanetF1",
-     "date": "2026-11-19T03:58:32Z",
-     "link": "https://www.planetf1.com/news/liam-lawson-racing-bulls-f1-2027-contract-delay",
-     "snippet": "\"An intense few weeks overall.\""
-    },
-    {
-     "title": "Liam Lawson had little doubt he would remain for F1 2027 amid Nikola Tsolov talk",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T05:20:57Z",
-     "link": "https://www.motorsport.com/f1/news/liam-lawson-had-little-doubt-he-would-remain-for-f1-2027-amid-nikola-tsolov-talk/10875438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Liam Lawson has confirmed he had little doubt that he would remain on the Formula 1 grid for 2027 after recently extending his Racing Bulls contract. The 24-year-old and rookie team-mate Arvid…"
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-22T13:59:15Z",
-     "added": [
-      "https://www.planetf1.com/news/liam-lawson-racing-bulls-f1-2027-contract-delay",
-      "https://www.motorsport.com/f1/news/liam-lawson-had-little-doubt-he-would-remain-for-f1-2027-amid-nikola-tsolov-talk/10875438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-     ],
-     "joined_existing": false,
-     "reason": "Both report Lawson's comments on his 2027 Racing Bulls contract after the extension."
-    }
-   ],
-   "title": "Lawson had little doubt of 2027 Racing Bulls seat after extension",
-   "summary": "Liam Lawson says he had little doubt he would stay on the grid for 2027 after extending his Racing Bulls contract. He also spoke of 'background conversations' and an intense few weeks.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c6c479ba2",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Sergio Perez bullish on pushing Cadillac forward in F1: \"Some people were just happy to be here\"",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T04:35:22Z",
-     "link": "https://www.motorsport.com/f1/news/sergio-perez-bullish-on-pushing-cadillac-forward-in-f1-some-people-were-just-happy-to-be-here/10875430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "There is one common enemy in Formula 1, and that is time. For veterans in the autumn of their career, that's not just the time on the stopwatch, but also the years going by without competing at the…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Perez says Cadillac must push forward in F1",
-   "summary": "Sergio Perez says he is bullish about pushing Cadillac forward in Formula 1. He says some people were just happy to be there.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c84593e39",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Lewis Hamilton on his card collection: \"I'm 41 years old and I love Pokémon\"",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T03:51:03Z",
-     "link": "https://www.motorsport.com/f1/news/im-41-years-old-and-i-love-pokemon-lewis-hamilton-on-his-card-collection/10875423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Lewis Hamilton has admitted that his love of collecting Pokémon cards has survived well into his adult life after a trip to buy packs for the youngest members of his family turned into a car full of…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Hamilton says he still loves collecting Pokémon cards at 41",
-   "summary": "Lewis Hamilton has said his love of Pokémon card collecting has lasted into adulthood. He described a trip to buy packs for his family that turned into a car full of cards.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c8b1978f5",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Lando Norris names George Russell as F1's next James Bond",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T03:32:45Z",
-     "link": "https://www.motorsport.com/f1/news/lando-norris-names-george-russell-as-f1s-next-james-bond/10875421/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Lando Norris thinks George Russell would be the Formula 1 driver best suited to play James Bond, and says the Mercedes driver would even give up racing for the role. The question came days after…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Norris names Russell as F1's ideal James Bond",
-   "summary": "Lando Norris believes George Russell would be the best F1 driver to play James Bond. He says Russell would even give up racing for the role.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "ca727ef8d",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "LISA becomes first artist to design F1 clothing collection",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T03:30:24Z",
-     "link": "https://www.motorsport.com/f1/news/lisa-becomes-first-artist-to-design-f1-clothing-collection/10875419/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "LISA has become the first artist to design a Formula 1 clothing range, with her 'Pretty Fast' collection going on sale around the world today. The Thai singer, who made her name in K-pop group…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "LISA becomes first artist to design an F1 clothing collection",
-   "summary": "Thai singer LISA has designed a Formula 1 clothing range called 'Pretty Fast'. The collection goes on sale worldwide.",
-   "disagreement": "",
-   "label": "Confirmed",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c22e835e4",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Lance Stroll warns Honda power deficit could make his Las Vegas GP ‘almost dangerous’",
-     "source": "PlanetF1",
-     "date": "2026-11-19T03:21:53Z",
-     "link": "https://www.planetf1.com/news/lance-stroll-honda-power-deficit-las-vegas-warning",
-     "snippet": "Lance Stroll expects a difficult Las Vegas Grand Prix, with Honda's lack of power so severe that he fears it could become dangerous..."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Stroll warns Honda power deficit could make Vegas GP dangerous",
-   "summary": "Lance Stroll expects a difficult Las Vegas Grand Prix because of Honda's lack of power. He says the deficit could make the race almost dangerous.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c70f2813a",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Lando Norris on \"GTA VI\": \"I wasn't allowed to play it when I was younger\"",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T03:06:56Z",
-     "link": "https://www.motorsport.com/f1/news/lando-norris-on-gta-6-i-wasnt-allowed-to-play-it-when-i-was-younger/10875412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Lando Norris admits he won't be playing Grand Theft Auto VI during Formula 1's final triple-header of the season while also revealing that he wasn't allowed to play the popular franchise when he was…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Norris says he won't play GTA VI during final triple-header",
-   "summary": "Lando Norris says he will not be playing Grand Theft Auto VI during F1's final triple-header. He also revealed he was not allowed to play the franchise when he was younger.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c712ec92b",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "LEGO reveals Speed Champions sets for all 2026 F1 drivers and teams",
-     "source": "Motorsport.com",
-     "date": "2026-11-19T02:22:38Z",
-     "link": "https://www.motorsport.com/f1/news/lego-reveals-speed-champions-sets-for-all-2026-f1-drivers-and-teams/10875401/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Toy giant LEGO has announced it will produce all 2026 F1 cars and 22 drivers in minifigure form, as it hosts its latest exhibition race in Las Vegas. Off the back of its partnership first launched in…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "LEGO to release Speed Champions sets for all 2026 F1 drivers",
-   "summary": "LEGO has announced it will produce all 2026 F1 cars and 22 drivers as minifigures. The reveal came as LEGO hosted an exhibition race in Las Vegas.",
-   "disagreement": "",
-   "label": "Confirmed",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c891fd077",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Fernando Alonso admits Dakar Rally plans were linked to potential F1 retirement",
-     "source": "PlanetF1",
-     "date": "2026-11-19T02:19:50Z",
-     "link": "https://www.planetf1.com/news/fernando-alonso-dakar-rally-f1-retirement",
-     "snippet": "\"I love competing. I love competing in race cars that you go on throttle and you have power.\""
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Alonso links Dakar Rally plans to possible F1 retirement",
-   "summary": "Fernando Alonso admits his Dakar Rally plans were connected to a potential retirement from F1. He says he loves competing in race cars with throttle and power.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c160db518",
-   "created": "2026-11-19T01:40:57Z",
-   "stories": [
-    {
-     "title": "LIVE COVERAGE: Build-up ahead of the Las Vegas GP",
-     "source": "Formula1.com",
-     "date": "2026-11-19T01:40:53Z",
-     "link": "https://www.formula1.com/en/latest/article/live-coverage-wednesday-build-up-in-las-vegas-2026.MqDte4ggZDt3kjYNJ0CvS",
-     "snippet": "Live coverage of all the build-up ahead of the 2026 Las Vegas Grand Prix weekend."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Live coverage of Las Vegas Grand Prix build-up",
-   "summary": "Formula 1 is running live coverage of the build-up to the 2026 Las Vegas Grand Prix weekend. The coverage runs ahead of the race weekend.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-19T01:40:57Z"
-  },
-  {
-   "id": "cd3d7f838",
-   "created": "2026-11-19T01:40:57Z",
-   "stories": [
-    {
-     "title": "Best value early bets for the Las Vegas Grand Prix",
-     "source": "Formula1.com",
-     "date": "2026-11-19T01:40:53Z",
-     "link": "https://www.formula1.com/en/latest/article/best-value-early-bets-to-consider-for-the-las-vegas-grand-prix.G1YHN2K36iO2K2PxC7zjh",
-     "snippet": "We've assessed the latest betting markets and picked the early bets offering the best value at the Las Vegas Strip Circuit."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Best value early bets for the Las Vegas Grand Prix",
-   "summary": "Formula 1 has assessed the latest betting markets for the Las Vegas Grand Prix. It picks the early bets offering the best value at the Strip Circuit.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-19T01:40:57Z"
-  },
-  {
-   "id": "c66509511",
-   "created": "2026-11-19T01:40:57Z",
-   "stories": [
-    {
-     "title": "Honda explains battery problems after revealing expected Brazilian GP issue",
-     "source": "PlanetF1",
-     "date": "2026-11-18T23:31:17Z",
-     "link": "https://www.planetf1.com/news/honda-lance-stroll-battery-issue-expected-brazilian-gp",
-     "snippet": "Honda anticipated the issue found in Lance Stroll's Brazilian GP battery, but admits it still needs to establish the exact root cause..."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Honda explains battery problems after anticipated Brazilian GP issue",
-   "summary": "Honda says it anticipated the battery issue found in Lance Stroll's Brazilian Grand Prix car. It still needs to establish the exact root cause.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-19T01:40:57Z"
-  },
-  {
    "id": "c3f75be0a",
    "created": "2026-11-17T07:14:21Z",
    "stories": [
@@ -46124,51 +45454,6 @@
   }
  ],
  "decisions": [
-  {
-   "time": "2026-11-19T01:40:57Z",
-   "items": [
-    {
-     "title": "Daniel Ricciardo lauds Max Verstappen after Red Bull Ford F1 landmark",
-     "source": "PlanetF1",
-     "link": "https://www.planetf1.com/news/daniel-ricciardo-max-verstappen-red-bull-ford-win"
-    },
-    {
-     "card": "c02bb61c0",
-     "title": "Ford's role in Red Bull Powertrains' engine success examined"
-    }
-   ],
-   "reason": "Ricciardo's comments praise Verstappen's results, while the existing card examines how much Ford contributed to Red Bull Powertrains' engine."
-  },
-  {
-   "time": "2026-11-19T01:40:57Z",
-   "items": [
-    {
-     "title": "Liam Lawson opens up on how Helmut Marko 'terrified' him and delivered brutal Red Bull ultimatum",
-     "source": "GPFans",
-     "link": "https://www.gpfans.com/en/f1-news/1093030/f1-liam-lawson-helmut-marko-win-sacked-red-bull-racing-bulls/"
-    },
-    {
-     "card": "c532df576",
-     "title": "What drove Liam Lawson's career-saving 2026 F1 form"
-    }
-   ],
-   "reason": "Lawson's account of Helmut Marko's treatment of him is a different story from the analysis of what drove his 2026 form."
-  },
-  {
-   "time": "2026-11-19T01:40:57Z",
-   "items": [
-    {
-     "title": "Best value early bets for the Las Vegas Grand Prix",
-     "source": "Formula1.com",
-     "link": "https://www.formula1.com/en/latest/article/best-value-early-bets-to-consider-for-the-las-vegas-grand-prix.G1YHN2K36iO2K2PxC7zjh"
-    },
-    {
-     "card": "c789a7aa4",
-     "title": "Early Bet Builder picks for the Las Vegas Grand Prix"
-    }
-   ],
-   "reason": "The best-value early bets article covers different betting markets from the existing Bet Builder picks."
-  },
   {
    "time": "2026-11-19T09:50:49Z",
    "items": [
@@ -53254,7 +52539,6 @@
   "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/alonso-to-not-let-age-determine-f1-retirement/10877846/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/alonso-wont-stay-for-v8-return-f1-has-lost-16-years-of-pure-racing/10875426/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -53320,7 +52604,6 @@
   "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/leclerc-furious-with-integrity-being-questioned-after-hamilton-clashes/10877960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/lewis-hamilton-insists-there-are-no-trust-problems-at-ferrari/10875609/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/max-verstappen-if-they-let-me-write-the-rules-f1-wouldnt-be-allowed-in-certain-places/10875462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880110/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/max-verstappen-reveals-he-is-considering-2027-daytona-24-hours-entry/10877159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -53416,7 +52699,6 @@
   "https://www.bbc.co.uk/sport/formula1/articles/c6j9mepj0j1go?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6j9mw2dkzrxo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.co.uk/sport/formula1/articles/c6n0l14rjlw4o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
@@ -53439,7 +52721,6 @@
   "https://www.bbc.co.uk/sport/formula1/articles/cqx2wxyk7343o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.co.uk/sport/formula1/articles/cr8683z1wdp2o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cv62pxxkz8wxo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cvj6l7nk611jo?at_medium=RSS&at_campaign=rss",
@@ -53480,10 +52761,6 @@
   "https://www.crash.net/f1/news/1014425/1/f1-cost-cap-how-red-bull-broke-it-their-punishment-and-2025-budget",
   "https://www.crash.net/f1/news/1092987/1/all-time-f1-winners-list",
   "https://www.crash.net/f1/news/1110159/1/key-agreement-reached-f1s-poised-return-v8-engines",
-  "https://www.crash.net/f1/news/1110178/1/ollie-bearman-quite-disappointed-strange-ferrari-contract-situation",
-  "https://www.crash.net/f1/news/1110179/1/fernando-alonso-rules-out-staying-f1-v8-return-its-frustrating",
-  "https://www.crash.net/f1/news/1110180/1/charles-leclerc-speaks-out-f1-journalist-ban-controversy-after-article-criticism",
-  "https://www.crash.net/f1/news/1110181/1/lewis-hamilton-denies-broken-trust-ferrari-despite-twice-overruling-strategy",
   "https://www.crash.net/f1/news/1110182/1/why-max-verstappen-wont-be-involved-f1s-new-driver-heath-data-plan-after-whoop",
   "https://www.crash.net/f1/news/1110183/1/lando-norris-brazil-podium-celebration-mishap-not-my-finest-couple-seconds",
   "https://www.crash.net/f1/news/1110184/1/kimi-antonelli-set-be-hit-f1-grid-penalty-las-vegas-gp",
@@ -53935,10 +53212,8 @@
   "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-before-the-las-vegas-grand-prix.4Qbussswr7sBnmo1wEl7QR",
   "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-in-the-markets-for-the-qatar-grand-prix.2mQLEJUkKJHjLj8bHzNnaI",
   "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-on-the-market-for-the-abu-dhabi-grand-prix.cwOABksl9vn7x1tyBCFPP",
-  "https://www.formula1.com/en/latest/article/best-value-early-bets-to-consider-for-the-las-vegas-grand-prix.G1YHN2K36iO2K2PxC7zjh",
   "https://www.formula1.com/en/latest/article/best-value-early-bets-to-consider-for-the-qatar-grand-prix.5himIJYPG93VDcnQ3sccs9",
   "https://www.formula1.com/en/latest/article/cadillac-ceo-towriss-gives-update-on-hertas-future-as-he-explains-why-the-team-opted-for-bottas-extension.6e7buM26RfuQSk1VzmqY6b",
-  "https://www.formula1.com/en/latest/article/cadillac-confirm-bottas-will-remain-with-the-team-in-2027.2FzTQfliXlMixOPFUMpPB4",
   "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz",
   "https://www.formula1.com/en/latest/article/camara-looks-ahead-to-second-f1-outing-and-offers-update-on-plans-for-final-races.75aokJ7GXrP44nJ1p7NZbv",
   "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-las-vegas-strip-circuit.1W9ULMy0aEkvfsJ9tRzItg",
@@ -54059,7 +53334,6 @@
   "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-las-vegas-2026.50OIQwa2hcjUWGKsiu3h5L",
   "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-qatar-2026.tg0SyDKW7zSS95TpZSB3t",
   "https://www.formula1.com/en/latest/article/live-coverage-thursday-build-up-in-qatar-2026.4WEmmZr6fKX8XU6mHM6lN9",
-  "https://www.formula1.com/en/latest/article/live-coverage-wednesday-build-up-in-las-vegas-2026.MqDte4ggZDt3kjYNJ0CvS",
   "https://www.formula1.com/en/latest/article/massive-lost-opportunity-racing-bulls-drivers-reflect-on-no-points-in-las-vegas-gp.1iWZ2ywDpgkLb1FyxW9mcX",
   "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
   "https://www.formula1.com/en/latest/article/mclaren-share-latest-on-how-lambiase-will-fit-into-team-structure-as-they-dismiss-fake-news.2ENxXYpByrRQWNg8UTDSqr",
@@ -54203,8 +53477,6 @@
   "https://www.gpfans.com/en/f1-news/1093027/f1-practice-today-schedule-times-tv-channel-2026-las-vegas-grand-prix/",
   "https://www.gpfans.com/en/f1-news/1093034/f1-mercedes-kimi-antonelli-fun-lewis-hamilton-replacement/",
   "https://www.gpfans.com/en/f1-news/1093038/f1-nico-rosberg-lewis-hamilton-relationship-best-friends-mercedes/",
-  "https://www.gpfans.com/en/f1-news/1093039/f1-aston-martin-las-vegas-grand-prix-fernando-alonso-jak-crawford-switch/",
-  "https://www.gpfans.com/en/f1-news/1093041/f1-news-today-george-russell-miss-mercedes-upgrade-oscar-piastri-major-grid-penalty/",
   "https://www.gpfans.com/en/f1-news/1093051/f1-cadillac-valtteri-bottas-colton-herta-sergio-perez-2027-driver-lineup/",
   "https://www.gpfans.com/en/f1-news/1093059/f1-lando-norris-mclaren-grand-theft-auto-6-gta-6-banned-las-vegas-grand-prix/",
   "https://www.gpfans.com/en/f1-news/1093062/f1-lewis-hamilton-fan-question-cheese-rival-driver-max-verstappen-charles-leclerc/",
@@ -54615,6 +53887,7 @@
   "https://www.gpfans.com/en/f1-news/1094427/nascar-star-connor-zilisch-max-verstappen-dinner-true-personality/",
   "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/",
   "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/",
+  "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
   "https://www.motorsport.com/dakar/news/fernando-alonso-returns-to-dakar-why-his-first-rally-raid-experience-was-a-shock-to-the-system/10875881/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-more-extreme-than-pirelli-expected/10878479/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54643,8 +53916,6 @@
   "https://www.motorsport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878146/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-admits-feeling-embarrassed-for-the-team-after-costly-las-vegas-clash-with-hamilton/10876758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-admits-ferraris-on-track-clashes-are-unacceptable-as-he-and-hamilton-seek-private-s/10877945/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/charles-leclerc-admits-he-has-already-been-wearing-whoop-in-his-ferrari-f1-car/10875473/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/charles-leclerc-brazil-penalty-for-liam-lawson-contact-was-a-bit-harsh/10875477/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-explains-qatar-spin-after-painfully-slow-day-for-ferrari/10878445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-ferrari-must-find-fix-to-unacceptable-feud-after-lewis-hamilton-clash/10876782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-frustrated-after-qualifying-exposes-huge-ferrari-deficit-in-vegas/10876297/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54703,7 +53974,6 @@
   "https://www.motorsport.com/f1/news/fernando-alonso-dakar-challenger-more-robust-than-aston-martin-f1-car/10879411/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fernando-alonso-honda-lacks-so-much-power-that-rivals-take-extra-margin-behind-us/10876414/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fernando-alonso-i-will-quit-f1-when-i-feel-slow-not-at-a-specific-age/10877599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/fernando-alonso-rules-out-staying-in-f1-for-v8-return-16-years-of-pure-racing-lost/10875410/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fernando-alonso-to-miss-qatar-f1-media-day-with-viral-illness/10877849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fernando-alonso-we-cant-be-competitive-with-the-power-unit-we-have/10877596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54782,7 +54052,6 @@
   "https://www.motorsport.com/f1/news/i-hate-batteries-why-lando-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880210/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-team-order-frustration/10881239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/im-41-years-old-and-i-love-pokemon-lewis-hamilton-on-his-card-collection/10875423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/inside-lewis-hamiltons-sold-out-19500-suite-at-the-f1-abu-dhabi-gp/10880695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54792,7 +54061,6 @@
   "https://www.motorsport.com/f1/news/isack-hadjar-i-realised-why-max-is-a-four-time-world-champion/10875884/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/isack-hadjar-opens-up-on-his-mother-funding-his-f1-dream-i-didnt-make-my-family-suffer-just-to-be-a/10882106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/isack-hadjar-red-bull-looked-a-bit-stupid-in-vegas-qualifying-tow-game/10876319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/isack-hadjar-reveals-why-he-cannot-follow-max-verstappen-into-racing-outside-f1/10875493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/isack-hadjar-says-freak-las-vegas-front-wing-failure-is-ruining-my-fun-after-podium-run-collapses/10876797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/isack-hadjar-stunned-as-his-most-expensive-trading-card-sells-for-five-figure-sum/10875525/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54821,7 +54089,6 @@
   "https://www.motorsport.com/f1/news/kimi-antonelli-questions-mercedes-f1-qatar-qualifying-call-need-to-review/10878748/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/kimi-antonelli-teases-nordschleife-race-with-max-verstappen-but-there-is-one-condition/10878047/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/kimi-antonelli-yo-yo-racing-to-return-at-f1-las-vegas-gp/10875460/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lance-stroll-in-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879372/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54832,13 +54099,10 @@
   "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-frustrated-by-mclarens-shocking-top-speed-at-las-vegas-gp-qualifying/10876362/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-investigation-threatens-mclarens-p3-in-f1-constructors-championship/10881008/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/lando-norris-jokes-he-found-the-limit-of-a-champagne-bottle-in-brazil-podium-mishap/10875414/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-looking-at-the-battery-more-than-where-im-going-in-las-vegas/10877274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-mercedes-at-a-different-level-in-qatar/10878432/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/lando-norris-names-george-russell-as-f1s-next-james-bond/10875421/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-on-george-russell-and-max-verstappen-rivalry-helps-when-you-back-it-up-on-track/10877909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/lando-norris-on-gta-6-i-wasnt-allowed-to-play-it-when-i-was-younger/10875412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-proposes-qatar-gp-changes-to-increase-overtaking-opportunities/10879178/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-shocked-by-dominant-mercedes-at-f1s-qatar-gp/10878824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54847,7 +54111,6 @@
   "https://www.motorsport.com/f1/news/laurent-mekies-explains-why-isack-hadjar-found-grip-that-max-verstappen-couldnt-in-abu-dhabi-qualif/10880732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/laurent-mekies-keeping-his-emotions-in-check-is-giving-isack-hadjar-lap-time/10877211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/lego-reveals-speed-champions-sets-for-all-2026-f1-drivers-and-teams/10875401/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-praised-for-serene-end-to-tumultuous-run-of-f1-races/10881336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamilton-backs-v8-return-hits-out-at-engines-dying-on-straights/10875488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54881,11 +54144,9 @@
   "https://www.motorsport.com/f1/news/lewis-hamiltons-44-launches-alien-themed-area-44-collection-for-las-vegas-gp/10875890/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/liam-lawson-had-little-doubt-he-would-remain-for-f1-2027-amid-nikola-tsolov-talk/10875438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/like-a-fidget-spinner-george-russell-reveals-staggering-lap-2-damage-after-saying-qatar-gp-sums-up-/10879413/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/lisa-becomes-first-artist-to-design-f1-clothing-collection/10875419/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/martin-brundle-calls-ferrari-a-revolving-door-and-explains-why-christian-horner-wont-take-the-poiso/10882952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54901,13 +54162,11 @@
   "https://www.motorsport.com/f1/news/max-verstappen-hailed-after-very-emotional-abu-dhabi-win-lump-in-my-throat/10881224/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-honours-late-uncle-with-touching-tribute-at-f1-abu-dhabi-gp/10880343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-i-really-thought-that-we-would-not-win-a-race-this-year/10875990/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/max-verstappen-if-they-let-me-write-the-rules-f1-wouldnt-be-allowed-in-certain-places/10875445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-lashes-out-at-george-russell-hes-so-far-below-my-level/10876780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-on-f1-retirement-will-know-when-its-the-right-time/10882822/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/max-verstappen-on-f1s-whoop-plan-its-nobodys-business-i-dont-even-know-my-heart-rate/10875480/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-pinpoints-mercedes-key-strength-in-qatar-if-i-try-that-ill-spin-straight-away/10878830/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881042/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-four-titles-with-gianpiero-lambiase-ahead-of-abu-dhabi-farewell-race/10880095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54961,7 +54220,6 @@
   "https://www.motorsport.com/f1/news/not-just-bad-luck-rosberg-gives-blunt-verdict-on-george-russells-rock-bottom-2026-behind-kimi-anton/10879849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/oliver-bearman-disappointed-and-frustrated-by-2027-f1-contract-delay-no-excuses/10875398/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/oliver-bearman-feels-stupid-for-celebrating-11th-in-f1-qatar-gp-qualifying/10878999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/oliver-bearman-locks-in-haas-f1-seat-as-2027-grid-officially-set/10877802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/oscar-piastri-abu-dhabi-radio-exchanges-revealed/10881728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54983,7 +54241,6 @@
   "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/red-bull-admits-we-owe-him-one-after-isack-hadjars-qatar-front-wing-failure/10879382/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/red-bull-f1-e-bike-in-max-verstappens-suzuka-livery-hits-the-las-vegas-strip/10875470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/red-bull-reveals-the-extent-of-max-verstappens-damage-in-f1-qatar-grand-prix/10879233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -54999,7 +54256,6 @@
   "https://www.motorsport.com/f1/news/russell-i-dont-regret-it-after-hitting-las-vegas-wall-in-late-lunge-for-second/10876720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/salary-dispute-holding-up-oliver-bearmans-new-haas-f1-deal/10877064/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/same-as-brazil-red-bull-trying-to-understand-the-root-cause-of-max-verstappens-complaints/10875939/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/sergio-perez-bullish-on-pushing-cadillac-forward-in-f1-some-people-were-just-happy-to-be-here/10875430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/stella-urges-stewards-to-protect-racing-room-after-norris-russell-flashpoint/10881022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -55201,7 +54457,6 @@
   "https://www.planetf1.com/news/charles-leclerc-fia-penalty-liam-lawson-f1-2026-brazilian-grand-prix",
   "https://www.planetf1.com/news/charles-leclerc-fred-vasseur-ferrari-departure",
   "https://www.planetf1.com/news/charles-leclerc-hamilton-ferrari-las-vegas-clash-unacceptable",
-  "https://www.planetf1.com/news/charles-leclerc-journalist-banned",
   "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-apology-las-vegas-clash",
   "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-abu-dhabi-battle",
   "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-tension-normal",
@@ -55282,11 +54537,9 @@
   "https://www.planetf1.com/news/f1-v8-engines-2028-engine-freeze-laurent-mekies",
   "https://www.planetf1.com/news/fernando-alonso-adrian-newey-quality-never-seen",
   "https://www.planetf1.com/news/fernando-alonso-aston-martin-honda-engine-deficit",
-  "https://www.planetf1.com/news/fernando-alonso-aston-martin-las-vegas-grand-prix-2026-fp1",
   "https://www.planetf1.com/news/fernando-alonso-aston-martin-qatar-grand-prix-2026-fp1",
   "https://www.planetf1.com/news/fernando-alonso-borderline-unsafe-aston-martin-speed",
   "https://www.planetf1.com/news/fernando-alonso-brutal-prediction-aston-martin",
-  "https://www.planetf1.com/news/fernando-alonso-dakar-rally-f1-retirement",
   "https://www.planetf1.com/news/fernando-alonso-dakar-robust-aston-martin",
   "https://www.planetf1.com/news/fernando-alonso-f1-v8-engines-retirement",
   "https://www.planetf1.com/news/fernando-alonso-ferrari-f2012-barcelona",
@@ -55403,7 +54656,6 @@
   "https://www.planetf1.com/news/helmut-marko-hits-back-lewis-hamilton-red-bull-dig-ferrari",
   "https://www.planetf1.com/news/helmut-marko-lewis-hamilton-red-bull-old-guy",
   "https://www.planetf1.com/news/honda-f1-2027-software-update-abu-dhabi",
-  "https://www.planetf1.com/news/honda-lance-stroll-battery-issue-expected-brazilian-gp",
   "https://www.planetf1.com/news/isack-hadjar-abu-dhabi-gp-qualifying",
   "https://www.planetf1.com/news/isack-hadjar-abu-dhabi-grand-prix-2026-fp1",
   "https://www.planetf1.com/news/isack-hadjar-abu-dhabi-grand-prix-2026-reaction",
@@ -55434,7 +54686,6 @@
   "https://www.planetf1.com/news/lance-stroll-abu-dhabi-gp-injury-update",
   "https://www.planetf1.com/news/lance-stroll-esteban-ocon-aston-martin",
   "https://www.planetf1.com/news/lance-stroll-honda-deficit-f1-2026-las-vegas-grand-prix",
-  "https://www.planetf1.com/news/lance-stroll-honda-power-deficit-las-vegas-warning",
   "https://www.planetf1.com/news/lance-stroll-injury-aston-martin-fitness-update",
   "https://www.planetf1.com/news/lance-stroll-lower-back-injury-qatar-grand-prix-practice",
   "https://www.planetf1.com/news/lance-stroll-oscar-piastri-fia-abu-dhabi-grand-prix-2026-investigation",
@@ -55482,6 +54733,7 @@
   "https://www.planetf1.com/news/lewis-hamilton-christian-horner-contact-ferrari-ralf-schumacher",
   "https://www.planetf1.com/news/lewis-hamilton-delivers-ferrari-contract-update",
   "https://www.planetf1.com/news/lewis-hamilton-f1-2026-ferrari-progress",
+  "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-michael-schumacher-number-one-ralf-schumacher",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-f1-2026-progress-fred-vasseur",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-future-fia-las-vegas-gp-penalties",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-influence-jenson-button",
@@ -55520,7 +54772,6 @@
   "https://www.planetf1.com/news/liam-lawson-qatar-gp-arvid-lindblad-contact",
   "https://www.planetf1.com/news/liam-lawson-qualifying-struggles-racing-bulls-warning",
   "https://www.planetf1.com/news/liam-lawson-race-of-champions-2027-new-zealand",
-  "https://www.planetf1.com/news/liam-lawson-racing-bulls-f1-2027-contract-delay",
   "https://www.planetf1.com/news/liam-lawson-request-full-season-f1-2027",
   "https://www.planetf1.com/news/liam-lawson-safety-car-unlapping-delay-las-vegas-gp",
   "https://www.planetf1.com/news/liam-lawson-stupid-abu-dhabi-gp-penalty",
@@ -55561,7 +54812,6 @@
   "https://www.planetf1.com/news/max-verstappen-george-russell-rivalry-deeper-roots-liam-lawson",
   "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-red-bull-radio-telling-off",
   "https://www.planetf1.com/news/max-verstappen-kyle-larson-greatest-driver",
-  "https://www.planetf1.com/news/max-verstappen-las-vegas-gp-energy-problem",
   "https://www.planetf1.com/news/max-verstappen-las-vegas-tactic-uncovered-red-bull",
   "https://www.planetf1.com/news/max-verstappen-mclaren-revelation-lando-norris",
   "https://www.planetf1.com/news/max-verstappen-miss-gianpiero-lambiase-red-bull-departure",
@@ -55607,7 +54857,6 @@
   "https://www.planetf1.com/news/nico-hulkenberg-audi-missed-opportunities-haas",
   "https://www.planetf1.com/news/nico-rosberg-george-russell-2027-title-prediction",
   "https://www.planetf1.com/news/oliver-bearman-drops-f1-future-hint-ferrari-tension",
-  "https://www.planetf1.com/news/oliver-bearman-frustrated-by-haas-contract-delay-as-f1-2027-uncertainty-continues",
   "https://www.planetf1.com/news/oliver-bearman-haas-f1-2027-confirmation",
   "https://www.planetf1.com/news/oliver-bearman-las-vegas-gp-joke-haas-situation",
   "https://www.planetf1.com/news/ollie-bearman-abu-dhabi",
@@ -55651,6 +54900,7 @@
   "https://www.planetf1.com/news/sky-f1-qatar-grand-prix-2026-off-air",
   "https://www.planetf1.com/news/ted-kravitz-george-russell-max-verstappen-interview",
   "https://www.planetf1.com/news/the-las-vegas-grand-prix-will-be-streamed-free-in-major-broadcast-change",
+  "https://www.planetf1.com/news/toto-wolff-absurd-abuse-kimi-antonelli-video",
   "https://www.planetf1.com/news/toto-wolff-cadillac-f1-sale-rumour-harsh",
   "https://www.planetf1.com/news/toto-wolff-cadillac-f1-sale-rumours-will-buxton-colton-herta",
   "https://www.planetf1.com/news/toto-wolff-cadillac-f1-sale-twg-global-ownership",
@@ -55660,7 +54910,6 @@
   "https://www.planetf1.com/news/toto-wolff-mercedes-kimi-antonelli-qatar-qualifying-request",
   "https://www.planetf1.com/news/tyson-fury-boxing-motorsport-danger",
   "https://www.planetf1.com/news/ugo-ugochukwu-f2-announcement-qatar",
-  "https://www.planetf1.com/news/valtteri-bottas-colton-herta-cadillac-f1-2027-announcement",
   "https://www.planetf1.com/news/who-is-benedetto-vigna-ferrari-ceo",
   "https://www.planetf1.com/news/williams-confirms-driver-lineup-for-post-season-abu-dhabi-test",
   "https://www.planetf1.com/news/williams-explain-financial-breach-fia-verdict",
@@ -55674,11 +54923,8 @@
   "https://www.planetf1.com/qatar-grand-prix/red-bull-isack-hadjar-qatar-issue-admission",
   "https://www.planetf1.com/racing-bulls/formula-1-driver-lego-figures",
   "https://www.planetf1.com/sponsored/f1-black-friday-deals-2026-best-mclaren-mercedes-red-bull-sales",
-  "https://www.racefans.net/2026/11/19/beating-red-bull-to-third-place-matters-says-norris-its-a-hell-of-a-lot-of-money/",
   "https://www.racefans.net/2026/11/19/fia-to-introduce-full-time-stewards-to-formula-1-during-2027/",
   "https://www.racefans.net/2026/11/19/people-in-the-team-are-asking-why-my-2027-deal-hasnt-been-announced-bearman/",
-  "https://www.racefans.net/2026/11/19/russell-explains-why-he-chose-not-to-use-mercedes-turbo-upgrade-in-las-vegas/",
-  "https://www.racefans.net/2026/11/19/sainz-wont-tolerate-being-a-test-driver-on-grand-prix-weekends-for-long/",
   "https://www.racefans.net/2026/11/19/the-five-way-fight-for-second-is-close-but-no-one-cares-about-winning-it/",
   "https://www.racefans.net/2026/11/19/video-fia-reveals-how-formula-1-race-control-takes-decisions-during-an-event/",
   "https://www.racefans.net/2026/11/20/f1-has-agreement-in-principle-to-ditch-2026-engines-after-just-four-seasons/",
@@ -55903,8 +55149,6 @@
   "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
   "https://www.skysports.com/f1/news/12433/13610208/oliver-bearman-to-remain-with-haas-for-2027-f1-season-after-new-contract-finally-agreed-ahead-of-qatar-gp",
   "https://www.skysports.com/f1/news/12433/13613188/qatar-gp-2026-dates-schedule-weather-uk-start-time-and-how-to-watch-or-stream-f1-race-at-lusail-international-circuit-live-on-sky-sports",
-  "https://www.skysports.com/f1/news/12433/13613632/formula-1-drivers-back-return-of-very-cool-v8-engines-in-the-future-ahead-of-las-vegas-grand-prix",
-  "https://www.skysports.com/f1/news/12433/13613635/lewis-hamilton-denies-lack-of-trust-with-ferrari-after-ignoring-instructions-from-pit-wall-twice-in-recent-races",
   "https://www.skysports.com/f1/news/12433/13613637/max-verstappen-says-he-trusts-f1-bosses-over-plans-to-proceed-with-season-ending-races-in-qatar-and-abu-dhabi-amid-conflict-in-middle-east",
   "https://www.skysports.com/f1/news/12433/13614150/fia-announce-introduction-of-full-time-f1-stewards-from-2027-ahead-of-las-vegas-grand-prix",
   "https://www.skysports.com/f1/news/12433/13614175/las-vegas-gp-george-russell-tops-practice-for-mercedes-as-rain-limits-running-on-first-day-of-track-action",
@@ -56023,7 +55267,6 @@
   "https://www.the-race.com/formula-1/drivers-divided-on-how-f1s-2030-overtaking-aid-should-work/",
   "https://www.the-race.com/formula-1/edd-straws-f1-2026-las-vegas-grand-prix-driver-rankings/",
   "https://www.the-race.com/formula-1/every-2026-f1-driver-ranked-worst-best/",
-  "https://www.the-race.com/formula-1/everything-we-learned-from-day-one-at-f1s-las-vegas-gp/",
   "https://www.the-race.com/formula-1/everything-we-learned-from-f1-2026-las-vegas-grand-prix/",
   "https://www.the-race.com/formula-1/everything-we-learned-from-f1s-2026-abu-dhabi-grand-prix/",
   "https://www.the-race.com/formula-1/everything-we-learned-on-day-one-of-f1s-2026-qatar-grand-prix/",
@@ -56047,7 +55290,6 @@
   "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-practice-results/",
   "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-qualifying-results/",
   "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/",
-  "https://www.the-race.com/formula-1/f1-2027-biometric-data-plan-whoop-max-verstappen-not-a-fan/",
   "https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/",
   "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-practice-results/",
   "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-qualifying-results/",
@@ -56105,9 +55347,7 @@
   "https://www.the-race.com/formula-1/no-times-set-at-all-in-las-vegas-fp1-washout/",
   "https://www.the-race.com/formula-1/not-worth-it-why-perezs-already-set-f1-exit-date/",
   "https://www.the-race.com/formula-1/ollie-bearman-2027-haas-f1-deal-drawn-out-renewal/",
-  "https://www.the-race.com/formula-1/ollie-bearman-strange-ferrari-f1-contract-situation-2027/",
   "https://www.the-race.com/formula-1/our-verdict-f1-crazy-las-vegas-gp-20-plus-lead-changes/",
-  "https://www.the-race.com/formula-1/our-verdict-on-cadillac-keeping-bottas-over-herta-for-f1-2027/",
   "https://www.the-race.com/formula-1/our-verdict-on-fred-vasseur-sudden-ferrari-f1-exit/",
   "https://www.the-race.com/formula-1/our-verdict-on-mclaren-10-million-losing-penalty/",
   "https://www.the-race.com/formula-1/overtaking-is-impossible-f1-drivers-renew-calls-for-qatar-gp-changes/",
