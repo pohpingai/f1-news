@@ -1,7 +1,68 @@
 {
- "updated": "2026-12-19T07:26:17Z",
+ "updated": "2026-12-19T13:51:02Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rd3f1d26a",
+   "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
+   "people": [
+    "Christian Horner",
+    "Ferrari",
+    "Brundle"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-12-16T07:07:59Z",
+   "last_seen": "2026-12-19T07:28:00Z",
+   "sources": [
+    {
+     "title": "Brundle quizzed on Christian Horner to Ferrari prospect as rumours swirl",
+     "source": "PlanetF1",
+     "date": "2026-12-16T07:07:59Z",
+     "link": "https://www.planetf1.com/news/christian-horner-ferrari-rumours-martin-brundle"
+    },
+    {
+     "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
+     "source": "Crash.net",
+     "date": "2026-12-18T16:50:00Z",
+     "link": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns"
+    },
+    {
+     "title": "Christian Horner's chances of joining Ferrari boosted after comments from Maranello chief",
+     "source": "GPFans",
+     "date": "2026-12-19T07:28:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094443/f1-christian-horner-ferrari-benedetto-vigna-team-principal-chances-boosted/"
+    }
+   ],
+   "cards": [
+    "c937f079e",
+    "c9ec4e39c"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-16T13:10:47Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-16)",
+     "reason": "No known rumour covers Horner as a candidate for Ferrari's team principal role; the known Horner rumours concern his time out of F1 and the Cadillac deal.",
+     "card": "Brundle quizzed on Christian Horner as Ferrari candidate"
+    },
+    {
+     "time": "2026-12-18T17:22:38Z",
+     "event": "new sources",
+     "detail": "1 new source(s): Crash.net (2026-12-18)",
+     "reason": "The card says Ferrari is reportedly open to evaluating Christian Horner as a replacement for Fred Vasseur, which is the same claim as the known rumour that Horner is among the candidates being considered for Ferrari's team principal role.",
+     "card": "Ferrari reportedly open to evaluating Horner as Vasseur successor"
+    },
+    {
+     "time": "2026-12-19T13:51:02Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-19)",
+     "reason": "Both cards say Ferrari is considering Christian Horner as a candidate to replace Fred Vasseur, so this is the same claim as the known rumour.",
+     "card": "Ferrari hints it could consider Christian Horner as Vasseur successor"
+    }
+   ]
+  },
   {
    "id": "r34372c45",
    "claim": "The axed Ferrari chief reportedly convinced Lewis Hamilton to start on the wrong tyres, costing him a race win.",
@@ -78,54 +139,6 @@
      "detail": "First seen: GPFans (2026-12-18)",
      "reason": "The card describes a formal offer already made, which is a newer development than the known rumours about who is the leading candidate, and it does not name the candidate.",
      "card": "Ferrari reportedly make formal team principal offer to leading candidate"
-    }
-   ]
-  },
-  {
-   "id": "rd3f1d26a",
-   "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
-   "people": [
-    "Christian Horner",
-    "Ferrari",
-    "Brundle"
-   ],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-12-16T07:07:59Z",
-   "last_seen": "2026-12-18T16:50:00Z",
-   "sources": [
-    {
-     "title": "Brundle quizzed on Christian Horner to Ferrari prospect as rumours swirl",
-     "source": "PlanetF1",
-     "date": "2026-12-16T07:07:59Z",
-     "link": "https://www.planetf1.com/news/christian-horner-ferrari-rumours-martin-brundle"
-    },
-    {
-     "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
-     "source": "Crash.net",
-     "date": "2026-12-18T16:50:00Z",
-     "link": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns"
-    }
-   ],
-   "cards": [
-    "c937f079e",
-    "c9ec4e39c"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-16T13:10:47Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-12-16)",
-     "reason": "No known rumour covers Horner as a candidate for Ferrari's team principal role; the known Horner rumours concern his time out of F1 and the Cadillac deal.",
-     "card": "Brundle quizzed on Christian Horner as Ferrari candidate"
-    },
-    {
-     "time": "2026-12-18T17:22:38Z",
-     "event": "new sources",
-     "detail": "1 new source(s): Crash.net (2026-12-18)",
-     "reason": "The card says Ferrari is reportedly open to evaluating Christian Horner as a replacement for Fred Vasseur, which is the same claim as the known rumour that Horner is among the candidates being considered for Ferrari's team principal role.",
-     "card": "Ferrari reportedly open to evaluating Horner as Vasseur successor"
     }
    ]
   },
@@ -266,7 +279,7 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-14T12:37:38Z",
    "last_seen": "2026-12-14T12:37:38Z",
    "sources": [
@@ -2576,30 +2589,15 @@
  ],
  "tracked_cards": {
   "c3f75be0a": "1|Reported",
-  "c77be571c": "1|Confirmed",
   "c18ab9564": "1|Confirmed",
-  "c698ce129": "6|Confirmed",
-  "caf0db7f2": "3|Reported",
-  "cab9e2ace": "5|Reported",
-  "c733740e9": "1|Reported",
-  "c5e2fd1f1": "1|Reported",
-  "c705813d4": "1|Reported",
-  "cbadb0d54": "1|Reported",
-  "ca5d0e533": "1|Reported",
-  "c030f1444": "3|Reported",
-  "c74ed3342": "2|Reported",
-  "c53047ae6": "1|Reported",
-  "c3a81c5e5": "1|Reported",
-  "ccb547894": "2|Reported",
-  "c31030df8": "3|Reported",
-  "c911cf1f4": "1|Reported",
-  "cdd550189": "2|Reported",
-  "cd3a2d7ab": "1|Reported",
-  "c08fed885": "1|Reported",
-  "cea91bef1": "1|Reported",
-  "cf08fc1f2": "1|Reported",
-  "cd772e578": "1|Reported",
-  "ccb880c30": "1|Reported",
+  "c698ce129": "2|Confirmed",
+  "caf0db7f2": "2|Reported",
+  "cab9e2ace": "3|Reported",
+  "c030f1444": "2|Reported",
+  "c74ed3342": "1|Reported",
+  "ccb547894": "1|Reported",
+  "c31030df8": "1|Reported",
+  "cdd550189": "1|Reported",
   "c0a53dae3": "2|Confirmed",
   "c86c192da": "1|Reported",
   "c6cecc16b": "1|Reported",
@@ -2650,7 +2648,7 @@
   "cca1fae1b": "6|Confirmed",
   "cc1b972c7": "3|Reported",
   "ccb040470": "10|Reported",
-  "c6dafad24": "30|Confirmed",
+  "c6dafad24": "28|Confirmed",
   "c00f785b4": "5|Reported",
   "c70300322": "6|Reported",
   "c13d90fcd": "5|Reported",
@@ -2667,20 +2665,6 @@
   "ce141cbe9": "6|Confirmed",
   "c1917b7f5": "1|Reported",
   "c31f47490": "1|Confirmed",
-  "ca4a6373e": "1|Reported",
-  "c943111bf": "1|Reported",
-  "c3ec8cacc": "2|Reported",
-  "cef33f88c": "1|Reported",
-  "c2e47863e": "1|Reported",
-  "cdc92a425": "1|Reported",
-  "c0942304e": "2|Reported",
-  "ce30e7d6e": "1|Reported",
-  "cbedd3ce0": "1|Confirmed",
-  "c35860a0b": "1|Reported",
-  "c37523080": "1|Reported",
-  "c6e8d70dd": "1|Reported",
-  "c905b82da": "1|Reported",
-  "cef37e632": "1|Reported",
   "cb365cb29": "1|Reported",
   "cf0f76e1e": "1|Reported",
   "c56cfb557": "6|Confirmed",
@@ -3645,7 +3629,7 @@
   "cfb24f76b": "1|Reported",
   "c156e1f0e": "1|Reported",
   "cd77c54e0": "8|Confirmed",
-  "c9ec4e39c": "1|Rumour",
+  "c9ec4e39c": "2|Rumour",
   "cc9f3a211": "2|Reported",
   "c87d5626c": "3|Reported",
   "c4a0c6b84": "1|Confirmed",
@@ -3653,14 +3637,14 @@
   "c4ca85f8e": "1|Reported",
   "cd5379ea2": "1|Reported",
   "cecfbe4d6": "1|Reported",
-  "cebd59f2f": "1|Reported",
+  "cebd59f2f": "2|Reported",
   "c23a17f00": "1|Confirmed",
   "cd6cd908c": "1|Reported",
   "c608add2b": "1|Confirmed",
-  "c5f46b418": "1|Reported",
+  "c5f46b418": "2|Reported",
   "c096053e6": "1|Confirmed",
   "c0125fc08": "1|Reported",
-  "cd1dd2d24": "1|Reported",
+  "cd1dd2d24": "2|Reported",
   "c3477c3f1": "1|Reported",
   "c90cd7ed0": "1|Reported",
   "cbfb9abca": "1|Reported",
@@ -3671,11 +3655,24 @@
   "cb9877660": "1|Reported",
   "c37477f6b": "1|Reported",
   "c1071df27": "1|Reported",
-  "c98b09243": "3|Confirmed",
+  "c98b09243": "4|Confirmed",
   "cd98cd827": "1|Reported",
   "c11de6e3e": "1|Confirmed",
   "cdf7269ca": "1|Reported",
   "c6e30954c": "1|Reported",
-  "cf331f5e5": "1|Reported"
+  "cf331f5e5": "1|Reported",
+  "c87cf7b42": "1|Reported",
+  "c00e6ab7e": "3|Reported",
+  "c6f31e75d": "1|Reported",
+  "cdf2b544e": "1|Reported",
+  "c6192d50c": "1|Reported",
+  "c110216ce": "1|Reported",
+  "c2c511a54": "1|Reported",
+  "c4c6ab6c6": "1|Reported",
+  "c96b1bb3e": "1|Reported",
+  "c6d054647": "1|Confirmed",
+  "cab993f9a": "1|Reported",
+  "c3c153862": "1|Reported",
+  "c6cd5bc3f": "1|Reported"
  }
 }
