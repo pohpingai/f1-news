@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-20T15:33:53Z",
+ "updated": "2026-12-20T19:47:38Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r145aa143",
+   "claim": "Ferrari could miss out on a major target to replace Fred Vasseur as team principal, reportedly because the candidate wants no involvement in F1.",
+   "people": [
+    "Ferrari",
+    "Fred Vasseur"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-20T18:45:00Z",
+   "last_seen": "2026-12-20T18:45:00Z",
+   "sources": [
+    {
+     "title": "Ferrari facing major rejection as team principal target wants 'no involvement in F1'",
+     "source": "GPFans",
+     "date": "2026-12-20T18:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094464/ferrari-f1-team-principal-coletta-rejection/"
+    }
+   ],
+   "cards": [
+    "c784f8724"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-20T19:47:38Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-20)",
+     "reason": "The known rumours about Ferrari's team principal search concern specific candidates or offers, not a leading target rejecting the role, so this is a different claim.",
+     "card": "Ferrari may miss out on a key team principal target"
+    }
+   ]
+  },
+  {
+   "id": "r68e47d2a",
+   "claim": "Aston Martin reportedly could receive maximum capacity under the FIA's 2027 Aerodynamic Testing Restrictions.",
+   "people": [
+    "Aston Martin",
+    "Mercedes"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-20T16:45:00Z",
+   "last_seen": "2026-12-20T16:45:00Z",
+   "sources": [
+    {
+     "title": "Aston Martin set for major F1 boost as Mercedes facing setback after dominant season",
+     "source": "GPFans",
+     "date": "2026-12-20T16:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094463/aston-martin-major-boost-f1-mercedes-setback-aerodynamic-testing-2027/"
+    }
+   ],
+   "cards": [
+    "cd36f6c4f"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-20T19:47:38Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-20)",
+     "reason": "No known rumour covers Aston Martin's testing capacity allocation under the 2027 restrictions, so this is a new claim.",
+     "card": "Aston Martin set for maximum capacity under 2027 testing restrictions"
+    }
+   ]
+  },
   {
    "id": "rd3f1d26a",
    "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
@@ -11,7 +77,7 @@
     "Brundle"
    ],
    "status": "Active",
-   "trend": "rising",
+   "trend": "steady",
    "first_seen": "2026-12-16T07:07:59Z",
    "last_seen": "2026-12-19T07:28:00Z",
    "sources": [
@@ -2594,22 +2660,11 @@
   }
  ],
  "tracked_cards": {
-  "c3f75be0a": "1|Reported",
   "c698ce129": "1|Confirmed",
   "cab9e2ace": "1|Reported",
   "c74ed3342": "1|Reported",
-  "c0a53dae3": "1|Confirmed",
   "c079b9f09": "3|Reported",
-  "cd6187c04": "1|Reported",
-  "c506f21ed": "2|Confirmed",
-  "ca6523011": "1|Reported",
-  "c4566f06d": "1|Reported",
-  "c0561402c": "1|Reported",
-  "c117be4a8": "2|Reported",
-  "c0105474b": "1|Reported",
-  "c9520248d": "10|Confirmed",
-  "c8ccec610": "1|Reported",
-  "c49d96e56": "1|Reported",
+  "c9520248d": "4|Confirmed",
   "cdbfe8ec5": "1|Reported",
   "c287477e6": "1|Confirmed",
   "cca1fae1b": "6|Confirmed",
@@ -3639,6 +3694,10 @@
   "cd7d0a0aa": "1|Reported",
   "c70868fa9": "1|Reported",
   "cd416baf7": "1|Reported",
-  "cad00d3d0": "1|Reported"
+  "cad00d3d0": "1|Reported",
+  "cd36f6c4f": "1|Rumour",
+  "c784f8724": "1|Rumour",
+  "cdc101964": "1|Reported",
+  "ca22655ec": "1|Reported"
  }
 }

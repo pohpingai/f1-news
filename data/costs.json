@@ -738,9 +738,29 @@
     "tokens_in": 38497,
     "tokens_out": 2598
    }
+  },
+  "2026-12-21": {
+   "AI grouping + labels": {
+    "cost": 0.012251,
+    "requests": 2,
+    "tokens_in": 30349,
+    "tokens_out": 18432
+   },
+   "Headline of the day": {
+    "cost": 9.8e-05,
+    "requests": 1,
+    "tokens_in": 644,
+    "tokens_out": 68
+   },
+   "Rumour tracker": {
+    "cost": 0.001285,
+    "requests": 1,
+    "tokens_in": 7483,
+    "tokens_out": 1074
+   }
   }
  },
- "total_cost": 2.485371,
- "updated": "2026-12-20T15:33:58Z",
+ "total_cost": 2.499005,
+ "updated": "2026-12-20T19:47:44Z",
  "model": "anthropic/claude-haiku-5.5"
 }
