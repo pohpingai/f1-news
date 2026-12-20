@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T19:46:23Z",
+ "updated": "2026-12-20T23:02:11Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
   "date": "2026-12-21",
-  "text": "Ferrari may miss out on a key team principal target, while Aston Martin reportedly gain maximum testing capacity for 2027 and Ralf Schumacher floats a radical 12th-team idea.",
-  "written": "2026-12-20T19:46:23Z"
+  "text": "Ferrari were reportedly stunned by team principal Fred Vasseur's resignation, leaving them in crisis just as they look set to miss out on a key replacement target ahead of 2027.",
+  "written": "2026-12-20T23:02:11Z"
  },
  "cards": [
   {
@@ -25,6 +25,98 @@
    "disagreement": "",
    "label": "Opinion",
    "updated": "2026-12-10T06:05:06Z"
+  },
+  {
+   "id": "ca22655ec",
+   "created": "2026-12-20T19:46:23Z",
+   "stories": [
+    {
+     "title": "Liam Lawson save in spotlight as Racing Bulls boss wins Sky F1 award",
+     "source": "PlanetF1",
+     "date": "2026-12-20T17:35:53Z",
+     "link": "https://www.planetf1.com/news/liam-lawson-support-alan-permane-sky-f1-award",
+     "snippet": "Alan Permane was credited for playing a crucial role in keeping Liam Lawson on the grid."
+    },
+    {
+     "title": "Liam Lawson kept F1 seat after team boss 'battled' with Red Bull, claims insider",
+     "source": "GPFans",
+     "date": "2026-12-20T21:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/",
+     "snippet": "Former F1 driver and Sky Sports pundit Karun Chandhok has praised Racing Bulls chief Alan Permane for battling hard to keep Liam Lawson."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-20T23:02:11Z",
+     "added": [
+      "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/"
+     ],
+     "joined_existing": true,
+     "reason": "The GPFans report and the PlanetF1 report both describe Alan Permane's role in keeping Liam Lawson's Racing Bulls seat."
+    }
+   ],
+   "title": "Alan Permane credited for keeping Liam Lawson on Racing Bulls grid",
+   "summary": "Racing Bulls boss Alan Permane has been credited with playing a crucial role in keeping Liam Lawson on the grid. Karun Chandhok praised Permane for battling hard to keep Lawson, and Permane also won a Sky F1 award.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-20T23:02:11Z"
+  },
+  {
+   "id": "c593749f6",
+   "created": "2026-12-20T23:02:11Z",
+   "stories": [
+    {
+     "title": "F1 named its best-dressed drivers of 2026 - Lewis Hamilton and Max Verstappen made the list",
+     "source": "GPFans",
+     "date": "2026-12-20T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094467/f1-named-best-dressed-drivers-2026-lewis-hamilton-max-verstappen-featured/",
+     "snippet": "The 2026 F1 season might be over, but as we head into the festive period, the stars of the sport continue to occupy our timelines."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "F1 names its best-dressed drivers of 2026, including Hamilton and Verstappen",
+   "summary": "F1 has published its list of best-dressed drivers of the 2026 season. Lewis Hamilton and Max Verstappen both made the list.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-20T23:02:11Z"
+  },
+  {
+   "id": "cb5ef2d04",
+   "created": "2026-12-20T23:02:11Z",
+   "stories": [
+    {
+     "title": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026",
+     "source": "PlanetF1",
+     "date": "2026-12-20T20:01:07Z",
+     "link": "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
+     "snippet": "\"It's not surprising that it's been a more challenging season.\""
+    }
+   ],
+   "merge_reasons": [],
+   "title": "The 'bogey track' curse that followed Oscar Piastri in 2026",
+   "summary": "A feature looks at the 'bogey track' pattern that affected Oscar Piastri during the 2026 F1 season. It frames his more challenging year as not surprising.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-20T23:02:11Z"
+  },
+  {
+   "id": "cf83f6d9c",
+   "created": "2026-12-20T23:02:11Z",
+   "stories": [
+    {
+     "title": "Ferrari were stunned by Vasseur bombshell - now the clock is ticking",
+     "source": "GPFans",
+     "date": "2026-12-20T19:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094466/ferrari-f1-fred-vasseur-resignation-race-against-time-2027-season/",
+     "snippet": "Fred Vasseur's resignation leaves Ferrari facing another crisis ahead of the 2027 F1 season, according to reports from Italy."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Ferrari reportedly stunned by Vasseur's resignation as clock ticks",
+   "summary": "Reports from Italy say Ferrari were stunned by Fred Vasseur's resignation. The team now faces another crisis ahead of the 2027 F1 season.",
+   "disagreement": "",
+   "label": "Rumour",
+   "updated": "2026-12-20T23:02:11Z"
   },
   {
    "id": "c784f8724",
@@ -62,25 +154,6 @@
    "summary": "Sky Sports F1 pundit Ralf Schumacher has put forward a radical idea for a 12th team to join the grid. It is presented as his proposal to address a major dilemma facing the sport.",
    "disagreement": "",
    "label": "Opinion",
-   "updated": "2026-12-20T19:46:23Z"
-  },
-  {
-   "id": "ca22655ec",
-   "created": "2026-12-20T19:46:23Z",
-   "stories": [
-    {
-     "title": "Liam Lawson save in spotlight as Racing Bulls boss wins Sky F1 award",
-     "source": "PlanetF1",
-     "date": "2026-12-20T17:35:53Z",
-     "link": "https://www.planetf1.com/news/liam-lawson-support-alan-permane-sky-f1-award",
-     "snippet": "Alan Permane was credited for playing a crucial role in keeping Liam Lawson on the grid."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Alan Permane credited for keeping Liam Lawson on Racing Bulls grid",
-   "summary": "Racing Bulls boss Alan Permane has won a Sky F1 award. He was credited for playing a crucial role in keeping Liam Lawson on the grid.",
-   "disagreement": "",
-   "label": "Reported",
    "updated": "2026-12-20T19:46:23Z"
   },
   {
@@ -40626,13 +40699,6 @@
      "snippet": "The full official starting order for the 2026 Las Vegas Grand Prix."
     },
     {
-     "title": "F1 - 2026 Las Vegas Grand Prix Post - Qualifying Press Conference Transcript",
-     "source": "FIA",
-     "date": "2026-11-20T21:40:00Z",
-     "link": "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-qualifying-press-conference-transcript",
-     "snippet": "DRIVERS 1 – Kimi ANTONELLI (Mercedes) 2 – Max VERSTAPPEN (Red Bull Racing) 3 – George RUSSELL (Mercedes) PARC FERMÉ INTERVIEWS (Conducted by James Hinchcliffe) Q: Here with your…"
-    },
-    {
      "title": "Las Vegas Grand Prix 2026 – Qualifying F1 results (Las Vegas Strip circuit)",
      "source": "PlanetF1",
      "date": "2026-11-21T04:20:38Z",
@@ -42432,20 +42498,6 @@
    "created": "2026-11-21T01:04:05Z",
    "stories": [
     {
-     "title": "F1's new V8 engine agreed – five things you need to know",
-     "source": "The Race",
-     "date": "2026-11-20T20:08:47Z",
-     "link": "https://www.the-race.com/formula-1/f1s-new-v8-engine-agreed-five-things-you-need-to-know/",
-     "snippet": "F1 will adopt V8 engines in 2030 now key stakeholders have unanimously agreed on key details that will underpin the new rules"
-    },
-    {
-     "title": "V8 engines return confirmed in bid to 'reconnect with DNA' of F1",
-     "source": "Sky Sports",
-     "date": "2026-11-20T20:10:00Z",
-     "link": "https://www.skysports.com/f1/news/12433/13614482/v8-engines-returning-to-formula-1-in-2030-as-fia-president-mohammed-ben-sulayem-describes-move-to-reconnect-with-dna-of-the-sport",
-     "snippet": "Formula 1 will return to V8 engines from 2030 in a move FIA president Mohammed Ben Sulayem has described as \"an opportunity to reconnect with the DNA\" of the sport."
-    },
-    {
      "title": "FIA confirms unanimous agreement on 2030 PU framework",
      "source": "Formula1.com",
      "date": "2026-11-21T01:04:00Z",
@@ -43177,183 +43229,6 @@
    "summary": "Sky Sports' live coverage reports Max Verstappen fastest in the busy final practice session at the Las Vegas Grand Prix. The result came on Friday.",
    "disagreement": "",
    "label": "Confirmed",
-   "updated": "2026-11-21T01:04:05Z"
-  },
-  {
-   "id": "c698ce129",
-   "created": "2026-11-19T01:40:57Z",
-   "stories": [
-    {
-     "title": "Bottas hits back after Cadillac seat announcement: 'That was really unnecessary'",
-     "source": "GPFans",
-     "date": "2026-11-20T21:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093092/valtteri-bottas-2027-cadillac-seat-announcement-really-unnecessary/",
-     "snippet": "Valtteri Bottas WILL remain in F1 in 2027, but the Finnish star has been unimpressed by recent speculation about his future."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-19T01:40:57Z",
-     "added": [
-      "https://www.motorsport.com/f1/news/valtteri-bottas-retains-cadillac-f1-seat-for-2027-ahead-of-colton-herta/10875159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.planetf1.com/news/valtteri-bottas-cadillac-f1-2027-announcement",
-      "https://www.autosport.com/f1/news/cadillac-completes-f1-2027-driver-pairing/10875162/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "https://www.motorsport.com/f1/news/what-valtteri-bottas-contract-renewal-says-about-cadillacs-f1-future/10875333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.autosport.com/f1/news/cadillac-retaining-bottas-for-f1-2027-is-the-logical-move/10875337/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "https://www.racefans.net/2026/11/18/official-bottas-to-stay-at-cadillacin-2027/",
-      "https://www.the-race.com/formula-1/cadillac-keeps-bottas-in-f1-for-2027-despite-herta-rumours/",
-      "https://www.skysports.com/f1/news/12433/13611531/valtteri-bottas-cadillac-confirm-finnish-driver-to-stay-with-team-for-2027-formula-1-season-ahead-of-las-vegas-grand-prix",
-      "https://www.crash.net/f1/news/1110177/1/cadillac-finally-confirms-f1-2027-driver-line-after-speculation",
-      "https://www.bbc.co.uk/sport/formula1/articles/cqkgr0elvl5zo?at_medium=RSS&at_campaign=rss",
-      "https://www.the-race.com/formula-1/our-verdict-on-cadillac-keeping-bottas-over-herta-for-f1-2027/",
-      "https://www.formula1.com/en/latest/article/cadillac-confirm-bottas-will-remain-with-the-team-in-2027.2FzTQfliXlMixOPFUMpPB4"
-     ],
-     "joined_existing": false,
-     "reason": "All these stories report Cadillac's decision to keep Valtteri Bottas for 2027 instead of promoting Colton Herta, including the official confirmation and the analysis of it."
-    },
-    {
-     "time": "2026-11-19T09:50:49Z",
-     "added": [
-      "https://www.formula1.com/en/latest/article/we-can-get-rid-of-the-noise-bottas-relieved-to-have-cadillac-future-confirmed-for-2027.5LE0fIkWvK7hk8syPThmkE"
-     ],
-     "joined_existing": true,
-     "reason": "Bottas's reaction is to the same Cadillac confirmation of his 2027 seat that the card reports."
-    },
-    {
-     "time": "2026-11-19T18:50:29Z",
-     "added": [
-      "https://www.gpfans.com/en/f1-news/1093051/f1-cadillac-valtteri-bottas-colton-herta-sergio-perez-2027-driver-lineup/",
-      "https://www.crash.net/f1/news/1110188/1/valtteri-bottas-hits-out-unnecessary-noise-about-cadillac-f1-future",
-      "https://www.planetf1.com/news/sergio-perez-valtteri-bottas-cadillac-f1-2027",
-      "https://www.formula1.com/en/latest/article/analysis-why-cadillac-have-stuck-with-bottas-for-2027.7vPHYNkm1aup0szRFaVYyd"
-     ],
-     "joined_existing": true,
-     "reason": "All stories cover Cadillac's 2027 driver decision and the reactions to it."
-    },
-    {
-     "time": "2026-11-21T01:04:05Z",
-     "added": [
-      "https://www.gpfans.com/en/f1-news/1093092/valtteri-bottas-2027-cadillac-seat-announcement-really-unnecessary/"
-     ],
-     "joined_existing": true,
-     "reason": "The GPFans story reports Bottas's reaction to the same Cadillac retention decision covered in the existing card."
-    },
-    {
-     "time": "2026-11-22T13:59:15Z",
-     "added": [
-      "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-wednesday-press-conference-transcript",
-      "https://www.planetf1.com/news/valtteri-bottas-colton-herta-cadillac-f1-2027-announcement"
-     ],
-     "joined_existing": true,
-     "reason": "Both report on Bottas and his Cadillac seat for 2027 following the team's announcement."
-    }
-   ],
-   "title": "Cadillac keeps Bottas for 2027; Bottas dismisses Herta speculation",
-   "summary": "Cadillac has confirmed Valtteri Bottas will stay alongside Sergio Perez in 2027 instead of promoting Colton Herta. Bottas has since addressed the Herta rumours and the press conference that followed the announcement.",
-   "disagreement": "",
-   "label": "Confirmed",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "cab9e2ace",
-   "created": "2026-11-19T09:50:49Z",
-   "stories": [
-    {
-     "title": "Oscar Piastri explains surprise split from Mark Webber",
-     "source": "GPFans",
-     "date": "2026-11-20T20:56:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093132/f1-oscar-piastri-explains-split-mark-webber-manager-mclaren/",
-     "snippet": "Oscar Piastri has spoken to the media for the first time about his surprise split from long-time manager Mark Webber, which was announced last week."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-19T18:50:29Z",
-     "added": [
-      "https://www.crash.net/f1/news/1110186/1/oscar-piastri-explains-split-mark-webber-management"
-     ],
-     "joined_existing": true,
-     "reason": "Both stories report Piastri's comments on ending his management split."
-    },
-    {
-     "time": "2026-11-20T01:38:14Z",
-     "added": [
-      "https://www.motorsport.com/f1/news/oscar-piastri-addresses-management-plans-after-mark-webber-split/10875654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.planetf1.com/news/oscar-piastri-mark-webber-split-reaction"
-     ],
-     "joined_existing": true,
-     "reason": "The Motorsport.com and PlanetF1 stories cover the same Piastri split from the Webber management team."
-    },
-    {
-     "time": "2026-11-21T01:04:05Z",
-     "added": [
-      "https://www.gpfans.com/en/f1-news/1093132/f1-oscar-piastri-explains-split-mark-webber-manager-mclaren/"
-     ],
-     "joined_existing": true,
-     "reason": "The GPFans piece covers the same Piastri comments on his split from the Webber management, as in the existing card."
-    }
-   ],
-   "title": "Piastri ends management partnership with Mark and Ann Webber",
-   "summary": "Oscar Piastri has split from the management team of Mark and Ann Webber. Speaking to the media, he explained the decision, and said his upcoming management structure is yet to be defined.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-21T01:04:05Z"
-  },
-  {
-   "id": "cbc1d75cd",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Brady buys Chelsea shares: List of athletes who became team owners",
-     "source": "ESPN",
-     "date": "2026-11-20T20:47:35Z",
-     "link": "https://www.espn.com/nfl/story/_/id/29553205/dwyane-wade-tom-brady-lebron-james-athletes-team-owners",
-     "snippet": "The legendary quarterback is a member of an exclusive list of athletes that includes LeBron James, Serena Williams and Wayne Gretzky."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Brady buys Chelsea shares, joining athletes who became owners",
-   "summary": "Tom Brady has bought shares in Chelsea, according to the report. The article lists other athletes who have become team owners.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "cbce75096",
-   "created": "2026-11-21T01:04:05Z",
-   "stories": [
-    {
-     "title": "Lewis Hamilton gives Ferrari future update; FIA issues several Las Vegas penalties – round-up",
-     "source": "PlanetF1",
-     "date": "2026-11-20T20:34:36Z",
-     "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-future-fia-las-vegas-gp-penalties",
-     "snippet": "Lewis Hamilton, FIA stewards' grid penalties and much more feature in your Friday F1 news round-up."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Friday round-up covers Hamilton's Ferrari future and Las Vegas penalties",
-   "summary": "PlanetF1's Friday round-up features Lewis Hamilton's Ferrari future update and FIA stewards' grid penalties at Las Vegas. It also includes other Friday news.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-21T01:04:05Z"
-  },
-  {
-   "id": "cdbfe8ec5",
-   "created": "2026-11-21T01:04:05Z",
-   "stories": [
-    {
-     "title": "Fernando Alonso launches Aston Martin tirade in fiery outburst",
-     "source": "GPFans",
-     "date": "2026-11-20T19:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093136/f1-aston-martin-fernando-alonso-outburst-las-vegas-grand-prix/",
-     "snippet": "At the 21st race weekend of the 2026 F1 season, it might be time to call it: Fernando Alonso doesn't like driving this season's Aston Martin."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Alonso launches fiery outburst at this season's Aston Martin",
-   "summary": "Fernando Alonso has launched a fiery outburst about this season's Aston Martin. The GPFans report says he doesn't like driving the car at the 21st race weekend of 2026.",
-   "disagreement": "",
-   "label": "Reported",
    "updated": "2026-11-21T01:04:05Z"
   },
   {
@@ -50403,6 +50278,36 @@
     }
    ],
    "reason": "Both concern Ferrari's search for a Vasseur replacement, but one reports a target rejecting the job while the other reports Ferrari being open to evaluating Christian Horner, so they are different events."
+  },
+  {
+   "time": "2026-12-20T23:02:11Z",
+   "items": [
+    {
+     "title": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse"
+    },
+    {
+     "card": "c4b44095c",
+     "title": "Piastri confident of 2027 rebound after winless 2026 season"
+    }
+   ],
+   "reason": "The bogey track feature is about a specific circuit pattern, while the existing card covers Piastri's confidence about a 2027 rebound after a winless season."
+  },
+  {
+   "time": "2026-12-20T23:02:11Z",
+   "items": [
+    {
+     "title": "Ferrari were stunned by Vasseur bombshell - now the clock is ticking",
+     "source": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1094466/ferrari-f1-fred-vasseur-resignation-race-against-time-2027-season/"
+    },
+    {
+     "card": "c00e6ab7e",
+     "title": "Ferrari CEO Vigna sets criteria for Vasseur's successor"
+    }
+   ],
+   "reason": "The new story covers Ferrari's reaction to Vasseur's exit, while the existing card covers CEO Vigna setting criteria for his successor."
   }
  ],
  "processed": [
@@ -50955,7 +50860,6 @@
   "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
   "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
   "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
-  "https://www.espn.com/nfl/story/_/id/29553205/dwyane-wade-tom-brady-lebron-james-athletes-team-owners",
   "https://www.espn.com/racing/f1/story/_/id/50562576/verstappen-russell-feud-f1-las-vegas",
   "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix",
   "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
@@ -50968,7 +50872,6 @@
   "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-race-press-conference-transcript",
   "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
   "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript",
-  "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-qualifying-press-conference-transcript",
   "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-race-press-conference-transcript",
   "https://www.fia.com/news/f1-2026-qatar-gp-schedule-press-conferences",
   "https://www.fia.com/news/f1-2026-qatar-grand-prix-friday-press-conference-transcript",
@@ -51272,11 +51175,8 @@
   "https://www.formula1.com/en/latest/article/you-need-to-have-a-review-on-the-season-vasseur-reflects-on-ferraris-2026-campaign-after-abu-dhabi-gp.4pnaYOwaTvSkXBFbBzG2vn",
   "https://www.gpfans.com/en/f1-news/1093066/f1-toto-wolff-mercedes-team-principal-bradley-lord-plans/",
   "https://www.gpfans.com/en/f1-news/1093083/f1-fan-dream-ticket-2027-max-verstappen-heineken-winner/",
-  "https://www.gpfans.com/en/f1-news/1093092/valtteri-bottas-2027-cadillac-seat-announcement-really-unnecessary/",
   "https://www.gpfans.com/en/f1-news/1093122/f1-max-verstappen-le-mans-nurburgring-future-races/",
   "https://www.gpfans.com/en/f1-news/1093126/f1-charles-leclerc-journalist-ban-criticism-controversial-daily-mail/",
-  "https://www.gpfans.com/en/f1-news/1093132/f1-oscar-piastri-explains-split-mark-webber-manager-mclaren/",
-  "https://www.gpfans.com/en/f1-news/1093136/f1-aston-martin-fernando-alonso-outburst-las-vegas-grand-prix/",
   "https://www.gpfans.com/en/f1-news/1093137/f1-lewis-hamilton-charles-leclerc-ferrari-handshake-las-vegas-grand-prix/",
   "https://www.gpfans.com/en/f1-news/1093139/f1-cadillac-colton-herta-2027-rejects-reserve-role-exit/",
   "https://www.gpfans.com/en/f1-news/1093145/f1-qatar-grand-prix-pirelli-tyre-limits-safety-pit-stops/",
@@ -51680,6 +51580,9 @@
   "https://www.gpfans.com/en/f1-news/1094463/aston-martin-major-boost-f1-mercedes-setback-aerodynamic-testing-2027/",
   "https://www.gpfans.com/en/f1-news/1094464/ferrari-f1-team-principal-coletta-rejection/",
   "https://www.gpfans.com/en/f1-news/1094465/12th-f1-team-ralf-schumacher-proposes-radical-idea-fix-major-dilemma-f2-champions/",
+  "https://www.gpfans.com/en/f1-news/1094466/ferrari-f1-fred-vasseur-resignation-race-against-time-2027-season/",
+  "https://www.gpfans.com/en/f1-news/1094467/f1-named-best-dressed-drivers-2026-lewis-hamilton-max-verstappen-featured/",
+  "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/",
   "https://www.motorsport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-more-extreme-than-pirelli-expected/10878479/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -52497,7 +52400,6 @@
   "https://www.planetf1.com/news/lewis-hamilton-f1-2026-ferrari-progress",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-michael-schumacher-number-one-ralf-schumacher",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-f1-2026-progress-fred-vasseur",
-  "https://www.planetf1.com/news/lewis-hamilton-ferrari-future-fia-las-vegas-gp-penalties",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-influence-jenson-button",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-las-vegas-grand-prix-2026-qualifying-reaction",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-mercedes-red-bull-engine-title-claim",
@@ -52626,6 +52528,7 @@
   "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-grand-prix-2026-team-radio",
   "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-mclaren-stroll-near-miss",
   "https://www.planetf1.com/news/oscar-piastri-back-in-the-game-martin-brundle",
+  "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
   "https://www.planetf1.com/news/oscar-piastri-f1-2026-jacques-villeneuve",
   "https://www.planetf1.com/news/oscar-piastri-hamilton-rosberg-joke-mercedes-question",
   "https://www.planetf1.com/news/oscar-piastri-mclaren-abu-dhabi-pit-strategy",
@@ -52893,7 +52796,6 @@
   "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
   "https://www.skysports.com/f1/news/12433/13610208/oliver-bearman-to-remain-with-haas-for-2027-f1-season-after-new-contract-finally-agreed-ahead-of-qatar-gp",
   "https://www.skysports.com/f1/news/12433/13613188/qatar-gp-2026-dates-schedule-weather-uk-start-time-and-how-to-watch-or-stream-f1-race-at-lusail-international-circuit-live-on-sky-sports",
-  "https://www.skysports.com/f1/news/12433/13614482/v8-engines-returning-to-formula-1-in-2030-as-fia-president-mohammed-ben-sulayem-describes-move-to-reconnect-with-dna-of-the-sport",
   "https://www.skysports.com/f1/news/12433/13614575/las-vegas-gp-kimi-antonelli-fastest-but-max-verstappen-on-pole-from-george-russell-after-dramatic-qualifying",
   "https://www.skysports.com/f1/news/12433/13614576/george-russell-hits-out-at-max-verstappen-after-las-vegas-gp-clash-and-says-somebodys-got-to-stand-up-to-that-guy",
   "https://www.skysports.com/f1/news/12433/13614577/las-vegas-gp-lewis-hamilton-devastated-and-charles-leclerc-angry-after-both-ferrari-drivers-make-shock-early-exits-from-qualifying",
@@ -53034,7 +52936,6 @@
   "https://www.the-race.com/formula-1/f1-still-very-small-in-us-domenicali/",
   "https://www.the-race.com/formula-1/f1-v8-future-alternative-framework-gary-anderson/",
   "https://www.the-race.com/formula-1/f1s-2030-v8-approved-overtake-mode-to-remain/",
-  "https://www.the-race.com/formula-1/f1s-new-v8-engine-agreed-five-things-you-need-to-know/",
   "https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/",
   "https://www.the-race.com/formula-1/ferrari-might-regret-final-2026-f1-upgrade/",
   "https://www.the-race.com/formula-1/ferrari-reaction-unacceptable-f1-driver-clash-las-vegas/",
