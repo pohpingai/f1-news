@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:55:27Z",
+ "updated": "2026-12-20T15:33:53Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -620,40 +620,6 @@
      "detail": "First seen: GPFans (2026-12-09)",
      "reason": "None of the known rumours is about Stroll's future or wish to leave Aston Martin; the closest, R1, concerns Mike Krack, and R5 concerns Esteban Ocon.",
      "card": "Insider claims Lance Stroll has no desire to stay at Aston Martin"
-    }
-   ]
-  },
-  {
-   "id": "r52cecec0",
-   "claim": "Kim Kardashian could reportedly replace Lewis Hamilton in his Ferrari at the Abu Dhabi Grand Prix.",
-   "people": [
-    "Kim Kardashian",
-    "Lewis Hamilton",
-    "Ferrari"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-06T12:50:00Z",
-   "last_seen": "2026-12-06T12:50:00Z",
-   "sources": [
-    {
-     "title": "Lewis Hamilton replaced in Ferrari by Kim Kardashian at Abu Dhabi Grand Prix",
-     "source": "GPFans",
-     "date": "2026-12-06T12:50:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093866/lewis-hamilton-kim-kardashian-ferrari-f1-abu-dhabi-grand-prix-2026/"
-    }
-   ],
-   "cards": [
-    "cb7a7ebca"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-07T11:02:27Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-06)",
-     "reason": "This is a specific claim about a driver swap at Abu Dhabi that is not among the known rumours; the known Kardashian rumour (R22) concerns Hamilton house-hunting in LA, a different claim.",
-     "card": "Kim Kardashian reportedly replaces Hamilton in Ferrari at Abu Dhabi"
     }
    ]
   },
@@ -1532,6 +1498,46 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "r52cecec0",
+   "claim": "Kim Kardashian could reportedly replace Lewis Hamilton in his Ferrari at the Abu Dhabi Grand Prix.",
+   "people": [
+    "Kim Kardashian",
+    "Lewis Hamilton",
+    "Ferrari"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-06T12:50:00Z",
+   "last_seen": "2026-12-06T12:50:00Z",
+   "sources": [
+    {
+     "title": "Lewis Hamilton replaced in Ferrari by Kim Kardashian at Abu Dhabi Grand Prix",
+     "source": "GPFans",
+     "date": "2026-12-06T12:50:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093866/lewis-hamilton-kim-kardashian-ferrari-f1-abu-dhabi-grand-prix-2026/"
+    }
+   ],
+   "cards": [
+    "cb7a7ebca"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-07T11:02:27Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-06)",
+     "reason": "This is a specific claim about a driver swap at Abu Dhabi that is not among the known rumours; the known Kardashian rumour (R22) concerns Hamilton house-hunting in LA, a different claim.",
+     "card": "Kim Kardashian reportedly replaces Hamilton in Ferrari at Abu Dhabi"
+    },
+    {
+     "time": "2026-12-20T15:33:53Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2589,31 +2595,19 @@
  ],
  "tracked_cards": {
   "c3f75be0a": "1|Reported",
-  "c18ab9564": "1|Confirmed",
   "c698ce129": "1|Confirmed",
   "cab9e2ace": "1|Reported",
   "c74ed3342": "1|Reported",
   "c0a53dae3": "1|Confirmed",
   "c079b9f09": "3|Reported",
-  "c28ae87f1": "2|Confirmed",
-  "cf39f0077": "1|Confirmed",
-  "cdc91a5c5": "1|Confirmed",
-  "c6f9dd1d1": "1|Rumour",
-  "c8fd883b7": "1|Rumour",
-  "c53a45490": "1|Reported",
-  "cd6187c04": "3|Reported",
-  "cba25d9dd": "1|Reported",
-  "c506f21ed": "4|Confirmed",
-  "cebbffb39": "1|Reported",
-  "c33006cc5": "2|Reported",
-  "c4e085191": "1|Reported",
-  "cf5f90d2a": "1|Reported",
+  "cd6187c04": "1|Reported",
+  "c506f21ed": "2|Confirmed",
   "ca6523011": "1|Reported",
   "c4566f06d": "1|Reported",
   "c0561402c": "1|Reported",
   "c117be4a8": "2|Reported",
   "c0105474b": "1|Reported",
-  "c9520248d": "11|Confirmed",
+  "c9520248d": "10|Confirmed",
   "c8ccec610": "1|Reported",
   "c49d96e56": "1|Reported",
   "cdbfe8ec5": "1|Reported",
@@ -3595,7 +3589,7 @@
   "c5f46b418": "2|Reported",
   "c096053e6": "1|Confirmed",
   "c0125fc08": "1|Reported",
-  "cd1dd2d24": "2|Reported",
+  "cd1dd2d24": "3|Reported",
   "c3477c3f1": "1|Reported",
   "c90cd7ed0": "1|Reported",
   "cbfb9abca": "1|Reported",
@@ -3606,7 +3600,7 @@
   "cb9877660": "1|Reported",
   "c37477f6b": "1|Reported",
   "c1071df27": "1|Reported",
-  "c98b09243": "4|Confirmed",
+  "c98b09243": "5|Confirmed",
   "cd98cd827": "1|Reported",
   "c11de6e3e": "1|Confirmed",
   "cdf7269ca": "1|Reported",
@@ -3618,10 +3612,10 @@
   "cdf2b544e": "1|Reported",
   "c6192d50c": "1|Reported",
   "c110216ce": "1|Reported",
-  "c2c511a54": "1|Reported",
+  "c2c511a54": "2|Reported",
   "c4c6ab6c6": "1|Reported",
   "c96b1bb3e": "1|Reported",
-  "c6d054647": "1|Confirmed",
+  "c6d054647": "2|Reported",
   "cab993f9a": "1|Reported",
   "c3c153862": "1|Reported",
   "c6cd5bc3f": "1|Reported",
@@ -3635,8 +3629,16 @@
   "c743ad2ff": "1|Reported",
   "cdf7253af": "1|Reported",
   "ce56be6dd": "1|Reported",
-  "c26bb0300": "1|Reported",
+  "c26bb0300": "2|Reported",
   "c8251876f": "1|Reported",
-  "ce7b56d5c": "1|Reported"
+  "ce7b56d5c": "1|Reported",
+  "cb4abc8b0": "1|Reported",
+  "c71988402": "1|Reported",
+  "cb8bee08b": "1|Reported",
+  "c4354fc80": "1|Reported",
+  "cd7d0a0aa": "1|Reported",
+  "c70868fa9": "1|Reported",
+  "cd416baf7": "1|Reported",
+  "cad00d3d0": "1|Reported"
  }
 }
