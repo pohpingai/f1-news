@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-21T11:30:56Z",
+ "updated": "2026-12-21T20:46:55Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rc2e520e8",
+   "claim": "Haas F1 boss Komatsu could reportedly be linked with the vacant Ferrari team principal role.",
+   "people": [
+    "Komatsu",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-21T19:45:00Z",
+   "last_seen": "2026-12-21T19:45:00Z",
+   "sources": [
+    {
+     "title": "Komatsu to Ferrari: Haas F1 boss linked with shock Maranello move",
+     "source": "GPFans",
+     "date": "2026-12-21T19:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094513/ayao-komatsu-haas-f1-ferrari-team-principal-link/"
+    }
+   ],
+   "cards": [
+    "c4903950a"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-21T20:46:55Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-21)",
+     "reason": "Komatsu is not named in any known Ferrari team principal rumour, and the known rumours about that role name different candidates, so this is a separate claim.",
+     "card": "Haas F1 boss Komatsu linked with Ferrari team principal role"
+    }
+   ]
+  },
+  {
+   "id": "r9286ccbd",
+   "claim": "BYD reportedly aims to buy an existing F1 team by 2030.",
+   "people": [
+    "BYD",
+    "Red Bull"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-21T18:45:00Z",
+   "last_seen": "2026-12-21T18:45:00Z",
+   "sources": [
+    {
+     "title": "BYD 'aims to buy an F1 team' as Red Bull-owned outfit targeted",
+     "source": "GPFans",
+     "date": "2026-12-21T18:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094512/f1-byd-red-bull-racing-bulls-williams-2030-new-rules-engine-deal/"
+    }
+   ],
+   "cards": [
+    "c8b38575c"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-21T20:46:55Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-21)",
+     "reason": "No known rumour covers BYD buying an F1 team, so this is a new claim.",
+     "card": "BYD reportedly aims to buy an F1 team by 2030"
+    }
+   ]
+  },
   {
    "id": "r145aa143",
    "claim": "Ferrari could miss out on a major target to replace Fred Vasseur as team principal, reportedly because the candidate wants no involvement in F1.",
@@ -272,7 +338,7 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-16T16:19:54Z",
    "last_seen": "2026-12-16T19:58:00Z",
    "sources": [
@@ -312,7 +378,7 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-16T15:09:00Z",
    "last_seen": "2026-12-16T15:09:00Z",
    "sources": [
@@ -2935,23 +3001,7 @@
   "c7adc9b89": "1|Confirmed",
   "cc0499158": "1|Reported",
   "c3ddb7ba9": "1|Reported",
-  "c439176ac": "1|Rumour",
   "c8fd45f48": "1|Rumour",
-  "c613364f9": "2|Reported",
-  "c9a30583c": "2|Reported",
-  "cfa431f3e": "3|Reported",
-  "cf0d0e023": "1|Reported",
-  "cfb63dd21": "2|Confirmed",
-  "c3ac5c75f": "1|Reported",
-  "c60c3f160": "1|Reported",
-  "c4b79f22c": "1|Reported",
-  "cad15137f": "1|Reported",
-  "caa0419ff": "1|Reported",
-  "cce2d16d1": "1|Confirmed",
-  "cc91dc640": "1|Confirmed",
-  "c52a3f63f": "1|Reported",
-  "cb0fe5efd": "1|Reported",
-  "c020f9ec7": "1|Reported",
   "c0c952f25": "1|Reported",
   "cc7669f1c": "1|Reported",
   "ceaa6ced0": "1|Reported",
@@ -3632,7 +3682,7 @@
   "cdf2b544e": "1|Reported",
   "c6192d50c": "1|Reported",
   "c110216ce": "1|Reported",
-  "c2c511a54": "2|Reported",
+  "c2c511a54": "3|Reported",
   "c4c6ab6c6": "1|Reported",
   "c96b1bb3e": "1|Reported",
   "c6d054647": "3|Reported",
@@ -3672,6 +3722,23 @@
   "ca43aa7d6": "2|Reported",
   "c8e4a87b7": "1|Reported",
   "c83dd5a68": "1|Confirmed",
-  "c9a2f0614": "1|Reported"
+  "c9a2f0614": "1|Reported",
+  "c8b38575c": "1|Rumour",
+  "c4903950a": "1|Rumour",
+  "c8960758b": "1|Reported",
+  "ceb7f4e60": "1|Reported",
+  "cb00a1895": "1|Confirmed",
+  "cb9bc0d16": "7|Confirmed",
+  "ccb7b938d": "2|Confirmed",
+  "c70688fcd": "1|Reported",
+  "c8a569726": "1|Reported",
+  "c2c6323ab": "1|Reported",
+  "c52e19a47": "1|Reported",
+  "c5a679352": "1|Reported",
+  "c85805468": "1|Reported",
+  "ccd7f985d": "1|Confirmed",
+  "c037d256c": "1|Reported",
+  "cf1a28c8c": "1|Reported",
+  "c5c786d34": "1|Reported"
  }
 }
