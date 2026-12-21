@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T23:02:11Z",
+ "updated": "2026-12-21T03:50:52Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
   "date": "2026-12-21",
-  "text": "Ferrari were reportedly stunned by team principal Fred Vasseur's resignation, leaving them in crisis just as they look set to miss out on a key replacement target ahead of 2027.",
-  "written": "2026-12-20T23:02:11Z"
+  "text": "Ferrari are reportedly stunned by Fred Vasseur's resignation as they face a team principal search ahead of 2027, while Alan Permane is credited with keeping Liam Lawson on the Racing Bulls grid.",
+  "written": "2026-12-21T03:50:52Z"
  },
  "cards": [
   {
@@ -25,6 +25,25 @@
    "disagreement": "",
    "label": "Opinion",
    "updated": "2026-12-10T06:05:06Z"
+  },
+  {
+   "id": "cec36fa8f",
+   "created": "2026-12-21T03:50:52Z",
+   "stories": [
+    {
+     "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+     "source": "Motorsport.com",
+     "date": "2026-12-20T23:55:12Z",
+     "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were far more evenly…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Irvine says Ferrari cannot justify favouring Hamilton or Leclerc",
+   "summary": "Eddie Irvine argues Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. He says the two were far more evenly matched than that choice implies.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-21T03:50:52Z"
   },
   {
    "id": "ca22655ec",
@@ -42240,13 +42259,6 @@
      "date": "2026-11-21T08:59:08Z",
      "link": "https://www.espn.com/f1/story/_/id/50472103/qatar-grand-prix-pirelli-formula-1",
      "snippet": "Formula 1 drivers will be limited to a total of 27 laps on each set of tyres they use at next weekend's Qatar Grand Prix."
-    },
-    {
-     "title": "Drivers limited to 27 laps for tyres in Qatar",
-     "source": "BBC Sport",
-     "date": "2026-11-21T01:16:54Z",
-     "link": "https://www.bbc.co.uk/sport/formula1/articles/cwg7l0l313rno?at_medium=RSS&at_campaign=rss",
-     "snippet": "Formula 1 drivers will be limited to a maximum of 27 laps on a set of tyres at next weekend's Qatar Grand Prix."
     }
    ],
    "merge_reasons": [
@@ -42497,13 +42509,6 @@
    "id": "c9520248d",
    "created": "2026-11-21T01:04:05Z",
    "stories": [
-    {
-     "title": "FIA confirms unanimous agreement on 2030 PU framework",
-     "source": "Formula1.com",
-     "date": "2026-11-21T01:04:00Z",
-     "link": "https://www.formula1.com/en/latest/article/fia-confirms-unanimous-agreement-on-framework-for-2030-power-units.AZ7EFvWPyGPH0xG1JS8Ud",
-     "snippet": "Key parties including the FIA and F1 teams have committed to the 2030 power unit technical framework."
-    },
     {
      "title": "V8 engines will return to F1 in 2030, FIA confirm",
      "source": "ESPN",
@@ -42923,20 +42928,6 @@
    "created": "2026-11-21T01:04:05Z",
    "stories": [
     {
-     "title": "Las Vegas Grand Prix 2026 LIVE: Verstappen to be investigated by FIA after Colapinto incident",
-     "source": "PlanetF1",
-     "date": "2026-11-21T00:22:32Z",
-     "link": "https://www.planetf1.com/news/las-vegas-grand-prix-2026-fp3-live-updates",
-     "snippet": "Live updates from FP3 at the Las Vegas Grand Prix."
-    },
-    {
-     "title": "Max Verstappen under double FIA investigation after Russell, Colapinto incidents",
-     "source": "PlanetF1",
-     "date": "2026-11-21T02:27:49Z",
-     "link": "https://www.planetf1.com/news/max-verstappen-george-russell-las-vegas-grand-prix-2026-fia",
-     "snippet": "Max Verstappen has two investigations hanging over him in Las Vegas."
-    },
-    {
      "title": "Verstappen warned over Russell incident, cleared over Colapinto incident in practice | Formula 1",
      "source": "RaceFans",
      "date": "2026-11-21T04:17:29Z",
@@ -43009,69 +43000,6 @@
    "created": "2026-11-22T13:59:15Z",
    "stories": [
     {
-     "title": "F1 results: Las Vegas Grand Prix 2026 – FP3 (Las Vegas Strip Circuit)",
-     "source": "PlanetF1",
-     "date": "2026-11-21T01:35:34Z",
-     "link": "https://www.planetf1.com/news/f1-results-las-vegas-grand-prix-2026-fp3-strip-circuit",
-     "snippet": "Check out the complete F1 results from the third practice session (FP3) at the Las Vegas Grand Prix at the Strip Circuit..."
-    },
-    {
-     "title": "F1 Las Vegas Grand Prix: Full final practice results",
-     "source": "Crash.net",
-     "date": "2026-11-21T01:40:00Z",
-     "link": "https://www.crash.net/f1/results/1110452/1/f1-las-vegas-grand-prix-full-final-practice-results",
-     "snippet": "Full results from the final practice session at the 2026 F1 Las Vegas Grand Prix in Nevada."
-    },
-    {
-     "title": "George Russell tops Las Vegas FP3 as Max Verstappen clash sparks stewards investigation",
-     "source": "PlanetF1",
-     "date": "2026-11-21T01:40:10Z",
-     "link": "https://www.planetf1.com/news/2026-las-vegas-grand-prix-fp3-report",
-     "snippet": "Russell took P1, but it was his late battle with Verstappen that provided the biggest talking point of Las Vegas FP3."
-    },
-    {
-     "title": "F1 Las Vegas GP: George Russell tops final practice after Max Verstappen collision",
-     "source": "Motorsport.com",
-     "date": "2026-11-21T01:44:36Z",
-     "link": "https://www.motorsport.com/f1/news/f1-las-vegas-gp-george-russell-tops-final-practice-after-max-verstappen-collision/10876181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "George Russell collided with Max Verstappen in a tense third practice session at the Las Vegas Grand Prix as the Mercedes Formula 1 driver topped the timesheets. After both of Thursday's practice…"
-    },
-    {
-     "title": "F1 Practice Results Today: Las Vegas Grand Prix FP3 times and positions",
-     "source": "GPFans",
-     "date": "2026-11-21T01:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093151/f1-results-today-2026-las-vegas-grand-prix-fp3-times-and-positions/",
-     "snippet": "George Russell again topped the timesheets for Mercedes in an eventful FP3 at the Las Vegas Grand Prix on Friday."
-    },
-    {
-     "title": "F1 Las Vegas GP: Russell fastest in final practice after Verstappen collision",
-     "source": "Autosport",
-     "date": "2026-11-21T01:46:05Z",
-     "link": "https://www.autosport.com/f1/news/f1-las-vegas-gp-russell-fastest-in-final-practice-after-verstappen-collision/10876189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "snippet": "George Russell collided with Max Verstappen in a tense third practice session at the Las Vegas Grand Prix as the Mercedes Formula 1 driver topped the timesheets. After both of Thursday's practice…"
-    },
-    {
-     "title": "Russell and Verstappen make contact in final Vegas F1 practice",
-     "source": "The Race",
-     "date": "2026-11-21T01:53:50Z",
-     "link": "https://www.the-race.com/formula-1/russell-and-verstappen-make-contact-in-final-vegas-f1-practice/",
-     "snippet": "George Russell was fastest in the final practice session at F1’s Las Vegas Grand Prix, despite a bizarre late-session run-in with Max Verstappen"
-    },
-    {
-     "title": "Russell comfortably leads Mercedes one-two, Verstappen faces two investigations | Formula 1",
-     "source": "RaceFans",
-     "date": "2026-11-21T02:08:06Z",
-     "link": "https://www.racefans.net/2026/11/21/russell-comfortably-leads-mercedes-one-two-verstappen-faces-two-investigations/",
-     "snippet": "George Russell led a one-two for Mercedes in final practice but he and Max Verstappen are under investigation for colliding."
-    },
-    {
-     "title": "F1 – Russell tops final practice in Las Vegas after Verstappen clash",
-     "source": "FIA",
-     "date": "2026-11-21T02:13:00Z",
-     "link": "https://www.fia.com/news/f1-russell-tops-final-practice-las-vegas-after-verstappen-clash",
-     "snippet": "George Russell led a Mercedes one-two in the final practice session for the 2026 FIA Formula 1 Las Vegas Grand Prix, finishing nearly a second clear of team-mate Kimi Antonelli, but the…"
-    },
-    {
      "title": "Russell and Verstappen clash in final Las Vegas practice",
      "source": "ESPN",
      "date": "2026-11-21T04:20:01Z",
@@ -43124,114 +43052,6 @@
    "updated": "2026-11-22T13:59:15Z"
   },
   {
-   "id": "c079b9f09",
-   "created": "2026-11-20T01:38:14Z",
-   "stories": [
-    {
-     "title": "F1 Las Vegas Grand Prix LIVE: Updates from FP3 and qualifying",
-     "source": "Crash.net",
-     "date": "2026-11-20T23:30:00Z",
-     "link": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-updates-fp3-and-qualifying",
-     "snippet": "Live coverage of FP3 and qualifying at the Las Vegas Grand Prix"
-    },
-    {
-     "title": "LIVE COVERAGE: Final practice for the Las Vegas GP",
-     "source": "Formula1.com",
-     "date": "2026-11-21T01:04:00Z",
-     "link": "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-las-vegas-2026.50OIQwa2hcjUWGKsiu3h5L",
-     "snippet": "Live coverage of Friday's third practice session for the 2026 Las Vegas Grand Prix."
-    },
-    {
-     "title": "Las Vegas Grand Prix 2026: Qualifying as it happened with Antonelli quickest of all",
-     "source": "PlanetF1",
-     "date": "2026-11-21T03:25:12Z",
-     "link": "https://www.planetf1.com/news/las-vegas-grand-prix-2026-live-qualifying-updates",
-     "snippet": "Live commentary of qualifying at the Las Vegas Grand Prix."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-21T01:04:05Z",
-     "added": [
-      "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-updates-fp3-and-qualifying",
-      "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-las-vegas-2026.50OIQwa2hcjUWGKsiu3h5L"
-     ],
-     "joined_existing": true,
-     "reason": "These live blogs cover the same Friday practice and qualifying coverage at the Las Vegas Grand Prix."
-    },
-    {
-     "time": "2026-11-22T13:59:15Z",
-     "added": [
-      "https://www.planetf1.com/news/las-vegas-grand-prix-2026-live-qualifying-updates"
-     ],
-     "joined_existing": true,
-     "reason": "This is a live blog of the same Las Vegas Grand Prix practice and qualifying sessions already covered by this card."
-    }
-   ],
-   "title": "Live updates from Las Vegas final practice and qualifying",
-   "summary": "Live coverage followed the Las Vegas Grand Prix weekend, including final practice and qualifying. The updates covered Antonelli's quickest time and the session's key moments.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c51661158",
-   "created": "2026-11-22T13:59:15Z",
-   "stories": [
-    {
-     "title": "Michael Schumacher’s legendary F2004 suffers dramatic crash at Ferrari event",
-     "source": "PlanetF1",
-     "date": "2026-11-21T02:45:20Z",
-     "link": "https://www.planetf1.com/news/michael-schumacher-ferrari-f2004-499p-modificata-crash",
-     "snippet": "That won't buff out!"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Michael Schumacher's F2004 suffers dramatic crash at Ferrari event",
-   "summary": "Michael Schumacher's legendary Ferrari F2004 was involved in a dramatic crash at a Ferrari event. The car was damaged in the incident.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "c4adc85eb",
-   "created": "2026-11-21T01:04:05Z",
-   "stories": [
-    {
-     "title": "On This Day: Hamilton takes vital Qatar win to cut Verstappen’s points lead | Brief",
-     "source": "RaceFans",
-     "date": "2026-11-21T00:01:00Z",
-     "link": "https://www.racefans.net/2026/11/21/on-this-day-qatar-grand-prix/",
-     "snippet": "Hamilton wins in Qatar as Verstappen rebounds after penalty"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "On This Day: Hamilton wins Qatar GP to cut Verstappen's lead",
-   "summary": "A look back at Lewis Hamilton's Qatar win, which cut Max Verstappen's points lead. Verstappen rebounded after a penalty in that race.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-21T01:04:05Z"
-  },
-  {
-   "id": "c287477e6",
-   "created": "2026-11-21T01:04:05Z",
-   "stories": [
-    {
-     "title": "Las Vegas GP: Verstappen fastest in busy final practice LIVE!",
-     "source": "Sky Sports",
-     "date": "2026-11-20T23:30:00Z",
-     "link": "https://www.skysports.com/f1/live-blog/12433/13613768/f1-las-vegas-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-on-the-strip",
-     "snippet": ""
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Verstappen fastest in busy final practice at Las Vegas",
-   "summary": "Sky Sports' live coverage reports Max Verstappen fastest in the busy final practice session at the Las Vegas Grand Prix. The result came on Friday.",
-   "disagreement": "",
-   "label": "Confirmed",
-   "updated": "2026-11-21T01:04:05Z"
-  },
-  {
    "id": "c715f5449",
    "created": "2026-11-30T18:57:54Z",
    "stories": [
@@ -43252,81 +43072,6 @@
   }
  ],
  "decisions": [
-  {
-   "time": "2026-11-21T01:04:05Z",
-   "items": [
-    {
-     "title": "Oscar Piastri lifts lid on FIA penalty at Las Vegas Grand Prix",
-     "source": "PlanetF1",
-     "link": "https://www.planetf1.com/news/fia-oscar-piastri-las-vegas-grand-prix-2026-penalty"
-    },
-    {
-     "card": "cdc91a5c5",
-     "title": "FIA confirms Las Vegas grid penalties, including Antonelli and Stroll"
-    }
-   ],
-   "reason": "The Piastri story is his own comments on his penalty, while the existing card reports the FIA's confirmation of the grid penalty list."
-  },
-  {
-   "time": "2026-11-21T01:04:05Z",
-   "items": [
-    {
-     "title": "Oscar Piastri lifts lid on FIA penalty at Las Vegas Grand Prix",
-     "source": "PlanetF1",
-     "link": "https://www.planetf1.com/news/fia-oscar-piastri-las-vegas-grand-prix-2026-penalty"
-    },
-    {
-     "card": "cf39f0077",
-     "title": "FIA confirms Carlos Sainz grid penalty for Las Vegas Grand Prix"
-    }
-   ],
-   "reason": "The Piastri story is about his penalty and the Sainz card is about a different driver's FIA penalty."
-  },
-  {
-   "time": "2026-11-21T01:04:05Z",
-   "items": [
-    {
-     "title": "Las Vegas Grand Prix 2026 LIVE: Verstappen to be investigated by FIA after Colapinto incident",
-     "source": "PlanetF1",
-     "link": "https://www.planetf1.com/news/las-vegas-grand-prix-2026-fp3-live-updates"
-    },
-    {
-     "card": "c0561402c",
-     "title": "Franco Colapinto calls for FIA support to end online abuse"
-    }
-   ],
-   "reason": "The Verstappen FIA investigation is a different event from Franco Colapinto's call for help with online abuse, even though both involve Colapinto."
-  },
-  {
-   "time": "2026-11-21T01:04:05Z",
-   "items": [
-    {
-     "title": "Fernando Alonso launches Aston Martin tirade in fiery outburst",
-     "source": "GPFans",
-     "link": "https://www.gpfans.com/en/f1-news/1093136/f1-aston-martin-fernando-alonso-outburst-las-vegas-grand-prix/"
-    },
-    {
-     "card": "cea91bef1",
-     "title": "Alonso comments on F1's V8 engine return"
-    }
-   ],
-   "reason": "Alonso's Aston Martin outburst is a different topic from his comments on the return of V8 engines."
-  },
-  {
-   "time": "2026-11-21T01:04:05Z",
-   "items": [
-    {
-     "title": "Las Vegas GP: Verstappen fastest in busy final practice LIVE!",
-     "source": "Sky Sports",
-     "link": "https://www.skysports.com/f1/live-blog/12433/13613768/f1-las-vegas-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-on-the-strip"
-    },
-    {
-     "card": "c079b9f09",
-     "title": "Live coverage of Las Vegas final practice and qualifying"
-    }
-   ],
-   "reason": "The Sky report gives a session result (Verstappen fastest), which is different from the live blogs that were grouped with the existing Friday practice card."
-  },
   {
    "time": "2026-11-21T09:10:11Z",
    "items": [
@@ -50308,6 +50053,36 @@
     }
    ],
    "reason": "The new story covers Ferrari's reaction to Vasseur's exit, while the existing card covers CEO Vigna setting criteria for his successor."
+  },
+  {
+   "time": "2026-12-21T03:50:52Z",
+   "items": [
+    {
+     "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+     "source": "Motorsport.com",
+     "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "card": "c2e1f5302",
+     "title": "Italian media warn Hamilton and Leclerc over Ferrari 'mind games'"
+    }
+   ],
+   "reason": "Irvine's view on Ferrari's lead-driver choice is a different person's opinion from the Italian media warnings about Hamilton and Leclerc's mind games, so they stay separate."
+  },
+  {
+   "time": "2026-12-21T03:50:52Z",
+   "items": [
+    {
+     "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+     "source": "Motorsport.com",
+     "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "card": "cd1dd2d24",
+     "title": "Szafnauer questions Ferrari's Vasseur exit and warns on driver politics"
+    }
+   ],
+   "reason": "The Szafnauer story is about Ferrari's handling of Vasseur's exit and a different commentator's views, so it is not the same comment as Irvine's."
   }
  ],
  "processed": [
@@ -50342,7 +50117,6 @@
   "https://www.autosport.com/f1/news/f1-drivers-go-through-quizzical-exercise-in-stewarding-debate/10878073/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/f1-las-vegas-gp-antonelli-tops-qualifying-but-verstappen-gets-pole/10876233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/f1-las-vegas-gp-report/10876677/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/f1-las-vegas-gp-russell-fastest-in-final-practice-after-verstappen-collision/10876189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/f1-qatar-gp-fp1-report-10878259/10878259/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -50494,7 +50268,6 @@
   "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cwe9k29y7z44o?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.co.uk/sport/formula1/articles/cwg7l0l313rno?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/cxj05mv79z0do?at_medium=RSS&at_campaign=rss",
@@ -50514,7 +50287,6 @@
   "https://www.crash.net/f1/feature/1112386/1/big-questions-hanging-over-ferrari-after-fred-vasseurs-bombshell-exit",
   "https://www.crash.net/f1/feature/1112388/1/massimo-rivola-really-right-person-replace-fred-vasseur-ferrari",
   "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-race-updates-max-verstappen-pole",
-  "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-updates-fp3-and-qualifying",
   "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-qualifying-updates",
   "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-updates-friday-practice",
   "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-fp3-and-qualifying-updates",
@@ -50791,7 +50563,6 @@
   "https://www.crash.net/f1/race-report/1110730/1/max-verstappen-wins-pulsating-las-vegas-gp-ferraris-collide",
   "https://www.crash.net/f1/race-report/1111534/1/kimi-antonelli-wins-qatar-gp-after-damage-robs-george-russell",
   "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake",
-  "https://www.crash.net/f1/results/1110452/1/f1-las-vegas-grand-prix-full-final-practice-results",
   "https://www.crash.net/f1/results/1110512/1/f1-las-vegas-grand-prix-full-qualifying-results",
   "https://www.crash.net/f1/results/1110729/1/formula-1-las-vegas-grand-prix-full-race-results",
   "https://www.crash.net/f1/results/1110733/1/new-f1-championship-standings-after-las-vegas-grand-prix",
@@ -50888,7 +50659,6 @@
   "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
   "https://www.fia.com/news/f1-norris-tops-final-practice-yas-marina-ahead-russell-and-piastri",
   "https://www.fia.com/news/f1-russell-claims-pole-qatar-mercedes-lock-out-front-row",
-  "https://www.fia.com/news/f1-russell-tops-final-practice-las-vegas-after-verstappen-clash",
   "https://www.fia.com/news/f1-verstappen-takes-dramatic-abu-dhabi-victory-after-late-pass-piastri",
   "https://www.fia.com/news/f1-verstappen-tops-opening-practice-abu-dhabi-ahead-ferrari-duo",
   "https://www.fia.com/news/f1-verstappen-wins-action-packed-las-vegas-grand-prix-late-mercedes-drama-delivers-mclaren",
@@ -50963,7 +50733,6 @@
   "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
   "https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe",
   "https://www.formula1.com/en/latest/article/fia-confirm-williams-minor-overspend-breach-in-2025-cost-cap-review.12rGorQ1pzc6aH0LX2WdLZ",
-  "https://www.formula1.com/en/latest/article/fia-confirms-unanimous-agreement-on-framework-for-2030-power-units.AZ7EFvWPyGPH0xG1JS8Ud",
   "https://www.formula1.com/en/latest/article/fp1-antonelli-leads-russell-in-qatar-as-mercedes-control-opening-practice.3v7t8Oja9vAGkic9TxN7FR",
   "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl",
   "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
@@ -51041,7 +50810,6 @@
   "https://www.formula1.com/en/latest/article/live-coverage-qualifying-in-qatar-2026.7bvFDt8DoTdWy7ypbMykjN",
   "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-abu-dhabi-2026.1L8ctJI3T6pt8aQeASSkZL",
   "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-qatar-2026.73fYckKHdfedONjDTaSgeH",
-  "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-las-vegas-2026.50OIQwa2hcjUWGKsiu3h5L",
   "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-qatar-2026.tg0SyDKW7zSS95TpZSB3t",
   "https://www.formula1.com/en/latest/article/live-coverage-thursday-build-up-in-qatar-2026.4WEmmZr6fKX8XU6mHM6lN9",
   "https://www.formula1.com/en/latest/article/massive-lost-opportunity-racing-bulls-drivers-reflect-on-no-points-in-las-vegas-gp.1iWZ2ywDpgkLb1FyxW9mcX",
@@ -51184,7 +50952,6 @@
   "https://www.gpfans.com/en/f1-news/1093148/f1-aston-martin-esteban-ocon-signed-abu-dhabi-test/",
   "https://www.gpfans.com/en/f1-news/1093149/f1-liam-lawson-red-bull-helmut-marko-racing-bulls-glad-las-vegas/",
   "https://www.gpfans.com/en/f1-news/1093150/channel-4-f1-highlights-today-2026-las-vegas-grand-prix-free-uk/",
-  "https://www.gpfans.com/en/f1-news/1093151/f1-results-today-2026-las-vegas-grand-prix-fp3-times-and-positions/",
   "https://www.gpfans.com/en/f1-news/1093152/f1-qualifying-results-las-vegas-grand-prix-2026-times-positions/",
   "https://www.gpfans.com/en/f1-news/1093155/f1-race-today-2026-las-vegas-grand-prix-start-time-tv-channel/",
   "https://www.gpfans.com/en/f1-news/1093156/kim-kardashian-2026-f1-las-vegas-grand-prix-lewis-hamilton/",
@@ -51649,7 +51416,6 @@
   "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-drivers-pay-tribute-after-marc-marquez-announces-motogp-retirement/10879109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/f1-las-vegas-gp-george-russell-tops-final-practice-after-max-verstappen-collision/10876181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-las-vegas-gp-qualifying-report-10876231/10876231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-las-vegas-gp-report/10876675/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-qatar-gp-2026-start-time-schedule-how-to-watch/10877085/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -51669,6 +51435,7 @@
   "https://www.motorsport.com/f1/news/fernando-alonso-i-will-quit-f1-when-i-feel-slow-not-at-a-specific-age/10877599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fernando-alonso-to-miss-qatar-f1-media-day-with-viral-illness/10877849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fernando-alonso-we-cant-be-competitive-with-the-power-unit-we-have/10877596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/ferrari-didnt-focus-on-its-2026-f1-engine-enough-fred-vasseur-admits/10881447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -52083,7 +51850,6 @@
   "https://www.planetf1.com/home-page/typical-fernando-alonso-aston-martin-boss-reacts-dakar-rally-confirmation",
   "https://www.planetf1.com/las-vegas-grand-prix/f1-starting-grid-2026-las-vegas-grand-prix",
   "https://www.planetf1.com/news/2026-f1-drivers-dinner-lewis-hamilton-photos",
-  "https://www.planetf1.com/news/2026-las-vegas-grand-prix-fp3-report",
   "https://www.planetf1.com/news/2026-las-vegas-grand-prix-qualifying-report",
   "https://www.planetf1.com/news/2026-las-vegas-grand-prix-race-report",
   "https://www.planetf1.com/news/2026-qatar-grand-prix-fp1-report",
@@ -52192,7 +51958,6 @@
   "https://www.planetf1.com/news/f1-results-abu-dhabi-grand-prix-2026-qualifying",
   "https://www.planetf1.com/news/f1-results-abu-dhabi-test-2026",
   "https://www.planetf1.com/news/f1-results-abu-dhabi-test-2026-morning",
-  "https://www.planetf1.com/news/f1-results-las-vegas-grand-prix-2026-fp3-strip-circuit",
   "https://www.planetf1.com/news/f1-results-las-vegas-grand-prix-2026-qualifying",
   "https://www.planetf1.com/news/f1-results-las-vegas-grand-prix-2026-race",
   "https://www.planetf1.com/news/f1-results-qatar-grand-prix-2026-fp1",
@@ -52379,8 +52144,6 @@
   "https://www.planetf1.com/news/lando-norris-ted-kravitz-max-verstappen-george-russell-rivalry",
   "https://www.planetf1.com/news/las-vegas-action-defended-max-verstappen-mario-kart-criticism",
   "https://www.planetf1.com/news/las-vegas-gp-overtaking-verstappen-bortoleto-criticism",
-  "https://www.planetf1.com/news/las-vegas-grand-prix-2026-fp3-live-updates",
-  "https://www.planetf1.com/news/las-vegas-grand-prix-2026-live-qualifying-updates",
   "https://www.planetf1.com/news/las-vegas-grand-prix-george-russell-max-verstappen-conflict",
   "https://www.planetf1.com/news/lawrence-stroll-adrian-newey-final-verdict",
   "https://www.planetf1.com/news/lego-f1-race-calendar-prices-pre-orders-launch-date-confirmed-2027-sets",
@@ -52471,7 +52234,6 @@
   "https://www.planetf1.com/news/max-verstappen-george-russell-kimi-antonelli-no-rival",
   "https://www.planetf1.com/news/max-verstappen-george-russell-las-vegas-gp-radio",
   "https://www.planetf1.com/news/max-verstappen-george-russell-las-vegas-gp-red-bull",
-  "https://www.planetf1.com/news/max-verstappen-george-russell-las-vegas-grand-prix-2026-fia",
   "https://www.planetf1.com/news/max-verstappen-george-russell-las-vegas-grand-prix-2026-finger",
   "https://www.planetf1.com/news/max-verstappen-george-russell-rivalry-deeper-roots-liam-lawson",
   "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-red-bull-radio-telling-off",
@@ -52513,7 +52275,6 @@
   "https://www.planetf1.com/news/mercedes-qatar-pace-tarmac-kimi-antonelli",
   "https://www.planetf1.com/news/mercedes-reveals-george-russell-qatar-gp-damage",
   "https://www.planetf1.com/news/mercedes-significant-reason-abu-dhabi-gp-spec-shift",
-  "https://www.planetf1.com/news/michael-schumacher-ferrari-f2004-499p-modificata-crash",
   "https://www.planetf1.com/news/middle-east-return-qatar-grand-prix-bosses-react",
   "https://www.planetf1.com/news/mika-hakkinen-daughter-at-centre-of-new-announcement",
   "https://www.planetf1.com/news/mike-krack-aston-martin-exit-formula-1-sabbatical",
@@ -52590,10 +52351,8 @@
   "https://www.racefans.net/2026/11/21/drivers-expect-extreme-slipstream-to-create-monza-style-race-at-las-vegas/",
   "https://www.racefans.net/2026/11/21/hamilton-reveals-car-damage-leclerc-very-angry-as-ferrari-pair-fail-to-reach-q3/",
   "https://www.racefans.net/2026/11/21/norris-fears-passing-will-be-impossible-due-to-insane-straight-line-speed-deficit/",
-  "https://www.racefans.net/2026/11/21/on-this-day-qatar-grand-prix/",
   "https://www.racefans.net/2026/11/21/on-this-day-zak-brown-takes-charge-at-struggling-mclaren/",
   "https://www.racefans.net/2026/11/21/pirellis-f1-tyres-still-cant-cope-with-losail-maximum-stint-lengths-imposed-again/",
-  "https://www.racefans.net/2026/11/21/russell-comfortably-leads-mercedes-one-two-verstappen-faces-two-investigations/",
   "https://www.racefans.net/2026/11/21/somebodys-got-to-stand-up-to-that-guy-says-russell-after-latest-verstappen-clash/",
   "https://www.racefans.net/2026/11/21/verstappen-warned-over-russell-incident-cleared-over-colapinto-incident-in-practice/",
   "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-in-pictures/",
@@ -52785,7 +52544,6 @@
   "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
   "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
   "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
-  "https://www.skysports.com/f1/live-blog/12433/13613768/f1-las-vegas-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-on-the-strip",
   "https://www.skysports.com/f1/live-blog/12433/13615079/f1-las-vegas-gp-live-race-updates-results-stream-and-highlights-from-21st-round-of-2026-formula-1-season-in-usa",
   "https://www.skysports.com/f1/live-blog/12433/13617151/f1-qatar-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-at-lusail-international-circuit",
   "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
@@ -52986,7 +52744,6 @@
   "https://www.the-race.com/formula-1/podcast-how-mclaren-lost-to-red-bull-twice-in-abu-dhabi/",
   "https://www.the-race.com/formula-1/qatar-gp-f1-podcast-would-antonelli-really-gift-russell-victory/",
   "https://www.the-race.com/formula-1/red-bull-finally-reveals-lambiase-exit-plans/",
-  "https://www.the-race.com/formula-1/russell-and-verstappen-make-contact-in-final-vegas-f1-practice/",
   "https://www.the-race.com/formula-1/russell-beats-unhappy-antonelli-to-take-qatar-gp-pole/",
   "https://www.the-race.com/formula-1/russell-feels-punished-for-being-too-open-and-honest/",
   "https://www.the-race.com/formula-1/russell-wont-accept-being-screwed-over-by-verstappen/",
