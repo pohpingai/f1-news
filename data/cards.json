@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T20:45:24Z",
+ "updated": "2026-12-22T02:59:39Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
   "date": "2026-12-22",
-  "text": "Aston Martin confirmed Andy Cowell's departure at year-end and hired former Honda engineer David George ahead of 2027, the day's most widely covered F1 story.",
-  "written": "2026-12-21T20:45:24Z"
+  "text": "Aston Martin confirms Andy Cowell is leaving at year's end, while Ferrari's search for a new team principal to replace Fred Vasseur continues to dominate the headlines.",
+  "written": "2026-12-22T02:59:39Z"
  },
  "cards": [
   {
@@ -25,6 +25,44 @@
    "disagreement": "",
    "label": "Opinion",
    "updated": "2026-12-10T06:05:06Z"
+  },
+  {
+   "id": "c8d5c2928",
+   "created": "2026-12-22T02:59:39Z",
+   "stories": [
+    {
+     "title": "Who will be Ferrari's next F1 boss? MotoGP mastermind, Horner and other leading candidates",
+     "source": "ESPN",
+     "date": "2026-12-21T22:44:02Z",
+     "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
+     "snippet": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Who could replace Fred Vasseur as Ferrari boss? Leading candidates assessed",
+   "summary": "ESPN assesses the leading contenders to replace Fred Vasseur at Ferrari, including Massimo Rivola and Christian Horner. The piece is an analysis of the candidates rather than a confirmed appointment.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-22T02:59:39Z"
+  },
+  {
+   "id": "c023b83a7",
+   "created": "2026-12-22T02:59:39Z",
+   "stories": [
+    {
+     "title": "F1 champion Jacques Villeneuve secures full-time racing seat for 2027",
+     "source": "GPFans",
+     "date": "2026-12-21T21:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094507/jacques-villeneuve-f1-champion-lechner-racing-2027-seat/",
+     "snippet": "F1 champion Jacques Villeneuve will make a return to full-time racing action in 2027."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Jacques Villeneuve secures full-time racing seat for 2027",
+   "summary": "F1 champion Jacques Villeneuve will return to full-time racing in 2027. The report confirms he has secured a seat for that season.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-22T02:59:39Z"
   },
   {
    "id": "cb9bc0d16",
@@ -236,6 +274,41 @@
    "updated": "2026-12-21T20:45:24Z"
   },
   {
+   "id": "c2c6323ab",
+   "created": "2026-12-21T20:45:24Z",
+   "stories": [
+    {
+     "title": "Franco Colapinto ‘fulfils dream’ as Argentine football legend honoured",
+     "source": "PlanetF1",
+     "date": "2026-12-21T15:14:32Z",
+     "link": "https://www.planetf1.com/news/franco-colapinto-carlos-tevez-football-testimonial",
+     "snippet": "Franco Colapinto was among a major sporting spectacle in Buenos Aires."
+    },
+    {
+     "title": "Colapinto grateful to Tevez for helping him 'fulfil dream' in farewell match",
+     "source": "ESPN",
+     "date": "2026-12-21T18:22:36Z",
+     "link": "https://www.espn.com/f1/story/_/id/50849380/franco-colapinto-carlos-tevez-exhibition-dream",
+     "snippet": "Franco Colapinto has thanked Carlos Tevez for allowing him to \"fulfill another dream\" after the Formula 1 driver participated in his farewell exhibition match."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-22T02:59:39Z",
+     "added": [
+      "https://www.espn.com/f1/story/_/id/50849380/franco-colapinto-carlos-tevez-exhibition-dream"
+     ],
+     "joined_existing": true,
+     "reason": "Both stories cover Franco Colapinto's appearance at the Buenos Aires football spectacle, which was the farewell exhibition match."
+    }
+   ],
+   "title": "Colapinto plays in Buenos Aires football farewell match with Tevez",
+   "summary": "Franco Colapinto took part in the farewell exhibition match of Carlos Tevez in Buenos Aires. Colapinto thanked Tevez for helping him fulfil another dream.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-22T02:59:39Z"
+  },
+  {
    "id": "c27ec89aa",
    "created": "2026-12-21T20:45:24Z",
    "stories": [
@@ -291,6 +364,25 @@
    "disagreement": "",
    "label": "Opinion",
    "updated": "2026-12-21T20:45:24Z"
+  },
+  {
+   "id": "c87c3dc66",
+   "created": "2026-12-22T02:59:39Z",
+   "stories": [
+    {
+     "title": "F1 world champion Antonelli congratulated at Vatican by Pope Leo XIV",
+     "source": "ESPN",
+     "date": "2026-12-21T17:44:26Z",
+     "link": "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican",
+     "snippet": "Pope Leo XIV, a car aficionado known for taking lengthy road trips when he was younger and his love of all things automotive, met with Formula 1 champion Kimi Antonelli on Monday to congratulate him…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Pope Leo XIV congratulates Kimi Antonelli on F1 title at Vatican",
+   "summary": "Pope Leo XIV met with Formula 1 champion Kimi Antonelli on Monday to congratulate him. The report notes the Pope's known love of cars and past road trips.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-22T02:59:39Z"
   },
   {
    "id": "cb35e2254",
@@ -452,25 +544,6 @@
    "summary": "F1's end-of-season report says its biggest ever race attendances were recorded in 2026. The report also claims fans enjoyed the season more than 2025 and that every race sold out.",
    "disagreement": "",
    "label": "Confirmed",
-   "updated": "2026-12-21T20:45:24Z"
-  },
-  {
-   "id": "c2c6323ab",
-   "created": "2026-12-21T20:45:24Z",
-   "stories": [
-    {
-     "title": "Franco Colapinto ‘fulfils dream’ as Argentine football legend honoured",
-     "source": "PlanetF1",
-     "date": "2026-12-21T15:14:32Z",
-     "link": "https://www.planetf1.com/news/franco-colapinto-carlos-tevez-football-testimonial",
-     "snippet": "Franco Colapinto was among a major sporting spectacle in Buenos Aires."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Franco Colapinto honoured at Buenos Aires football spectacle",
-   "summary": "Franco Colapinto took part in a major sporting event in Buenos Aires honouring an Argentine football legend. PlanetF1 says it fulfilled a dream for him.",
-   "disagreement": "",
-   "label": "Reported",
    "updated": "2026-12-21T20:45:24Z"
   },
   {
@@ -1747,14 +1820,30 @@
      "date": "2026-12-20T07:58:00Z",
      "link": "https://www.gpfans.com/en/f1-news/1094451/why-ferrari-fired-another-senior-f1-figure-matteo-togninalli-where-lewis-hamilton-fits-in/",
      "snippet": "Ferrari has seen two senior departures from the team in the last week, with team principal Fred Vasseur followed out of the Maranello exit door by head of track engineering Matteo Togninalli."
+    },
+    {
+     "title": "Ferrari rocked by second senior departure in a week as Togninalli leaves",
+     "source": "ESPN",
+     "date": "2026-12-18T10:45:51Z",
+     "link": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
+     "snippet": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, marking the second big departure this week after the resignation of team principal Fred Vasseur on Monday."
     }
    ],
-   "merge_reasons": [],
-   "title": "Why Ferrari really fired Togninalli, and where Hamilton fits",
-   "summary": "Ferrari has seen two senior departures in a week, with Fred Vasseur and Matteo Togninalli both leaving. The GPFans piece analyses the reasons behind Togninalli's exit and Lewis Hamilton's position.",
+   "merge_reasons": [
+    {
+     "time": "2026-12-22T02:59:39Z",
+     "added": [
+      "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur"
+     ],
+     "joined_existing": true,
+     "reason": "Both stories cover the departure of Matteo Togninalli from Ferrari."
+    }
+   ],
+   "title": "Ferrari's Togninalli leaves, the second senior departure this week",
+   "summary": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, following team principal Fred Vasseur's resignation on Monday. The exit is described as the second big departure at Ferrari in a week.",
    "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-12-20T09:53:57Z"
+   "label": "Reported",
+   "updated": "2026-12-22T02:59:39Z"
   },
   {
    "id": "ce56be6dd",
@@ -40718,20 +40807,6 @@
    "created": "2026-11-26T22:47:11Z",
    "stories": [
     {
-     "title": "F1 - 2026 Las Vegas Grand Prix Post-Race Press Conference Transcript",
-     "source": "FIA",
-     "date": "2026-11-21T22:59:00Z",
-     "link": "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-race-press-conference-transcript",
-     "snippet": "DRIVERS 1 – Max VERSTAPPEN (Red Bull Racing) 2 – Lando NORRIS (McLaren) 3 – Oscar Piastri (McLaren) TRACK INTERVIEWS (Conducted by David Coulthard) Q: Oscar Piastri, wow, what a race! P17…"
-    },
-    {
-     "title": "Las Vegas GP: Verstappen leads Russell as Safety Car pauses thrilling battle LIVE!",
-     "source": "Sky Sports",
-     "date": "2026-11-22T02:53:00Z",
-     "link": "https://www.skysports.com/f1/live-blog/12433/13615079/f1-las-vegas-gp-live-race-updates-results-stream-and-highlights-from-21st-round-of-2026-formula-1-season-in-usa",
-     "snippet": "Follow live updates and watch the best video from the Las Vegas Grand Prix. Watch live on Sky Sports F1 and Main Event"
-    },
-    {
      "title": "F1 Las Vegas Grand Prix LIVE: Race updates as Max Verstappen leads",
      "source": "Crash.net",
      "date": "2026-11-22T03:00:00Z",
@@ -41755,63 +41830,6 @@
    "disagreement": "",
    "label": "Opinion",
    "updated": "2026-11-22T13:59:15Z"
-  },
-  {
-   "id": "cc4ad2185",
-   "created": "2026-11-26T22:47:11Z",
-   "stories": [
-    {
-     "title": "Our final Las Vegas Grand Prix betting predictions",
-     "source": "Formula1.com",
-     "date": "2026-11-21T22:43:59Z",
-     "link": "https://www.formula1.com/en/latest/article/our-final-las-vegas-grand-prix-betting-predictions-before-lights-out-on-the-strip.4jYqIilNqAOjx4y3poORZX",
-     "snippet": "Our expert betting writers bring you their final predictions and latest odds before the Las Vegas Grand Prix."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Final betting predictions and odds for Las Vegas Grand Prix",
-   "summary": "Formula1.com published its final betting predictions and latest odds before the Las Vegas Grand Prix. The piece is aimed at F1 bettors.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-26T22:47:11Z"
-  },
-  {
-   "id": "cc7669f1c",
-   "created": "2026-11-30T18:57:54Z",
-   "stories": [
-    {
-     "title": "Martin Brundle absent at Las Vegas Grand Prix - this is why",
-     "source": "GPFans",
-     "date": "2026-11-21T21:28:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093200/martin-brundle-sky-sports-f1-absent-las-vegas-grand-prix-2026/",
-     "snippet": "Martin Brundle will not be on co-commentary duty for the Las Vegas Grand Prix, in what will be a letdown to his legion of fans getting up early/staying up late to watch the race."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Martin Brundle will not commentate on Las Vegas Grand Prix",
-   "summary": "Martin Brundle will not be on co-commentary duty for the Las Vegas Grand Prix. GPFans reports this will disappoint fans who watch the race.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-30T18:57:54Z"
-  },
-  {
-   "id": "c0c952f25",
-   "created": "2026-11-30T18:57:54Z",
-   "stories": [
-    {
-     "title": "Lando Norris teases celebration rethink after Brazil champagne smash",
-     "source": "PlanetF1",
-     "date": "2026-11-21T21:03:32Z",
-     "link": "https://www.planetf1.com/news/lando-norris-celebration-champagne-change",
-     "snippet": "Time for change?"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Norris teases possible rethink of celebration after Brazil champagne smash",
-   "summary": "Lando Norris has teased a possible change to his celebration after smashing a champagne bottle in Brazil. He asked whether it is time for change.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-11-30T18:57:54Z"
   },
   {
    "id": "c715f5449",
@@ -48826,6 +48844,66 @@
     }
    ],
    "reason": "The Komatsu link is a different candidate to the unnamed target in the existing Ferrari card, so they are separate stories."
+  },
+  {
+   "time": "2026-12-22T02:59:39Z",
+   "items": [
+    {
+     "title": "Who will be Ferrari's next F1 boss? MotoGP mastermind, Horner and other leading candidates",
+     "source": "ESPN",
+     "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
+    },
+    {
+     "card": "c8a58c6bb",
+     "title": "Christian Horner's Ferrari chances may already be damaged"
+    }
+   ],
+   "reason": "The ESPN candidate assessment is a broad roundup of several contenders, while the Horner card is an analysis focused only on Christian Horner's chances."
+  },
+  {
+   "time": "2026-12-22T02:59:39Z",
+   "items": [
+    {
+     "title": "Who will be Ferrari's next F1 boss? MotoGP mastermind, Horner and other leading candidates",
+     "source": "ESPN",
+     "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
+    },
+    {
+     "card": "c784f8724",
+     "title": "Ferrari may miss out on a key team principal target"
+    }
+   ],
+   "reason": "The ESPN roundup covers many candidates, whereas the separate report is about one target turning down the Ferrari role."
+  },
+  {
+   "time": "2026-12-22T02:59:39Z",
+   "items": [
+    {
+     "title": "F1 world champion Antonelli congratulated at Vatican by Pope Leo XIV",
+     "source": "ESPN",
+     "link": "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican"
+    },
+    {
+     "card": "c8199b57d",
+     "title": "What Kimi Antonelli's title win means to Italy"
+    }
+   ],
+   "reason": "The Pope's congratulations are a separate meeting from the Formula1.com piece on what Antonelli's title means to Italy."
+  },
+  {
+   "time": "2026-12-22T02:59:39Z",
+   "items": [
+    {
+     "title": "F1 world champion Antonelli congratulated at Vatican by Pope Leo XIV",
+     "source": "ESPN",
+     "link": "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican"
+    },
+    {
+     "card": "c8a569726",
+     "title": "Kimi Antonelli's meeting with Giorgia Meloni confirmed"
+    }
+   ],
+   "reason": "The Pope's meeting with Antonelli is a different event from his meeting with Giorgia Meloni."
   }
  ],
  "processed": [
@@ -49353,6 +49431,10 @@
   "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
   "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
   "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
+  "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
+  "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
+  "https://www.espn.com/f1/story/_/id/50849380/franco-colapinto-carlos-tevez-exhibition-dream",
+  "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican",
   "https://www.espn.com/racing/f1/story/_/id/50562576/verstappen-russell-feud-f1-las-vegas",
   "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix",
   "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
@@ -49365,7 +49447,6 @@
   "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-race-press-conference-transcript",
   "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
   "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript",
-  "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-race-press-conference-transcript",
   "https://www.fia.com/news/f1-2026-qatar-gp-schedule-press-conferences",
   "https://www.fia.com/news/f1-2026-qatar-grand-prix-friday-press-conference-transcript",
   "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript",
@@ -49545,7 +49626,6 @@
   "https://www.formula1.com/en/latest/article/our-abu-dhabi-grand-prix-bet-builder-selections-after-isack-hadjar-secures-his-first-ever-f1-pole.4CIne9lM4RDIwjfoz8AzSV",
   "https://www.formula1.com/en/latest/article/our-early-bet-builder-selections-for-the-qatar-grand-prix.7FBX6XRKhMuX5CMZ996cZ1",
   "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
-  "https://www.formula1.com/en/latest/article/our-final-las-vegas-grand-prix-betting-predictions-before-lights-out-on-the-strip.4jYqIilNqAOjx4y3poORZX",
   "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6",
   "https://www.formula1.com/en/latest/article/our-qatar-grand-prix-bet-builder-selections-after-george-russell-claims-pole-position.7wzHjoOmW9wT3vmNIKMDd8",
   "https://www.formula1.com/en/latest/article/perez-and-camara-react-to-las-vegas-grand-prix-clash-as-perez-receives-penalty-for-qatar.2WhxfuDIpCN5yN35Zupw8M",
@@ -49658,7 +49738,6 @@
   "https://www.gpfans.com/en/f1-news/1093139/f1-cadillac-colton-herta-2027-rejects-reserve-role-exit/",
   "https://www.gpfans.com/en/f1-news/1093149/f1-liam-lawson-red-bull-helmut-marko-racing-bulls-glad-las-vegas/",
   "https://www.gpfans.com/en/f1-news/1093197/f1-max-verstappen-george-russell-jacques-villeneuve-middle-finger-las-vegas-grand-prix/",
-  "https://www.gpfans.com/en/f1-news/1093200/martin-brundle-sky-sports-f1-absent-las-vegas-grand-prix-2026/",
   "https://www.gpfans.com/en/f1-news/1093201/f1-news-today-charles-leclerc-ferrari-crash-las-vegas-grand-prix-barcelona-f2004/",
   "https://www.gpfans.com/en/f1-news/1093206/f1-ollie-bearman-haas-ferrari-alpine-contract-2027-grid-flavio-briatore-talks/",
   "https://www.gpfans.com/en/f1-news/1093209/lewis-hamilton-penalty-fia-f1-las-vegas-grand-prix-2026/",
@@ -50052,6 +50131,7 @@
   "https://www.gpfans.com/en/f1-news/1094492/f1-ferrari-christian-horner-team-principal-big-problem-lewis-hamilton/",
   "https://www.gpfans.com/en/f1-news/1094496/f1-max-verstappen-red-bull-abu-dhabi-2021-lewis-hamilton-cramp-last-corner/",
   "https://www.gpfans.com/en/f1-news/1094503/f1-fans-esteban-ocon-haas-season-review-video-fury/",
+  "https://www.gpfans.com/en/f1-news/1094507/jacques-villeneuve-f1-champion-lechner-racing-2027-seat/",
   "https://www.gpfans.com/en/f1-news/1094511/aston-martin-f1-david-george-honda-andy-cowell-exit/",
   "https://www.gpfans.com/en/f1-news/1094512/f1-byd-red-bull-racing-bulls-williams-2030-new-rules-engine-deal/",
   "https://www.gpfans.com/en/f1-news/1094513/ayao-komatsu-haas-f1-ferrari-team-principal-link/",
@@ -50811,7 +50891,6 @@
   "https://www.planetf1.com/news/lando-norris-abu-dhabi-penalty-hamilton-verstappen-2021",
   "https://www.planetf1.com/news/lando-norris-abu-dhabi-penalty-mclaren-options",
   "https://www.planetf1.com/news/lando-norris-addresses-mclaren-f1-2026-claim",
-  "https://www.planetf1.com/news/lando-norris-celebration-champagne-change",
   "https://www.planetf1.com/news/lando-norris-details-mclaren-las-vegas-issue",
   "https://www.planetf1.com/news/lando-norris-explains-mclaren-strategy",
   "https://www.planetf1.com/news/lando-norris-fia-verdict-odds-george-russell-sabu-dhabi-gp",
@@ -51212,7 +51291,6 @@
   "https://www.racefans.net/2026/12/21/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
   "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
   "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
-  "https://www.skysports.com/f1/live-blog/12433/13615079/f1-las-vegas-gp-live-race-updates-results-stream-and-highlights-from-21st-round-of-2026-formula-1-season-in-usa",
   "https://www.skysports.com/f1/live-blog/12433/13617151/f1-qatar-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-at-lusail-international-circuit",
   "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
   "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
