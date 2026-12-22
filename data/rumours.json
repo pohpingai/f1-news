@@ -1,7 +1,74 @@
 {
- "updated": "2026-12-22T10:59:51Z",
+ "updated": "2026-12-22T18:44:31Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rf137ff74",
+   "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
+   "people": [
+    "Ferrari",
+    "Christian Horner"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-22T17:44:00Z",
+   "last_seen": "2026-12-22T17:44:00Z",
+   "sources": [
+    {
+     "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
+     "source": "GPFans",
+     "date": "2026-12-22T17:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/"
+    }
+   ],
+   "cards": [
+    "cfb670dc4"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-22T18:44:31Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-22)",
+     "reason": "The known Horner rumours say he is among the candidates being considered or that his chances are threatened, but none say Ferrari has opened talks with him, which is a more specific claim.",
+     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
+    }
+   ]
+  },
+  {
+   "id": "re63bfb86",
+   "claim": "Ferrari's decision on replacing Fred Vasseur as team principal could reportedly be delayed by an FIA rule, so it may not be settled before Christmas.",
+   "people": [
+    "Ferrari",
+    "Vasseur",
+    "FIA"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-22T11:28:00Z",
+   "last_seen": "2026-12-22T11:28:00Z",
+   "sources": [
+    {
+     "title": "Ferrari timeline for Fred Vasseur replacement decision outlined as FIA rule delays process",
+     "source": "GPFans",
+     "date": "2026-12-22T11:28:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094540/f1-ferrari-team-principal-replacement-fia-rule-when-decision-made/"
+    }
+   ],
+   "cards": [
+    "c5819df85"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-22T18:44:31Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-22)",
+     "reason": "None of the known rumours cover a timeline for the decision or an FIA rule causing a delay.",
+     "card": "Ferrari's Vasseur replacement decision delayed by FIA rule, report says"
+    }
+   ]
+  },
   {
    "id": "r43c4f04b",
    "claim": "Christian Horner's chances of returning as Ferrari team principal could reportedly be threatened because a top Ferrari target has held talks with Elkann.",
@@ -356,7 +423,7 @@
     "Fred Vasseur"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-15T12:13:27Z",
    "last_seen": "2026-12-17T16:55:00Z",
    "sources": [
@@ -2799,20 +2866,12 @@
   }
  ],
  "tracked_cards": {
-  "ca6a31dae": "1|Confirmed",
-  "c03886e43": "16|Confirmed",
-  "c258988c7": "2|Reported",
-  "ce371d9be": "2|Reported",
+  "c03886e43": "10|Confirmed",
   "ca8f4fbd3": "2|Reported",
   "c320dcec0": "2|Rumour",
-  "cdde0e92e": "1|Confirmed",
-  "c7a46eb03": "1|Reported",
-  "c94922007": "1|Reported",
-  "c02a8785b": "2|Reported",
-  "c91ffb4f5": "1|Reported",
-  "c977d0be7": "3|Reported",
-  "c1f537eb6": "1|Reported",
-  "ceb2fcbd8": "9|Confirmed",
+  "c02a8785b": "1|Reported",
+  "c977d0be7": "2|Reported",
+  "ceb2fcbd8": "4|Confirmed",
   "c81f39483": "1|Reported",
   "c1b33e548": "3|Reported",
   "c80ed89a9": "2|Reported",
@@ -2853,7 +2912,7 @@
   "c4882c359": "4|Reported",
   "c2c88022a": "1|Reported",
   "cbbdf3965": "6|Confirmed",
-  "ca25c402d": "2|Reported",
+  "ca25c402d": "1|Reported",
   "c9190bd9a": "2|Reported",
   "c859620aa": "1|Reported",
   "c43117d14": "4|Confirmed",
@@ -2865,7 +2924,7 @@
   "c4e5e0228": "2|Reported",
   "c825da304": "1|Reported",
   "c184f8b4c": "1|Rumour",
-  "ce2853e95": "3|Confirmed",
+  "ce2853e95": "2|Confirmed",
   "cb3e5d5ba": "1|Reported",
   "cbb9e6679": "1|Reported",
   "c3dab8cae": "1|Reported",
@@ -2905,13 +2964,6 @@
   "c1c9b1f79": "1|Reported",
   "cd5811143": "1|Reported",
   "c53bfc778": "1|Reported",
-  "c31269f57": "1|Confirmed",
-  "ca28b228a": "1|Confirmed",
-  "c5a695938": "1|Confirmed",
-  "c17643ae7": "1|Reported",
-  "c82ca2e51": "1|Reported",
-  "c2214f844": "1|Reported",
-  "c54067b5f": "1|Reported",
   "cbc57a26e": "1|Reported",
   "ce905dcf6": "10|Reported",
   "cca7f34fb": "1|Reported",
@@ -3774,7 +3826,7 @@
   "cbf792e10": "1|Reported",
   "ca43aa7d6": "2|Reported",
   "c8e4a87b7": "1|Reported",
-  "c83dd5a68": "1|Confirmed",
+  "c83dd5a68": "2|Confirmed",
   "c9a2f0614": "1|Reported",
   "c8b38575c": "1|Rumour",
   "c4903950a": "1|Rumour",
@@ -3803,6 +3855,13 @@
   "c365b97f3": "1|Reported",
   "c6e6a1d80": "1|Reported",
   "c0ea7563f": "1|Reported",
-  "cd1294d03": "1|Reported"
+  "cd1294d03": "1|Reported",
+  "c5819df85": "1|Rumour",
+  "cfb670dc4": "1|Rumour",
+  "cd6df5c91": "1|Reported",
+  "c93bdd23e": "1|Reported",
+  "c0b68df2d": "1|Reported",
+  "cfa51a3b9": "3|Confirmed",
+  "c85354077": "1|Confirmed"
  }
 }
