@@ -1,7 +1,80 @@
 {
- "updated": "2026-12-22T03:00:56Z",
+ "updated": "2026-12-22T10:59:51Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r43c4f04b",
+   "claim": "Christian Horner's chances of returning as Ferrari team principal could reportedly be threatened because a top Ferrari target has held talks with Elkann.",
+   "people": [
+    "Christian Horner",
+    "Ferrari",
+    "Elkann"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-12-22T07:58:00Z",
+   "last_seen": "2026-12-22T10:36:00Z",
+   "sources": [
+    {
+     "title": "Christian Horner return threat as Ferrari target holds talks with Elkann",
+     "source": "GPFans",
+     "date": "2026-12-22T07:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094502/christian-horner-f1-return-threat-ferrari-elkann-rivola-talks/"
+    },
+    {
+     "title": "Christian Horner return threat as shock new name linked with Ferrari - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-22T10:36:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094522/f1-news-today-horner-return-threat-new-name-in-ferrari-link/"
+    }
+   ],
+   "cards": [
+    "cf570f8e0"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-22T10:59:51Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-22); GPFans (2026-12-22)",
+     "reason": "The known rumour says Horner is among the candidates being considered, but this card is a different claim that his chances are hurt by a rival target's talks with the chairman, and it does not name the target.",
+     "card": "Horner return threat as Ferrari target holds talks with Elkann"
+    }
+   ]
+  },
+  {
+   "id": "rbf414798",
+   "claim": "Ferrari could reportedly be considering two team bosses to replace Fred Vasseur.",
+   "people": [
+    "Ferrari",
+    "Fred Vasseur"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-22T07:14:00Z",
+   "last_seen": "2026-12-22T07:14:00Z",
+   "sources": [
+    {
+     "title": "Ferrari plot 'TWO F1 team boss' idea as replacement for Fred Vasseur takes big twist",
+     "source": "GPFans",
+     "date": "2026-12-22T07:14:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094520/f1-ferrari-two-team-principals-fred-vasseur-massimo-rivola-antonello-coletta/"
+    }
+   ],
+   "cards": [
+    "cda2312db"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-22T10:59:51Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-22)",
+     "reason": "The known rumours about replacing Vasseur each name a single candidate or a single new name, whereas this claim describes a different plan of splitting the role between two team bosses.",
+     "card": "Ferrari reportedly considering two team bosses to replace Vasseur"
+    }
+   ]
+  },
   {
    "id": "rc2e520e8",
    "claim": "Haas F1 boss Komatsu could reportedly be linked with the vacant Ferrari team principal role.",
@@ -2726,19 +2799,11 @@
   }
  ],
  "tracked_cards": {
-  "c6dafad24": "1|Confirmed",
-  "ce141cbe9": "6|Confirmed",
-  "c1917b7f5": "1|Reported",
-  "c31f47490": "1|Confirmed",
-  "ca6a31dae": "16|Confirmed",
-  "c03886e43": "41|Confirmed",
-  "c258988c7": "6|Reported",
-  "ce371d9be": "6|Reported",
-  "c364c0fff": "8|Reported",
-  "ce97d7c6c": "1|Confirmed",
-  "ca8f4fbd3": "3|Reported",
-  "ca29fe316": "1|Reported",
-  "c55740f86": "1|Confirmed",
+  "ca6a31dae": "1|Confirmed",
+  "c03886e43": "16|Confirmed",
+  "c258988c7": "2|Reported",
+  "ce371d9be": "2|Reported",
+  "ca8f4fbd3": "2|Reported",
   "c320dcec0": "2|Rumour",
   "cdde0e92e": "1|Confirmed",
   "c7a46eb03": "1|Reported",
@@ -2840,19 +2905,9 @@
   "c1c9b1f79": "1|Reported",
   "cd5811143": "1|Reported",
   "c53bfc778": "1|Reported",
-  "c31269f57": "4|Confirmed",
-  "c00b975dd": "1|Reported",
-  "ce4685f19": "6|Confirmed",
-  "c8374f520": "1|Reported",
-  "ca28b228a": "2|Confirmed",
-  "c5a695938": "2|Confirmed",
-  "c81d698e5": "1|Reported",
-  "c35c5431f": "1|Reported",
-  "ca360a025": "1|Reported",
-  "c2205d909": "1|Confirmed",
-  "c69d54557": "1|Reported",
-  "c5bb63b26": "1|Reported",
-  "c50767d66": "1|Reported",
+  "c31269f57": "1|Confirmed",
+  "ca28b228a": "1|Confirmed",
+  "c5a695938": "1|Confirmed",
   "c17643ae7": "1|Reported",
   "c82ca2e51": "1|Reported",
   "c2214f844": "1|Reported",
@@ -3704,7 +3759,7 @@
   "c71988402": "1|Reported",
   "cb8bee08b": "1|Reported",
   "c4354fc80": "1|Reported",
-  "cd7d0a0aa": "1|Reported",
+  "cd7d0a0aa": "2|Reported",
   "c70868fa9": "1|Reported",
   "cd416baf7": "1|Reported",
   "cad00d3d0": "1|Reported",
@@ -3740,6 +3795,14 @@
   "c5c786d34": "1|Reported",
   "cebcb19d3": "2|Reported",
   "c87c3dc66": "1|Reported",
-  "c023b83a7": "1|Reported"
+  "c023b83a7": "1|Reported",
+  "cda2312db": "1|Rumour",
+  "cf570f8e0": "2|Rumour",
+  "c81b47acc": "1|Reported",
+  "ca66ec3cd": "1|Reported",
+  "c365b97f3": "1|Reported",
+  "c6e6a1d80": "1|Reported",
+  "c0ea7563f": "1|Reported",
+  "cd1294d03": "1|Reported"
  }
 }
