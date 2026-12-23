@@ -1,7 +1,82 @@
 {
- "updated": "2026-12-23T08:16:48Z",
+ "updated": "2026-12-23T17:00:51Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rd3f1d26a",
+   "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
+   "people": [
+    "Christian Horner",
+    "Ferrari",
+    "Brundle"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-16T07:07:59Z",
+   "last_seen": "2026-12-23T11:49:36Z",
+   "sources": [
+    {
+     "title": "Brundle quizzed on Christian Horner to Ferrari prospect as rumours swirl",
+     "source": "PlanetF1",
+     "date": "2026-12-16T07:07:59Z",
+     "link": "https://www.planetf1.com/news/christian-horner-ferrari-rumours-martin-brundle"
+    },
+    {
+     "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
+     "source": "Crash.net",
+     "date": "2026-12-18T16:50:00Z",
+     "link": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns"
+    },
+    {
+     "title": "Christian Horner's chances of joining Ferrari boosted after comments from Maranello chief",
+     "source": "GPFans",
+     "date": "2026-12-19T07:28:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094443/f1-christian-horner-ferrari-benedetto-vigna-team-principal-chances-boosted/"
+    },
+    {
+     "title": "Christian Horner receives Ferrari boost after demands of rival candidate emerge – report",
+     "source": "PlanetF1",
+     "date": "2026-12-23T11:49:36Z",
+     "link": "https://www.planetf1.com/news/christian-horner-ferrari-update-massimo-rivola-demands"
+    }
+   ],
+   "cards": [
+    "c937f079e",
+    "c9ec4e39c",
+    "cfb8ca1a2"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-16T13:10:47Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-16)",
+     "reason": "No known rumour covers Horner as a candidate for Ferrari's team principal role; the known Horner rumours concern his time out of F1 and the Cadillac deal.",
+     "card": "Brundle quizzed on Christian Horner as Ferrari candidate"
+    },
+    {
+     "time": "2026-12-18T17:22:38Z",
+     "event": "new sources",
+     "detail": "1 new source(s): Crash.net (2026-12-18)",
+     "reason": "The card says Ferrari is reportedly open to evaluating Christian Horner as a replacement for Fred Vasseur, which is the same claim as the known rumour that Horner is among the candidates being considered for Ferrari's team principal role.",
+     "card": "Ferrari reportedly open to evaluating Horner as Vasseur successor"
+    },
+    {
+     "time": "2026-12-19T13:51:02Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-19)",
+     "reason": "Both cards say Ferrari is considering Christian Horner as a candidate to replace Fred Vasseur, so this is the same claim as the known rumour.",
+     "card": "Ferrari hints it could consider Christian Horner as Vasseur successor"
+    },
+    {
+     "time": "2026-12-23T17:00:51Z",
+     "event": "new sources",
+     "detail": "1 new source(s): PlanetF1 (2026-12-23)",
+     "reason": "The card says Horner appears back in the game as a Ferrari team principal contender, which is the same claim as the known rumour that he is among the candidates being considered for the role.",
+     "card": "Horner gets Ferrari boost after rival candidate's demands emerge"
+    }
+   ]
+  },
   {
    "id": "r84817976",
    "claim": "Christian Horner could reportedly be linked with a role at Williams, which is reportedly facing an ultimatum for Vowles.",
@@ -415,67 +490,6 @@
      "detail": "First seen: GPFans (2026-12-20)",
      "reason": "No known rumour covers Aston Martin's testing capacity allocation under the 2027 restrictions, so this is a new claim.",
      "card": "Aston Martin set for maximum capacity under 2027 testing restrictions"
-    }
-   ]
-  },
-  {
-   "id": "rd3f1d26a",
-   "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
-   "people": [
-    "Christian Horner",
-    "Ferrari",
-    "Brundle"
-   ],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-12-16T07:07:59Z",
-   "last_seen": "2026-12-19T07:28:00Z",
-   "sources": [
-    {
-     "title": "Brundle quizzed on Christian Horner to Ferrari prospect as rumours swirl",
-     "source": "PlanetF1",
-     "date": "2026-12-16T07:07:59Z",
-     "link": "https://www.planetf1.com/news/christian-horner-ferrari-rumours-martin-brundle"
-    },
-    {
-     "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
-     "source": "Crash.net",
-     "date": "2026-12-18T16:50:00Z",
-     "link": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns"
-    },
-    {
-     "title": "Christian Horner's chances of joining Ferrari boosted after comments from Maranello chief",
-     "source": "GPFans",
-     "date": "2026-12-19T07:28:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094443/f1-christian-horner-ferrari-benedetto-vigna-team-principal-chances-boosted/"
-    }
-   ],
-   "cards": [
-    "c937f079e",
-    "c9ec4e39c"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-16T13:10:47Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-12-16)",
-     "reason": "No known rumour covers Horner as a candidate for Ferrari's team principal role; the known Horner rumours concern his time out of F1 and the Cadillac deal.",
-     "card": "Brundle quizzed on Christian Horner as Ferrari candidate"
-    },
-    {
-     "time": "2026-12-18T17:22:38Z",
-     "event": "new sources",
-     "detail": "1 new source(s): Crash.net (2026-12-18)",
-     "reason": "The card says Ferrari is reportedly open to evaluating Christian Horner as a replacement for Fred Vasseur, which is the same claim as the known rumour that Horner is among the candidates being considered for Ferrari's team principal role.",
-     "card": "Ferrari reportedly open to evaluating Horner as Vasseur successor"
-    },
-    {
-     "time": "2026-12-19T13:51:02Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-12-19)",
-     "reason": "Both cards say Ferrari is considering Christian Horner as a candidate to replace Fred Vasseur, so this is the same claim as the known rumour.",
-     "card": "Ferrari hints it could consider Christian Horner as Vasseur successor"
     }
    ]
   },
@@ -1115,7 +1129,7 @@
     "Lewis Hamilton"
    ],
    "status": "Confirmed",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-17T12:58:12Z",
    "last_seen": "2026-12-18T10:34:02Z",
    "sources": [
@@ -3097,15 +3111,11 @@
   }
  ],
  "tracked_cards": {
-  "c03886e43": "7|Confirmed",
+  "c03886e43": "5|Confirmed",
   "ca8f4fbd3": "1|Reported",
   "c977d0be7": "2|Reported",
   "c1b33e548": "2|Reported",
   "c80ed89a9": "1|Reported",
-  "c78148ae9": "1|Rumour",
-  "c448409d9": "1|Confirmed",
-  "c167d6323": "1|Confirmed",
-  "c74b0701c": "1|Reported",
   "c5bbd3d31": "1|Reported",
   "c59ebd3b6": "2|Reported",
   "c3afe7aa5": "1|Reported",
@@ -3132,7 +3142,7 @@
   "cb99ae29f": "1|Confirmed",
   "c5c726138": "2|Reported",
   "cb1c7b6b8": "1|Confirmed",
-  "c348e484e": "3|Reported",
+  "c348e484e": "1|Reported",
   "c4882c359": "4|Reported",
   "c2c88022a": "1|Reported",
   "cbbdf3965": "6|Confirmed",
@@ -3145,31 +3155,8 @@
   "c4e1de3d1": "1|Reported",
   "c945ed6af": "1|Reported",
   "ca5be8d48": "1|Reported",
-  "c4e5e0228": "2|Reported",
+  "c4e5e0228": "1|Reported",
   "c825da304": "1|Reported",
-  "c184f8b4c": "1|Rumour",
-  "ce2853e95": "1|Confirmed",
-  "ce25e0001": "1|Reported",
-  "c8a0f3e8d": "2|Reported",
-  "cebf7e82e": "1|Reported",
-  "cec88c815": "6|Confirmed",
-  "c7215473d": "1|Reported",
-  "c62bd3c39": "1|Reported",
-  "c36664912": "2|Confirmed",
-  "c76ca5ef5": "2|Reported",
-  "c33442a79": "1|Reported",
-  "cd4dffd73": "1|Reported",
-  "cf70ac729": "2|Reported",
-  "ca457196e": "1|Reported",
-  "c4cffbfaa": "1|Reported",
-  "cc148cac5": "1|Reported",
-  "ca8bd4c91": "1|Reported",
-  "c8a17ec9a": "1|Reported",
-  "c06ed4b39": "1|Reported",
-  "cf922bd51": "1|Reported",
-  "cd6dcc7f9": "1|Reported",
-  "c470120c2": "1|Reported",
-  "c805ec571": "1|Reported",
   "c9ca24d21": "1|Reported",
   "c7dc491f7": "1|Confirmed",
   "cf63d5e8b": "1|Confirmed",
@@ -3284,7 +3271,6 @@
   "cc0aec636": "1|Rumour",
   "c6e99a441": "1|Rumour",
   "c18b1d3dc": "1|Rumour",
-  "c19f5ad04": "1|Reported",
   "c12b8b6d5": "1|Reported",
   "c1d9750d5": "1|Reported",
   "ccd111d92": "1|Reported",
@@ -4058,7 +4044,7 @@
   "ccb7b938d": "2|Confirmed",
   "c70688fcd": "1|Reported",
   "c8a569726": "1|Reported",
-  "c2c6323ab": "2|Reported",
+  "c2c6323ab": "3|Reported",
   "c52e19a47": "1|Reported",
   "c5a679352": "1|Reported",
   "c85805468": "1|Reported",
@@ -4082,7 +4068,7 @@
   "cd6df5c91": "1|Reported",
   "c93bdd23e": "1|Reported",
   "c0b68df2d": "1|Reported",
-  "cfa51a3b9": "4|Confirmed",
+  "cfa51a3b9": "5|Confirmed",
   "c85354077": "1|Confirmed",
   "cd238a885": "1|Rumour",
   "cffce324e": "1|Rumour",
@@ -4123,6 +4109,24 @@
   "c1e5d6472": "1|Rumour",
   "c1f9af02f": "1|Reported",
   "c1374b161": "1|Reported",
-  "ccedb9c66": "1|Reported"
+  "ccedb9c66": "1|Reported",
+  "cfb8ca1a2": "1|Rumour",
+  "c02a8785b": "1|Reported",
+  "cb1f4baab": "2|Reported",
+  "ccd2cca3a": "1|Reported",
+  "c88c88606": "1|Reported",
+  "cae75e466": "1|Reported",
+  "cf4771b67": "2|Reported",
+  "cd5556531": "1|Reported",
+  "cb9dba506": "1|Reported",
+  "c53b8ff64": "1|Confirmed",
+  "cd3c88fba": "1|Reported",
+  "c6ed22db2": "1|Reported",
+  "cee6d02e2": "1|Reported",
+  "c1ee8880f": "1|Reported",
+  "c71e4bf42": "1|Reported",
+  "c7a1bcf46": "1|Reported",
+  "c448bcf50": "1|Reported",
+  "c5c803405": "1|Reported"
  }
 }
