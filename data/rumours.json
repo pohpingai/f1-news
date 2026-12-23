@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-23T00:09:55Z",
+ "updated": "2026-12-23T08:16:48Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r84817976",
+   "claim": "Christian Horner could reportedly be linked with a role at Williams, which is reportedly facing an ultimatum for Vowles.",
+   "people": [
+    "Christian Horner",
+    "Williams",
+    "Vowles"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-23T07:58:00Z",
+   "last_seen": "2026-12-23T07:58:00Z",
+   "sources": [
+    {
+     "title": "Christian Horner linked with Williams as report claims Vowles faces ultimatum",
+     "source": "GPFans",
+     "date": "2026-12-23T07:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094547/christian-horner-f1-williams-link-james-vowles-ultimatum/"
+    }
+   ],
+   "cards": [
+    "c1e5d6472"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-23T08:16:48Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-23)",
+     "reason": "No known rumour covers a possible Horner move to Williams or a Vowles ultimatum, so this is a new rumour.",
+     "card": "Report links Christian Horner with Williams amid Vowles ultimatum claim"
+    }
+   ]
+  },
+  {
+   "id": "rf137ff74",
+   "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
+   "people": [
+    "Ferrari",
+    "Christian Horner"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-12-22T17:44:00Z",
+   "last_seen": "2026-12-23T06:29:00Z",
+   "sources": [
+    {
+     "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
+     "source": "GPFans",
+     "date": "2026-12-22T17:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/"
+    },
+    {
+     "title": "Ferrari open Christian Horner talks as sensational grid return tipped - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-23T06:29:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094566/f1-news-today-ferrari-christian-horner-talks-lotus-return-tipped/"
+    }
+   ],
+   "cards": [
+    "cfb670dc4"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-22T18:44:31Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-22)",
+     "reason": "The known Horner rumours say he is among the candidates being considered or that his chances are threatened, but none say Ferrari has opened talks with him, which is a more specific claim.",
+     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
+    },
+    {
+     "time": "2026-12-23T08:16:48Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-23)",
+     "reason": "Ferrari reportedly opening talks with Christian Horner about becoming their team principal is the same specific claim as the known rumour R4.",
+     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
+    }
+   ]
+  },
   {
    "id": "rd0334fcd",
    "claim": "Lotus could reportedly make a return to F1 as the sport's 12th team.",
@@ -96,39 +176,6 @@
      "detail": "First seen: GPFans (2026-12-22)",
      "reason": "No known rumour concerns a Bugatti car, the Sutil fraud scandal, or an unnamed F1 star losing a car.",
      "card": "F1 star reportedly loses €1.75m Bugatti amid Sutil fraud scandal"
-    }
-   ]
-  },
-  {
-   "id": "rf137ff74",
-   "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
-   "people": [
-    "Ferrari",
-    "Christian Horner"
-   ],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-12-22T17:44:00Z",
-   "last_seen": "2026-12-22T17:44:00Z",
-   "sources": [
-    {
-     "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
-     "source": "GPFans",
-     "date": "2026-12-22T17:44:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/"
-    }
-   ],
-   "cards": [
-    "cfb670dc4"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-22T18:44:31Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-22)",
-     "reason": "The known Horner rumours say he is among the candidates being considered or that his chances are threatened, but none say Ferrari has opened talks with him, which is a more specific claim.",
-     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
     }
    ]
   },
@@ -3050,12 +3097,11 @@
   }
  ],
  "tracked_cards": {
-  "c03886e43": "10|Confirmed",
+  "c03886e43": "7|Confirmed",
   "ca8f4fbd3": "1|Reported",
   "c977d0be7": "2|Reported",
   "c1b33e548": "2|Reported",
   "c80ed89a9": "1|Reported",
-  "c8e02b189": "1|Confirmed",
   "c78148ae9": "1|Rumour",
   "c448409d9": "1|Confirmed",
   "c167d6323": "1|Confirmed",
@@ -3102,10 +3148,7 @@
   "c4e5e0228": "2|Reported",
   "c825da304": "1|Reported",
   "c184f8b4c": "1|Rumour",
-  "ce2853e95": "2|Confirmed",
-  "cb3e5d5ba": "1|Reported",
-  "cbb9e6679": "1|Reported",
-  "c3dab8cae": "1|Reported",
+  "ce2853e95": "1|Confirmed",
   "ce25e0001": "1|Reported",
   "c8a0f3e8d": "2|Reported",
   "cebf7e82e": "1|Reported",
@@ -4035,7 +4078,7 @@
   "c0ea7563f": "1|Reported",
   "cd1294d03": "1|Reported",
   "c5819df85": "1|Rumour",
-  "cfb670dc4": "1|Rumour",
+  "cfb670dc4": "2|Rumour",
   "cd6df5c91": "1|Reported",
   "c93bdd23e": "1|Reported",
   "c0b68df2d": "1|Reported",
@@ -4076,6 +4119,10 @@
   "cde072ef5": "1|Reported",
   "c923c0698": "1|Reported",
   "c8e07484e": "1|Reported",
-  "c539427a7": "1|Reported"
+  "c539427a7": "1|Reported",
+  "c1e5d6472": "1|Rumour",
+  "c1f9af02f": "1|Reported",
+  "c1374b161": "1|Reported",
+  "ccedb9c66": "1|Reported"
  }
 }
