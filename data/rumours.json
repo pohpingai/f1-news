@@ -1,7 +1,104 @@
 {
- "updated": "2026-12-22T18:44:31Z",
+ "updated": "2026-12-23T00:09:55Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rd0334fcd",
+   "claim": "Lotus could reportedly make a return to F1 as the sport's 12th team.",
+   "people": [
+    "Lotus"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-22T20:45:00Z",
+   "last_seen": "2026-12-22T20:45:00Z",
+   "sources": [
+    {
+     "title": "Lotus could make sensational F1 return as 12th team tipped to join grid",
+     "source": "GPFans",
+     "date": "2026-12-22T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094563/f1-geely-lotus-fia-talks-12-teams-2030-mohammed-ben-sulayem/"
+    }
+   ],
+   "cards": [
+    "cf9576e1f"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-23T00:09:55Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-22)",
+     "reason": "No known rumour covers a new 12th team entrant or a Lotus return to the grid.",
+     "card": "Lotus tipped as possible 12th F1 team entrant"
+    }
+   ]
+  },
+  {
+   "id": "rc9462ea0",
+   "claim": "Ferrari could reportedly have changed their plans over pursuing Massimo Rivola as their next team principal.",
+   "people": [
+    "Ferrari",
+    "Massimo Rivola"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-22T19:55:00Z",
+   "last_seen": "2026-12-22T19:55:00Z",
+   "sources": [
+    {
+     "title": "Ferrari change plans over Rivola as expected meeting fails to materialise",
+     "source": "GPFans",
+     "date": "2026-12-22T19:55:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094564/f1-ferrari-massimo-rivola-no-meeting-phone-john-elkann-benedetto-vigna/"
+    }
+   ],
+   "cards": [
+    "c60f034e5"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-23T00:09:55Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-22)",
+     "reason": "The known Rivola rumour says he is the leading candidate, but this new claim says Ferrari's plans have changed, which is a different claim.",
+     "card": "Ferrari reportedly change plans over Massimo Rivola pursuit"
+    }
+   ]
+  },
+  {
+   "id": "r410dbe64",
+   "claim": "A Formula 1 star could reportedly have been left without a €1.75m Bugatti after becoming caught up in a fraud scandal involving Adrian Sutil.",
+   "people": [
+    "Adrian Sutil"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-22T18:45:00Z",
+   "last_seen": "2026-12-22T18:45:00Z",
+   "sources": [
+    {
+     "title": "F1 star reportedly left without €1.75m Bugatti after alleged fraud",
+     "source": "GPFans",
+     "date": "2026-12-22T18:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094554/f1-adrian-sutil-nico-hulkenberg-alleged-fraud-trial-bugatti-veyron/"
+    }
+   ],
+   "cards": [
+    "c615e5b08"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-23T00:09:55Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-22)",
+     "reason": "No known rumour concerns a Bugatti car, the Sutil fraud scandal, or an unnamed F1 star losing a car.",
+     "card": "F1 star reportedly loses €1.75m Bugatti amid Sutil fraud scandal"
+    }
+   ]
+  },
   {
    "id": "rf137ff74",
    "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
@@ -469,6 +566,73 @@
    ]
   },
   {
+   "id": "raa8ad3f0",
+   "claim": "Christian Horner's hopes of owning part of an F1 team could reportedly be complicated by a demand from Ferrari.",
+   "people": [
+    "Christian Horner",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "fading",
+   "first_seen": "2026-12-17T10:24:00Z",
+   "last_seen": "2026-12-17T10:24:00Z",
+   "sources": [
+    {
+     "title": "Christian Horner return shock as Ferrari boss issues demand - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-17T10:24:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/"
+    }
+   ],
+   "cards": [
+    "cffce324e"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-23T00:09:55Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-17)",
+     "reason": "No known rumour covers Horner taking a stake in a team or a Ferrari demand; the known Horner rumours concern a Ferrari role, a second season out of F1, and the Cadillac deal.",
+     "card": "Horner's Ferrari hopes face a twist as Ferrari issue demand"
+    }
+   ]
+  },
+  {
+   "id": "r75f17e99",
+   "claim": "Martin Brundle reportedly understands that an important contract clause could affect Lewis Hamilton's future at Ferrari.",
+   "people": [
+    "Lewis Hamilton",
+    "Ferrari",
+    "Martin Brundle"
+   ],
+   "status": "Active",
+   "trend": "fading",
+   "first_seen": "2026-12-17T06:00:31Z",
+   "last_seen": "2026-12-17T06:00:31Z",
+   "sources": [
+    {
+     "title": "Lewis Hamilton’s Ferrari future under spotlight as Martin Brundle makes contract clause claim",
+     "source": "PlanetF1",
+     "date": "2026-12-17T06:00:31Z",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-clause-2028-martin-brundle"
+    }
+   ],
+   "cards": [
+    "cd238a885"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-23T00:09:55Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-17)",
+     "reason": "This contract-clause claim is not among the known rumours, which cover Hamilton's future only in general terms (his future being unclear, or a move back to McLaren).",
+     "card": "Brundle says contract clause may affect Hamilton's Ferrari future"
+    }
+   ]
+  },
+  {
    "id": "rab45af9c",
    "claim": "Ralf Schumacher reportedly claims Lewis Hamilton would accept Christian Horner joining Ferrari as team boss.",
    "people": [
@@ -905,9 +1069,21 @@
    ],
    "status": "Confirmed",
    "trend": "steady",
-   "first_seen": "2026-12-18T07:58:00Z",
+   "first_seen": "2026-12-17T12:58:12Z",
    "last_seen": "2026-12-18T10:34:02Z",
    "sources": [
+    {
+     "title": "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit",
+     "source": "Motorsport.com",
+     "date": "2026-12-17T12:58:12Z",
+     "link": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Ferrari chief reportedly set to leave after Fred Vasseur exit",
+     "source": "PlanetF1",
+     "date": "2026-12-17T15:43:11Z",
+     "link": "https://www.planetf1.com/home-page/ferrari-chief-reportedly-leave-fred-vasseur"
+    },
     {
      "title": "Another key Ferrari figure set to exit Maranello after many Lewis Hamilton 'disagreements'",
      "source": "GPFans",
@@ -965,7 +1141,8 @@
    ],
    "cards": [
     "c4635e01f",
-    "cd77c54e0"
+    "cd77c54e0",
+    "c4ea86237"
    ],
    "proof": {
     "status": "Confirmed",
@@ -1038,6 +1215,13 @@
      "detail": "Proof: \"Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.\" (Motorsport.com (2026-12-18); Autosport (2026-12-18); PlanetF1 (2026-12-18); Crash.net (2026-12-18); GPFans (2026-12-18); Formula1.com (2026-12-18); BBC Sport (2026-12-18); The Race (2026-12-18))",
      "reason": "Ferrari officially confirmed that another key figure, Matteo Togninalli, has left the team after Vasseur's exit, which matches the core claim of R1; the reported link to disagreements involving Hamilton is not confirmed by this card.",
      "card": "Ferrari confirms Matteo Togninalli departure as head of track engineering"
+    },
+    {
+     "time": "2026-12-23T00:09:55Z",
+     "event": "new sources",
+     "detail": "2 more report(s) after it was confirmed: Motorsport.com (2026-12-17); PlanetF1 (2026-12-17)",
+     "reason": "It describes the same person and the same departure from Ferrari as the known rumour about another senior Ferrari figure leaving, which is already marked as confirmed.",
+     "card": "Ferrari track engineering chief reportedly set to leave"
     }
    ]
   },
@@ -2867,16 +3051,10 @@
  ],
  "tracked_cards": {
   "c03886e43": "10|Confirmed",
-  "ca8f4fbd3": "2|Reported",
-  "c320dcec0": "2|Rumour",
-  "c02a8785b": "1|Reported",
+  "ca8f4fbd3": "1|Reported",
   "c977d0be7": "2|Reported",
-  "ceb2fcbd8": "4|Confirmed",
-  "c81f39483": "1|Reported",
-  "c1b33e548": "3|Reported",
-  "c80ed89a9": "2|Reported",
-  "cacc711c2": "1|Reported",
-  "c83db1b02": "1|Reported",
+  "c1b33e548": "2|Reported",
+  "c80ed89a9": "1|Reported",
   "c8e02b189": "1|Confirmed",
   "c78148ae9": "1|Rumour",
   "c448409d9": "1|Confirmed",
@@ -3804,7 +3982,7 @@
   "c743ad2ff": "1|Reported",
   "cdf7253af": "1|Reported",
   "ce56be6dd": "1|Reported",
-  "c26bb0300": "4|Reported",
+  "c26bb0300": "5|Reported",
   "c8251876f": "1|Reported",
   "ce7b56d5c": "1|Reported",
   "cb4abc8b0": "1|Reported",
@@ -3825,8 +4003,8 @@
   "cfef1ea1e": "1|Reported",
   "cbf792e10": "1|Reported",
   "ca43aa7d6": "2|Reported",
-  "c8e4a87b7": "1|Reported",
-  "c83dd5a68": "2|Confirmed",
+  "c8e4a87b7": "2|Reported",
+  "c83dd5a68": "3|Reported",
   "c9a2f0614": "1|Reported",
   "c8b38575c": "1|Rumour",
   "c4903950a": "1|Rumour",
@@ -3861,7 +4039,43 @@
   "cd6df5c91": "1|Reported",
   "c93bdd23e": "1|Reported",
   "c0b68df2d": "1|Reported",
-  "cfa51a3b9": "3|Confirmed",
-  "c85354077": "1|Confirmed"
+  "cfa51a3b9": "4|Confirmed",
+  "c85354077": "1|Confirmed",
+  "cd238a885": "1|Rumour",
+  "cffce324e": "1|Rumour",
+  "c4ea86237": "2|Rumour",
+  "c615e5b08": "1|Rumour",
+  "c60f034e5": "1|Rumour",
+  "cf9576e1f": "1|Rumour",
+  "c1425c398": "1|Reported",
+  "c37ec5396": "1|Confirmed",
+  "c17bfe036": "4|Reported",
+  "c16821e3c": "1|Reported",
+  "ce19301a7": "1|Reported",
+  "c2767504c": "1|Reported",
+  "cbb37ff3e": "1|Reported",
+  "cadd58071": "1|Reported",
+  "cfa8accac": "1|Confirmed",
+  "cc9c738df": "1|Confirmed",
+  "c68dfcb0b": "1|Reported",
+  "cc0ecd36b": "1|Reported",
+  "cfe1fdd4e": "3|Reported",
+  "c9fe43efa": "1|Reported",
+  "cd48ec28f": "1|Reported",
+  "c1721dcbf": "1|Reported",
+  "c0129e3d6": "1|Reported",
+  "c0e9b83f3": "1|Confirmed",
+  "c58453a6f": "1|Reported",
+  "c6af1d3c3": "1|Reported",
+  "ccfffdb5d": "1|Reported",
+  "ce7ed3007": "1|Reported",
+  "c5d397286": "1|Reported",
+  "c42ea82a0": "1|Reported",
+  "ceed928d7": "1|Reported",
+  "ca1c28b9c": "1|Confirmed",
+  "cde072ef5": "1|Reported",
+  "c923c0698": "1|Reported",
+  "c8e07484e": "1|Reported",
+  "c539427a7": "1|Reported"
  }
 }
