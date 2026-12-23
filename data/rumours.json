@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:00:51Z",
+ "updated": "2026-12-23T22:32:30Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -547,7 +547,7 @@
     "Fred Vasseur"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-18T17:45:00Z",
    "last_seen": "2026-12-18T17:45:00Z",
    "sources": [
@@ -1084,39 +1084,6 @@
      "detail": "First seen: The Race (2026-12-10)",
      "reason": "The known 2030 rumour concerns limiting power unit suppliers, not McLaren's talks with Mercedes.",
      "card": "McLaren opens talks with Mercedes over 2030 engine deal"
-    }
-   ]
-  },
-  {
-   "id": "rc5021ed9",
-   "claim": "Lance Stroll reportedly has no desire to stay at Aston Martin, according to an F1 insider.",
-   "people": [
-    "Lance Stroll",
-    "Aston Martin"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-09T18:44:00Z",
-   "last_seen": "2026-12-09T18:44:00Z",
-   "sources": [
-    {
-     "title": "Lance Stroll 'has no desire to be at Aston Martin' claims F1 insider",
-     "source": "GPFans",
-     "date": "2026-12-09T18:44:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094030/f1-lance-stroll-aston-martin-desire-ralf-schumacher/"
-    }
-   ],
-   "cards": [
-    "c2241e863"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-10T06:08:54Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-09)",
-     "reason": "None of the known rumours is about Stroll's future or wish to leave Aston Martin; the closest, R1, concerns Mike Krack, and R5 concerns Esteban Ocon.",
-     "card": "Insider claims Lance Stroll has no desire to stay at Aston Martin"
     }
    ]
   },
@@ -2015,6 +1982,45 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "rc5021ed9",
+   "claim": "Lance Stroll reportedly has no desire to stay at Aston Martin, according to an F1 insider.",
+   "people": [
+    "Lance Stroll",
+    "Aston Martin"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-09T18:44:00Z",
+   "last_seen": "2026-12-09T18:44:00Z",
+   "sources": [
+    {
+     "title": "Lance Stroll 'has no desire to be at Aston Martin' claims F1 insider",
+     "source": "GPFans",
+     "date": "2026-12-09T18:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094030/f1-lance-stroll-aston-martin-desire-ralf-schumacher/"
+    }
+   ],
+   "cards": [
+    "c2241e863"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-10T06:08:54Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-09)",
+     "reason": "None of the known rumours is about Stroll's future or wish to leave Aston Martin; the closest, R1, concerns Mike Krack, and R5 concerns Esteban Ocon.",
+     "card": "Insider claims Lance Stroll has no desire to stay at Aston Martin"
+    },
+    {
+     "time": "2026-12-23T22:32:30Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -3112,18 +3118,9 @@
  ],
  "tracked_cards": {
   "c03886e43": "5|Confirmed",
-  "ca8f4fbd3": "1|Reported",
-  "c977d0be7": "2|Reported",
-  "c1b33e548": "2|Reported",
-  "c80ed89a9": "1|Reported",
-  "c5bbd3d31": "1|Reported",
-  "c59ebd3b6": "2|Reported",
-  "c3afe7aa5": "1|Reported",
-  "c36f15cdb": "1|Reported",
-  "ceba1351a": "1|Reported",
-  "c477e9181": "2|Reported",
-  "c6e98a7f8": "1|Reported",
-  "c9cf94a08": "1|Reported",
+  "c977d0be7": "1|Reported",
+  "c1b33e548": "1|Reported",
+  "c477e9181": "1|Reported",
   "c6bd02919": "1|Reported",
   "cb6e5c6f0": "1|Rumour",
   "cf2417cfc": "1|Reported",
@@ -4116,7 +4113,7 @@
   "ccd2cca3a": "1|Reported",
   "c88c88606": "1|Reported",
   "cae75e466": "1|Reported",
-  "cf4771b67": "2|Reported",
+  "cf4771b67": "3|Reported",
   "cd5556531": "1|Reported",
   "cb9dba506": "1|Reported",
   "c53b8ff64": "1|Confirmed",
@@ -4127,6 +4124,12 @@
   "c71e4bf42": "1|Reported",
   "c7a1bcf46": "1|Reported",
   "c448bcf50": "1|Reported",
-  "c5c803405": "1|Reported"
+  "c5c803405": "1|Reported",
+  "c7f5caba1": "1|Reported",
+  "c0dbf1565": "1|Reported",
+  "cf84869de": "1|Reported",
+  "c3214319d": "1|Reported",
+  "cce2c7cb7": "1|Reported",
+  "ceabebfb8": "1|Reported"
  }
 }
