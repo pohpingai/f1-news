@@ -1,7 +1,66 @@
 {
- "updated": "2026-12-24T04:46:10Z",
+ "updated": "2026-12-24T13:11:58Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rf137ff74",
+   "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
+   "people": [
+    "Ferrari",
+    "Christian Horner"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-12-22T17:44:00Z",
+   "last_seen": "2026-12-24T07:58:00Z",
+   "sources": [
+    {
+     "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
+     "source": "GPFans",
+     "date": "2026-12-22T17:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/"
+    },
+    {
+     "title": "Ferrari open Christian Horner talks as sensational grid return tipped - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-23T06:29:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094566/f1-news-today-ferrari-christian-horner-talks-lotus-return-tipped/"
+    },
+    {
+     "title": "Horner emerges as Elkann's Ferrari favourite after Rivola talks cool",
+     "source": "GPFans",
+     "date": "2026-12-24T07:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094587/christian-horner-john-elkann-favourite-ferrari-team-principal-massimo-rivola-talks-cool/"
+    }
+   ],
+   "cards": [
+    "cfb670dc4"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-22T18:44:31Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-22)",
+     "reason": "The known Horner rumours say he is among the candidates being considered or that his chances are threatened, but none say Ferrari has opened talks with him, which is a more specific claim.",
+     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
+    },
+    {
+     "time": "2026-12-23T08:16:48Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-23)",
+     "reason": "Ferrari reportedly opening talks with Christian Horner about becoming their team principal is the same specific claim as the known rumour R4.",
+     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
+    },
+    {
+     "time": "2026-12-24T13:11:58Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-24)",
+     "reason": "The card reports that Ferrari have opened talks with Horner about becoming team principal, which is the same claim as the known rumour about Ferrari opening talks with Horner.",
+     "card": "Ferrari reportedly pursue Christian Horner as next team principal"
+    }
+   ]
+  },
   {
    "id": "rd3f1d26a",
    "claim": "Christian Horner reportedly is among the candidates being considered to become Ferrari's team principal.",
@@ -108,52 +167,6 @@
      "detail": "First seen: GPFans (2026-12-23)",
      "reason": "No known rumour covers a possible Horner move to Williams or a Vowles ultimatum, so this is a new rumour.",
      "card": "Report links Christian Horner with Williams amid Vowles ultimatum claim"
-    }
-   ]
-  },
-  {
-   "id": "rf137ff74",
-   "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
-   "people": [
-    "Ferrari",
-    "Christian Horner"
-   ],
-   "status": "Active",
-   "trend": "rising",
-   "first_seen": "2026-12-22T17:44:00Z",
-   "last_seen": "2026-12-23T06:29:00Z",
-   "sources": [
-    {
-     "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
-     "source": "GPFans",
-     "date": "2026-12-22T17:44:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/"
-    },
-    {
-     "title": "Ferrari open Christian Horner talks as sensational grid return tipped - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-12-23T06:29:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094566/f1-news-today-ferrari-christian-horner-talks-lotus-return-tipped/"
-    }
-   ],
-   "cards": [
-    "cfb670dc4"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-22T18:44:31Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-22)",
-     "reason": "The known Horner rumours say he is among the candidates being considered or that his chances are threatened, but none say Ferrari has opened talks with him, which is a more specific claim.",
-     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
-    },
-    {
-     "time": "2026-12-23T08:16:48Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-12-23)",
-     "reason": "Ferrari reportedly opening talks with Christian Horner about becoming their team principal is the same specific claim as the known rumour R4.",
-     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
     }
    ]
   },
@@ -297,7 +310,7 @@
     "Elkann"
    ],
    "status": "Active",
-   "trend": "rising",
+   "trend": "steady",
    "first_seen": "2026-12-22T07:58:00Z",
    "last_seen": "2026-12-22T10:36:00Z",
    "sources": [
@@ -501,7 +514,7 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-18T19:51:00Z",
    "last_seen": "2026-12-19T06:30:00Z",
    "sources": [
@@ -1055,39 +1068,6 @@
    ]
   },
   {
-   "id": "rf5783fee",
-   "claim": "McLaren reportedly has opened talks with Mercedes about a 2030 F1 engine deal.",
-   "people": [
-    "McLaren",
-    "Mercedes"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-10T08:09:41Z",
-   "last_seen": "2026-12-10T08:09:41Z",
-   "sources": [
-    {
-     "title": "The latest on F1 2030's engine silly season",
-     "source": "The Race",
-     "date": "2026-12-10T08:09:41Z",
-     "link": "https://www.the-race.com/formula-1/mclaren-is-advancing-its-2030-mercedes-f1-engine-talks/"
-    }
-   ],
-   "cards": [
-    "ce9631447"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-11T01:07:12Z",
-     "event": "created",
-     "detail": "First seen: The Race (2026-12-10)",
-     "reason": "The known 2030 rumour concerns limiting power unit suppliers, not McLaren's talks with Mercedes.",
-     "card": "McLaren opens talks with Mercedes over 2030 engine deal"
-    }
-   ]
-  },
-  {
    "id": "r7d0951df",
    "claim": "Another key Ferrari figure reportedly is set to leave Maranello, following Fred Vasseur's departure and reportedly after disagreements involving Lewis Hamilton.",
    "people": [
@@ -1545,6 +1525,72 @@
    ]
   },
   {
+   "id": "ra6c2dac6",
+   "claim": "Freddie Slater could reportedly make his F2 debut at the Qatar Grand Prix.",
+   "people": [
+    "Freddie Slater"
+   ],
+   "status": "Confirmed",
+   "trend": "fading",
+   "first_seen": "2026-11-24T13:17:16Z",
+   "last_seen": "2026-11-25T13:57:00Z",
+   "sources": [
+    {
+     "title": "Freddie Slater set for imminent F2 debut in Qatar GP announcement",
+     "source": "PlanetF1",
+     "date": "2026-11-24T13:17:16Z",
+     "link": "https://www.planetf1.com/news/freddie-slater-formula-2-qatar-grand-prix"
+    },
+    {
+     "title": "Audi confirm big promotion for British F1 hopeful as debut confirmed",
+     "source": "GPFans",
+     "date": "2026-11-25T13:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093328/audi-confirm-big-promotion-freddie-slater-f1-hopeful-f2-debut-confirmed/"
+    }
+   ],
+   "cards": [
+    "cc0aec636",
+    "ce7d1aca0"
+   ],
+   "proof": {
+    "status": "Confirmed",
+    "card": "Audi-backed Freddie Slater to make F2 debut at Qatar",
+    "evidence": "Audi F1 have confirmed that young British racing star Freddie Slater will make his F2 debut at this weekend's Qatar Grand Prix.",
+    "reason": "The card is labelled Confirmed and reports an official Audi F1 announcement that Freddie Slater will make his F2 debut at the Qatar Grand Prix, which is the rumoured debut.",
+    "time": "2026-12-24T13:11:58Z",
+    "links": [
+     {
+      "title": "Audi confirm big promotion for British F1 hopeful as debut confirmed",
+      "source": "GPFans",
+      "date": "2026-11-25T13:57:00Z",
+      "link": "https://www.gpfans.com/en/f1-news/1093328/audi-confirm-big-promotion-freddie-slater-f1-hopeful-f2-debut-confirmed/"
+     }
+    ]
+   },
+   "history": [
+    {
+     "time": "2026-11-29T05:30:28Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-11-24)",
+     "reason": "The known rumour about an F2 Qatar debut concerns Ugo Ugochukwu, not Freddie Slater, so this is a different claim.",
+     "card": "Freddie Slater set for imminent F2 debut in Qatar"
+    },
+    {
+     "time": "2026-12-09T00:34:46Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
+    },
+    {
+     "time": "2026-12-24T13:11:58Z",
+     "event": "confirmed",
+     "detail": "Proof: \"Audi F1 have confirmed that young British racing star Freddie Slater will make his F2 debut at this weekend's Qatar Grand Prix.\" (GPFans (2026-11-25))",
+     "reason": "The card is labelled Confirmed and reports an official Audi F1 announcement that Freddie Slater will make his F2 debut at the Qatar Grand Prix, which is the rumoured debut.",
+     "card": "Audi-backed Freddie Slater to make F2 debut at Qatar"
+    }
+   ]
+  },
+  {
    "id": "rfcccb08c",
    "claim": "Stellantis reportedly will cancel its Peugeot WEC and Citroen Formula E programmes.",
    "people": [
@@ -1982,6 +2028,45 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "rf5783fee",
+   "claim": "McLaren reportedly has opened talks with Mercedes about a 2030 F1 engine deal.",
+   "people": [
+    "McLaren",
+    "Mercedes"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-10T08:09:41Z",
+   "last_seen": "2026-12-10T08:09:41Z",
+   "sources": [
+    {
+     "title": "The latest on F1 2030's engine silly season",
+     "source": "The Race",
+     "date": "2026-12-10T08:09:41Z",
+     "link": "https://www.the-race.com/formula-1/mclaren-is-advancing-its-2030-mercedes-f1-engine-talks/"
+    }
+   ],
+   "cards": [
+    "ce9631447"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-11T01:07:12Z",
+     "event": "created",
+     "detail": "First seen: The Race (2026-12-10)",
+     "reason": "The known 2030 rumour concerns limiting power unit suppliers, not McLaren's talks with Mercedes.",
+     "card": "McLaren opens talks with Mercedes over 2030 engine deal"
+    },
+    {
+     "time": "2026-12-24T13:11:58Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2549,44 +2634,6 @@
    ]
   },
   {
-   "id": "ra6c2dac6",
-   "claim": "Freddie Slater could reportedly make his F2 debut at the Qatar Grand Prix.",
-   "people": [
-    "Freddie Slater"
-   ],
-   "status": "Faded",
-   "trend": "fading",
-   "first_seen": "2026-11-24T13:17:16Z",
-   "last_seen": "2026-11-24T13:17:16Z",
-   "sources": [
-    {
-     "title": "Freddie Slater set for imminent F2 debut in Qatar GP announcement",
-     "source": "PlanetF1",
-     "date": "2026-11-24T13:17:16Z",
-     "link": "https://www.planetf1.com/news/freddie-slater-formula-2-qatar-grand-prix"
-    }
-   ],
-   "cards": [
-    "cc0aec636"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-11-29T05:30:28Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-11-24)",
-     "reason": "The known rumour about an F2 Qatar debut concerns Ugo Ugochukwu, not Freddie Slater, so this is a different claim.",
-     "card": "Freddie Slater set for imminent F2 debut in Qatar"
-    },
-    {
-     "time": "2026-12-09T00:34:46Z",
-     "event": "faded",
-     "detail": "Nothing new for 14 days.",
-     "reason": ""
-    }
-   ]
-  },
-  {
    "id": "rf4fa9f80",
    "claim": "Ollie Bearman's future at Ferrari is reportedly unclear while his contract remains delayed.",
    "people": [
@@ -3117,21 +3164,8 @@
   }
  ],
  "tracked_cards": {
-  "c03886e43": "5|Confirmed",
-  "c977d0be7": "1|Reported",
-  "c1b33e548": "1|Reported",
-  "c477e9181": "1|Reported",
-  "cb6e5c6f0": "1|Rumour",
-  "cff942b8c": "1|Reported",
-  "c6ea4d522": "1|Reported",
-  "c3a3e55af": "1|Confirmed",
-  "c6407b702": "1|Reported",
-  "cc34a4b94": "1|Reported",
-  "cf9b9fc03": "1|Reported",
-  "c76416436": "1|Reported",
-  "c4a37ffb3": "1|Reported",
-  "ce7d1aca0": "2|Confirmed",
-  "c640a429e": "1|Reported",
+  "c03886e43": "3|Confirmed",
+  "ce7d1aca0": "1|Confirmed",
   "cf2012325": "1|Reported",
   "c54de5dba": "1|Reported",
   "cb99ae29f": "1|Confirmed",
@@ -3266,10 +3300,6 @@
   "cc0aec636": "1|Rumour",
   "c6e99a441": "1|Rumour",
   "c18b1d3dc": "1|Rumour",
-  "c12b8b6d5": "1|Reported",
-  "c1d9750d5": "1|Reported",
-  "ccd111d92": "1|Reported",
-  "c000f5818": "1|Reported",
   "c4e6a77bd": "1|Reported",
   "c2a863c26": "2|Reported",
   "c98399ac4": "1|Reported",
@@ -4059,7 +4089,7 @@
   "c0ea7563f": "1|Reported",
   "cd1294d03": "1|Reported",
   "c5819df85": "1|Rumour",
-  "cfb670dc4": "2|Rumour",
+  "cfb670dc4": "3|Rumour",
   "cd6df5c91": "1|Reported",
   "c93bdd23e": "1|Reported",
   "c0b68df2d": "1|Reported",
@@ -4106,8 +4136,6 @@
   "c1374b161": "1|Reported",
   "ccedb9c66": "1|Reported",
   "cfb8ca1a2": "1|Rumour",
-  "c02a8785b": "1|Reported",
-  "cb1f4baab": "2|Reported",
   "ccd2cca3a": "1|Reported",
   "c88c88606": "1|Reported",
   "cae75e466": "1|Reported",
@@ -4117,7 +4145,7 @@
   "c53b8ff64": "1|Confirmed",
   "cd3c88fba": "1|Reported",
   "c6ed22db2": "1|Reported",
-  "cee6d02e2": "1|Reported",
+  "cee6d02e2": "2|Reported",
   "c1ee8880f": "1|Reported",
   "c71e4bf42": "1|Reported",
   "c7a1bcf46": "1|Reported",
@@ -4129,6 +4157,13 @@
   "c3214319d": "1|Reported",
   "cce2c7cb7": "1|Reported",
   "ceabebfb8": "1|Reported",
-  "cf428ad9d": "1|Reported"
+  "cf428ad9d": "1|Reported",
+  "c968d19d2": "1|Reported",
+  "c35bef52f": "1|Reported",
+  "c44fccfe0": "1|Reported",
+  "cfc2cb53e": "1|Reported",
+  "c4ae03043": "1|Reported",
+  "c2a308f2b": "1|Reported",
+  "c4ab62891": "1|Reported"
  }
 }
