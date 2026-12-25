@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:46:08Z",
+ "updated": "2026-12-25T13:00:21Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -10,7 +10,7 @@
     "Christian Horner"
    ],
    "status": "Active",
-   "trend": "rising",
+   "trend": "steady",
    "first_seen": "2026-12-22T17:44:00Z",
    "last_seen": "2026-12-24T07:58:00Z",
    "sources": [
@@ -1021,53 +1021,6 @@
    ]
   },
   {
-   "id": "r49609495",
-   "claim": "Alpine could reportedly reconsider Alex Dunne's future after his Formula 2 title.",
-   "people": [
-    "Alex Dunne",
-    "Alpine"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-09T11:27:20Z",
-   "last_seen": "2026-12-11T12:45:00Z",
-   "sources": [
-    {
-     "title": "Alex Dunne’s F2 title sparks fresh Alpine interest as 2027 future remains uncertain",
-     "source": "PlanetF1",
-     "date": "2026-12-09T11:27:20Z",
-     "link": "https://www.planetf1.com/news/alex-dunne-formula-2-champion-alpine-2027-role"
-    },
-    {
-     "title": "Alpine in 'discussions' over last-minute change to F1 2027 driver lineup",
-     "source": "GPFans",
-     "date": "2026-12-11T12:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094093/alpine-discussions-alex-dunne-2027-f1-driver-lineup-reserve-driver/"
-    }
-   ],
-   "cards": [
-    "ce578c4ec",
-    "c8d64b90e"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-11T01:07:12Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-12-09)",
-     "reason": "No known rumour involves Alpine interest in Alex Dunne.",
-     "card": "Alex Dunne's F2 title renews Alpine interest in his future"
-    },
-    {
-     "time": "2026-12-16T01:55:43Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-12-11)",
-     "reason": "The card describes the same Alpine interest in Alex Dunne's 2027 future that is already tracked.",
-     "card": "Alpine in discussions over possible 2027 driver change"
-    }
-   ]
-  },
-  {
    "id": "r7d0951df",
    "claim": "Another key Ferrari figure reportedly is set to leave Maranello, following Fred Vasseur's departure and reportedly after disagreements involving Lewis Hamilton.",
    "people": [
@@ -2028,6 +1981,59 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "r49609495",
+   "claim": "Alpine could reportedly reconsider Alex Dunne's future after his Formula 2 title.",
+   "people": [
+    "Alex Dunne",
+    "Alpine"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-09T11:27:20Z",
+   "last_seen": "2026-12-11T12:45:00Z",
+   "sources": [
+    {
+     "title": "Alex Dunne’s F2 title sparks fresh Alpine interest as 2027 future remains uncertain",
+     "source": "PlanetF1",
+     "date": "2026-12-09T11:27:20Z",
+     "link": "https://www.planetf1.com/news/alex-dunne-formula-2-champion-alpine-2027-role"
+    },
+    {
+     "title": "Alpine in 'discussions' over last-minute change to F1 2027 driver lineup",
+     "source": "GPFans",
+     "date": "2026-12-11T12:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094093/alpine-discussions-alex-dunne-2027-f1-driver-lineup-reserve-driver/"
+    }
+   ],
+   "cards": [
+    "ce578c4ec",
+    "c8d64b90e"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-11T01:07:12Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-09)",
+     "reason": "No known rumour involves Alpine interest in Alex Dunne.",
+     "card": "Alex Dunne's F2 title renews Alpine interest in his future"
+    },
+    {
+     "time": "2026-12-16T01:55:43Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-11)",
+     "reason": "The card describes the same Alpine interest in Alex Dunne's 2027 future that is already tracked.",
+     "card": "Alpine in discussions over possible 2027 driver change"
+    },
+    {
+     "time": "2026-12-25T13:00:21Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -3164,15 +3170,10 @@
   }
  ],
  "tracked_cards": {
-  "c03886e43": "3|Confirmed",
+  "c03886e43": "2|Confirmed",
   "ce7d1aca0": "1|Confirmed",
-  "cf2012325": "1|Reported",
-  "c54de5dba": "1|Reported",
-  "cb99ae29f": "1|Confirmed",
-  "c5c726138": "2|Reported",
-  "cb1c7b6b8": "1|Confirmed",
-  "c348e484e": "1|Reported",
-  "c4882c359": "4|Reported",
+  "c5c726138": "1|Reported",
+  "c4882c359": "3|Reported",
   "c2c88022a": "1|Reported",
   "cbbdf3965": "6|Confirmed",
   "ca25c402d": "1|Reported",
@@ -3186,7 +3187,6 @@
   "ca5be8d48": "1|Reported",
   "c4e5e0228": "1|Reported",
   "c825da304": "1|Reported",
-  "c9ca24d21": "1|Reported",
   "c7dc491f7": "1|Confirmed",
   "cf63d5e8b": "1|Confirmed",
   "ccd7aa288": "1|Confirmed",
@@ -3211,14 +3211,13 @@
   "c2be954b8": "1|Reported",
   "cb44d9266": "1|Reported",
   "c7c485108": "1|Reported",
-  "c2cbf76e7": "6|Confirmed",
+  "c2cbf76e7": "5|Confirmed",
   "c3b4ccbe8": "3|Reported",
   "cb12f047c": "6|Confirmed",
   "c10fe2ea9": "1|Confirmed",
   "c73e40055": "8|Confirmed",
   "ceb9c2e92": "3|Confirmed",
   "ca2a23529": "1|Rumour",
-  "cfc0f9cca": "1|Reported",
   "ca8559bde": "2|Reported",
   "c96ffa2cb": "2|Reported",
   "cd24b67b0": "1|Reported",
@@ -3297,19 +3296,6 @@
   "ced79b970": "1|Reported",
   "cb7453804": "1|Reported",
   "c3c64d622": "1|Reported",
-  "c18b1d3dc": "1|Rumour",
-  "cc0d6e0e4": "1|Reported",
-  "c505f47c1": "1|Reported",
-  "c0afd4a29": "1|Reported",
-  "ccaf3f8c9": "1|Confirmed",
-  "cbfc49c5e": "1|Reported",
-  "c9383614e": "1|Reported",
-  "c3acddcdf": "1|Reported",
-  "c8405d891": "1|Reported",
-  "c579732df": "1|Reported",
-  "c8f89e2d7": "2|Reported",
-  "c83db6ce8": "1|Reported",
-  "c25215368": "1|Reported",
   "cae79a50d": "1|Confirmed",
   "cbcedb710": "17|Confirmed",
   "c0ac45804": "3|Confirmed",
@@ -4165,6 +4151,12 @@
   "ca303c5bb": "1|Reported",
   "ce8313716": "1|Reported",
   "cd85eefbb": "1|Reported",
-  "c64c7fb03": "1|Reported"
+  "c64c7fb03": "1|Reported",
+  "cc82150d5": "2|Reported",
+  "ceff3168f": "1|Confirmed",
+  "cb88302f9": "1|Reported",
+  "cd53e5ca2": "1|Reported",
+  "cba35df7b": "1|Reported",
+  "c54f913a6": "1|Reported"
  }
 }
