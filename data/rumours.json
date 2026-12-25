@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:00:21Z",
+ "updated": "2026-12-25T19:33:17Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -448,7 +448,7 @@
     "Fred Vasseur"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-20T18:45:00Z",
    "last_seen": "2026-12-20T18:45:00Z",
    "sources": [
@@ -481,7 +481,7 @@
     "Mercedes"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-20T16:45:00Z",
    "last_seen": "2026-12-20T16:45:00Z",
    "sources": [
@@ -3171,20 +3171,10 @@
  ],
  "tracked_cards": {
   "c03886e43": "2|Confirmed",
-  "ce7d1aca0": "1|Confirmed",
   "c5c726138": "1|Reported",
   "c4882c359": "3|Reported",
-  "c2c88022a": "1|Reported",
-  "cbbdf3965": "6|Confirmed",
-  "ca25c402d": "1|Reported",
-  "c9190bd9a": "2|Reported",
-  "c859620aa": "1|Reported",
-  "c43117d14": "4|Confirmed",
-  "c4c8ea7b4": "13|Confirmed",
-  "c0eb48551": "1|Confirmed",
-  "c4e1de3d1": "1|Reported",
-  "c945ed6af": "1|Reported",
-  "ca5be8d48": "1|Reported",
+  "cbbdf3965": "5|Confirmed",
+  "c43117d14": "1|Confirmed",
   "c4e5e0228": "1|Reported",
   "c825da304": "1|Reported",
   "c7dc491f7": "1|Confirmed",
@@ -4157,6 +4147,10 @@
   "cb88302f9": "1|Reported",
   "cd53e5ca2": "1|Reported",
   "cba35df7b": "1|Reported",
-  "c54f913a6": "1|Reported"
+  "c54f913a6": "1|Reported",
+  "c9b7e581e": "1|Reported",
+  "cf709940e": "2|Reported",
+  "c2bce49fa": "1|Reported",
+  "c340d3e2a": "1|Reported"
  }
 }
