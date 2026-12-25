@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:33:17Z",
+ "updated": "2026-12-25T23:40:38Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -989,38 +989,6 @@
    ]
   },
   {
-   "id": "rf88777f1",
-   "claim": "Christian Horner could reportedly remain out of F1 for a second season.",
-   "people": [
-    "Christian Horner"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-11T19:45:00Z",
-   "last_seen": "2026-12-11T19:45:00Z",
-   "sources": [
-    {
-     "title": "Christian Horner's F1 exile takes 'remarkable' turn",
-     "source": "GPFans",
-     "date": "2026-12-11T19:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094144/christian-horner-f1-exile-remarkable-turn-2027/"
-    }
-   ],
-   "cards": [
-    "cc24c3feb"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-12T09:10:47Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-11)",
-     "reason": "The card describes a possible second season without Horner in F1, which is a different claim from the known rumour about Horner being frozen out of a Cadillac deal.",
-     "card": "Christian Horner's F1 exile takes remarkable turn"
-    }
-   ]
-  },
-  {
    "id": "r7d0951df",
    "claim": "Another key Ferrari figure reportedly is set to leave Maranello, following Fred Vasseur's departure and reportedly after disagreements involving Lewis Hamilton.",
    "people": [
@@ -1981,6 +1949,44 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "rf88777f1",
+   "claim": "Christian Horner could reportedly remain out of F1 for a second season.",
+   "people": [
+    "Christian Horner"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-11T19:45:00Z",
+   "last_seen": "2026-12-11T19:45:00Z",
+   "sources": [
+    {
+     "title": "Christian Horner's F1 exile takes 'remarkable' turn",
+     "source": "GPFans",
+     "date": "2026-12-11T19:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094144/christian-horner-f1-exile-remarkable-turn-2027/"
+    }
+   ],
+   "cards": [
+    "cc24c3feb"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-12T09:10:47Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-11)",
+     "reason": "The card describes a possible second season without Horner in F1, which is a different claim from the known rumour about Horner being frozen out of a Cadillac deal.",
+     "card": "Christian Horner's F1 exile takes remarkable turn"
+    },
+    {
+     "time": "2026-12-25T23:40:38Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
