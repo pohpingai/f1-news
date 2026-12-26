@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:37:39Z",
+ "updated": "2026-12-26T23:22:36Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -416,7 +416,7 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-21T19:45:00Z",
    "last_seen": "2026-12-21T19:45:00Z",
    "sources": [
@@ -449,7 +449,7 @@
     "Red Bull"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-21T18:45:00Z",
    "last_seen": "2026-12-21T18:45:00Z",
    "sources": [
@@ -914,39 +914,6 @@
      "detail": "First seen: GPFans (2026-12-13)",
      "reason": "No known rumour covers a Russell replacement at Mercedes, so this is a new claim.",
      "card": "Steiner warns George Russell could be replaced at Mercedes"
-    }
-   ]
-  },
-  {
-   "id": "rdec2d8c3",
-   "claim": "Oscar Piastri reportedly has been told to prepare a pathway for leaving the McLaren F1 team.",
-   "people": [
-    "Oscar Piastri",
-    "McLaren"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-12T20:45:00Z",
-   "last_seen": "2026-12-12T20:45:00Z",
-   "sources": [
-    {
-     "title": "Oscar Piastri urged to quit McLaren in stunning F1 transfer warning",
-     "source": "GPFans",
-     "date": "2026-12-12T20:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094177/oscar-piastri-mclaren-f1-transfer-warning-guenther-steiner/"
-    }
-   ],
-   "cards": [
-    "c40dc71da"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-13T01:48:50Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-12)",
-     "reason": "No known rumour covers Piastri being urged to prepare an exit from McLaren; the known rumour about Liam Lawson possibly joining McLaren is a different claim.",
-     "card": "Piastri reportedly urged to prepare a McLaren exit"
     }
    ]
   },
@@ -1780,137 +1747,41 @@
    ]
   },
   {
-   "id": "r76d52674",
-   "claim": "Lewis Hamilton reportedly is gaining increased influence at Ferrari as his rivalry with Charles Leclerc intensifies.",
+   "id": "rdec2d8c3",
+   "claim": "Oscar Piastri reportedly has been told to prepare a pathway for leaving the McLaren F1 team.",
    "people": [
-    "Lewis Hamilton",
-    "Charles Leclerc",
-    "Ferrari"
+    "Oscar Piastri",
+    "McLaren"
    ],
-   "status": "Denied",
+   "status": "Faded",
    "trend": "fading",
-   "first_seen": "2026-11-26T19:59:00Z",
-   "last_seen": "2026-12-05T06:30:00Z",
+   "first_seen": "2026-12-12T20:45:00Z",
+   "last_seen": "2026-12-12T20:45:00Z",
    "sources": [
     {
-     "title": "Lewis Hamilton's Ferrari power shift leaves Leclerc facing uncomfortable reality",
+     "title": "Oscar Piastri urged to quit McLaren in stunning F1 transfer warning",
      "source": "GPFans",
-     "date": "2026-11-26T19:59:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093389/lewis-hamilton-ferrari-f1-power-shift-charles-leclerc-uncomfortable-reality/"
-    },
-    {
-     "title": "Lewis Hamilton's Ferrari power shift as FIA court reviews grand prix result - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-11-27T06:15:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093421/f1-news-today-lewis-hamilton-ferrari-italian-grand-prix-fia-result-change/"
-    },
-    {
-     "title": "Fred Vasseur: Lewis Hamilton's Ferrari influence matters but \"he's not chief of strategy\"",
-     "source": "Motorsport.com",
-     "date": "2026-12-04T15:18:15Z",
-     "link": "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-    },
-    {
-     "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
-     "source": "Sky Sports",
-     "date": "2026-12-04T15:30:00Z",
-     "link": "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action"
-    },
-    {
-     "title": "We have two drivers fighting to win, it’s “less the case” at Red Bull – Vasseur | Formula 1",
-     "source": "RaceFans",
-     "date": "2026-12-04T15:36:32Z",
-     "link": "https://www.racefans.net/2026/12/04/we-have-two-drivers-fighting-to-win-its-less-the-case-at-red-bull-vasseur/"
-    },
-    {
-     "title": "Lewis Hamilton revelation over Ferrari plan draws response from Vasseur",
-     "source": "PlanetF1",
-     "date": "2026-12-04T15:38:35Z",
-     "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-plan-vasseur-response"
-    },
-    {
-     "title": "Lewis Hamilton doesn't call the shots at Ferrari as boss delivers reality check",
-     "source": "GPFans",
-     "date": "2026-12-04T17:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093790/lewis-hamilton-f1-ferrari-fred-vasseur-reality-check/"
-    },
-    {
-     "title": "Lewis Hamilton gets Ferrari reality check as Kendall Jenner tells all - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-12-05T06:30:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093799/f1-news-today-lewis-hamilton-ferrari-reality-check-kendall-jenner-dating-rumours/"
+     "date": "2026-12-12T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094177/oscar-piastri-mclaren-f1-transfer-warning-guenther-steiner/"
     }
    ],
    "cards": [
-    "cea5567bc",
-    "cb326a1fc"
+    "c40dc71da"
    ],
-   "proof": {
-    "status": "Denied",
-    "card": "Vasseur says Hamilton is not calling the shots at Ferrari",
-    "evidence": "Lewis Hamilton is not the one calling the shots and making decisions in Maranello",
-    "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
-    "time": "2026-12-05T10:10:26Z",
-    "links": [
-     {
-      "title": "Fred Vasseur: Lewis Hamilton's Ferrari influence matters but \"he's not chief of strategy\"",
-      "source": "Motorsport.com",
-      "date": "2026-12-04T15:18:15Z",
-      "link": "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-     },
-     {
-      "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
-      "source": "Sky Sports",
-      "date": "2026-12-04T15:30:00Z",
-      "link": "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action"
-     },
-     {
-      "title": "We have two drivers fighting to win, it’s “less the case” at Red Bull – Vasseur | Formula 1",
-      "source": "RaceFans",
-      "date": "2026-12-04T15:36:32Z",
-      "link": "https://www.racefans.net/2026/12/04/we-have-two-drivers-fighting-to-win-its-less-the-case-at-red-bull-vasseur/"
-     },
-     {
-      "title": "Lewis Hamilton revelation over Ferrari plan draws response from Vasseur",
-      "source": "PlanetF1",
-      "date": "2026-12-04T15:38:35Z",
-      "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-plan-vasseur-response"
-     },
-     {
-      "title": "Lewis Hamilton doesn't call the shots at Ferrari as boss delivers reality check",
-      "source": "GPFans",
-      "date": "2026-12-04T17:45:00Z",
-      "link": "https://www.gpfans.com/en/f1-news/1093790/lewis-hamilton-f1-ferrari-fred-vasseur-reality-check/"
-     },
-     {
-      "title": "Lewis Hamilton gets Ferrari reality check as Kendall Jenner tells all - F1 News Today",
-      "source": "GPFans",
-      "date": "2026-12-05T06:30:00Z",
-      "link": "https://www.gpfans.com/en/f1-news/1093799/f1-news-today-lewis-hamilton-ferrari-reality-check-kendall-jenner-dating-rumours/"
-     }
-    ]
-   },
+   "proof": null,
    "history": [
     {
-     "time": "2026-11-27T06:37:31Z",
+     "time": "2026-12-13T01:48:50Z",
      "event": "created",
-     "detail": "First seen: GPFans (2026-11-27)",
-     "reason": "This describes a shift in Hamilton's influence at Ferrari, which differs from the known rumours about Ferrari choosing a lead driver (R11) and the deadlocked 2027 line-up (R7).",
-     "card": "Hamilton reportedly gaining influence at Ferrari amid Leclerc rivalry"
+     "detail": "First seen: GPFans (2026-12-12)",
+     "reason": "No known rumour covers Piastri being urged to prepare an exit from McLaren; the known rumour about Liam Lawson possibly joining McLaren is a different claim.",
+     "card": "Piastri reportedly urged to prepare a McLaren exit"
     },
     {
-     "time": "2026-11-28T01:07:30Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-11-26)",
-     "reason": "This card repeats the known rumour that Lewis Hamilton is gaining increased influence at Ferrari as his rivalry with Charles Leclerc intensifies.",
-     "card": "Hamilton reportedly gaining influence at Ferrari amid Leclerc rivalry"
-    },
-    {
-     "time": "2026-12-05T10:10:26Z",
-     "event": "denied",
-     "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
-     "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
-     "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+     "time": "2026-12-26T23:22:36Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -2548,6 +2419,46 @@
     },
     {
      "time": "2026-12-11T17:36:53Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "id": "r76d52674",
+   "claim": "Lewis Hamilton reportedly is gaining increased influence at Ferrari as his rivalry with Charles Leclerc intensifies.",
+   "people": [
+    "Lewis Hamilton",
+    "Charles Leclerc",
+    "Ferrari"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-11-27T06:15:00Z",
+   "last_seen": "2026-11-27T06:15:00Z",
+   "sources": [
+    {
+     "title": "Lewis Hamilton's Ferrari power shift as FIA court reviews grand prix result - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-11-27T06:15:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1093421/f1-news-today-lewis-hamilton-ferrari-italian-grand-prix-fia-result-change/"
+    }
+   ],
+   "cards": [
+    "cea5567bc"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-26T23:22:36Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-11-27)",
+     "reason": "None of the known rumours makes this specific claim about Hamilton's growing influence; R51 concerns Ferrari choosing a lead driver for 2027 and R47 concerns the 2027 driver line-up deadlock, so neither is the same rumour.",
+     "card": "Hamilton reportedly gaining influence at Ferrari amid Leclerc rivalry"
+    },
+    {
+     "time": "2026-12-26T23:22:36Z",
      "event": "faded",
      "detail": "Nothing new for 14 days.",
      "reason": ""
@@ -3222,17 +3133,8 @@
   }
  ],
  "tracked_cards": {
-  "c03886e43": "1|Confirmed",
-  "c4882c359": "1|Reported",
-  "cb8d7320f": "1|Confirmed",
-  "cbc57a26e": "1|Reported",
-  "ce905dcf6": "1|Reported",
-  "cca7f34fb": "1|Reported",
-  "c85707dcd": "1|Reported",
-  "cd85caad1": "1|Reported",
-  "cea5567bc": "2|Rumour",
+  "cea5567bc": "1|Rumour",
   "c8deed846": "1|Reported",
-  "c2be954b8": "1|Reported",
   "cb44d9266": "1|Reported",
   "c7c485108": "1|Reported",
   "c2cbf76e7": "5|Confirmed",
@@ -3241,18 +3143,9 @@
   "c10fe2ea9": "1|Confirmed",
   "c73e40055": "8|Confirmed",
   "ceb9c2e92": "3|Confirmed",
-  "ca2a23529": "1|Rumour",
-  "c10b48be5": "3|Confirmed",
-  "c573304b5": "1|Reported",
-  "cad3e7c80": "1|Reported",
   "c05ce06a1": "2|Confirmed",
-  "c6f8e32b1": "1|Reported",
-  "cffccc427": "1|Reported",
-  "c5233bfb0": "1|Confirmed",
-  "c63346790": "1|Reported",
-  "c33f9469d": "1|Reported",
-  "c5d8b48fd": "3|Reported",
-  "c6a686219": "2|Reported",
+  "c5d8b48fd": "2|Reported",
+  "c6a686219": "1|Reported",
   "c6c8fa886": "5|Reported",
   "c886ec313": "3|Confirmed",
   "c6b1ebb23": "3|Confirmed",
@@ -3332,7 +3225,6 @@
   "cc0499158": "1|Reported",
   "c3ddb7ba9": "1|Reported",
   "c8fd45f48": "1|Rumour",
-  "ceaa6ced0": "1|Reported",
   "c6641dc55": "1|Reported",
   "cc42bfcf8": "1|Reported",
   "cda824459": "1|Confirmed",
@@ -4185,6 +4077,8 @@
   "c42b43961": "1|Rumour",
   "c5d2bf270": "2|Reported",
   "c7caf4e01": "1|Reported",
-  "cc3233371": "1|Reported"
+  "cc3233371": "1|Reported",
+  "cb2f90143": "1|Reported",
+  "c347e9ea6": "1|Reported"
  }
 }
