@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:40:38Z",
+ "updated": "2026-12-26T12:23:13Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -913,78 +913,6 @@
      "detail": "First seen: GPFans (2026-12-12)",
      "reason": "No known rumour covers Piastri being urged to prepare an exit from McLaren; the known rumour about Liam Lawson possibly joining McLaren is a different claim.",
      "card": "Piastri reportedly urged to prepare a McLaren exit"
-    }
-   ]
-  },
-  {
-   "id": "rd37229d5",
-   "claim": "Liberty Media reportedly restructured the MotoGP championship's race times to avoid clashes with F1 in 2027.",
-   "people": [
-    "Liberty Media"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-12T08:55:00Z",
-   "last_seen": "2026-12-12T08:55:00Z",
-   "sources": [
-    {
-     "title": "MotoGP race times changed to avoid clashing with F1 in 2027",
-     "source": "GPFans",
-     "date": "2026-12-12T08:55:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094151/f1-motogp-2027-season-clashes-calendar-changes-liberty-media/"
-    }
-   ],
-   "cards": [
-    "c9f92c97c"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-12T09:10:47Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-12)",
-     "reason": "No known rumour covers MotoGP scheduling, so this is a new claim.",
-     "card": "MotoGP race times reportedly changed to avoid F1 clashes in 2027"
-    }
-   ]
-  },
-  {
-   "id": "rfed89aee",
-   "claim": "Sky F1 pundit Matteo Bobbi is reportedly set to join Kimi Antonelli's inner circle for next season, with Mercedes also reportedly signing him.",
-   "people": [
-    "Matteo Bobbi",
-    "Kimi Antonelli",
-    "Mercedes"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-11T20:44:00Z",
-   "last_seen": "2026-12-12T06:01:19Z",
-   "sources": [
-    {
-     "title": "Mercedes set to sign Sky F1 pundit to join Kimi Antonelli's inner circle",
-     "source": "GPFans",
-     "date": "2026-12-11T20:44:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094153/mercedes-set-sign-sky-f1-pundit-matteo-bobbi-kimi-antonelli-personal-staff/"
-    },
-    {
-     "title": "Sky F1 pundit to officially join Kimi Antonelli’s inner circle for F1 2027 season",
-     "source": "PlanetF1",
-     "date": "2026-12-12T06:01:19Z",
-     "link": "https://www.planetf1.com/news/sky-f1-kimi-antonelli-matteo-bobbi"
-    }
-   ],
-   "cards": [
-    "cc948620e"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-12T09:10:47Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-11); PlanetF1 (2026-12-12)",
-     "reason": "No known rumour concerns Matteo Bobbi or a role in Antonelli's team, so this is a new claim.",
-     "card": "Sky F1 pundit Matteo Bobbi set to join Antonelli's inner circle"
     }
    ]
   },
@@ -1949,6 +1877,90 @@
      "detail": "Proof: \"Lewis Hamilton is not the one calling the shots and making decisions in Maranello\" (Motorsport.com (2026-12-04); Sky Sports (2026-12-04); RaceFans (2026-12-04); PlanetF1 (2026-12-04); GPFans (2026-12-04); GPFans (2026-12-05))",
      "reason": "On the record, Ferrari team principal Fred Vasseur clearly denies that Lewis Hamilton is gaining influence over decisions at the team, which is the claim in the known rumour about Hamilton's growing power at Ferrari.",
      "card": "Vasseur says Hamilton is not calling the shots at Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "rd37229d5",
+   "claim": "Liberty Media reportedly restructured the MotoGP championship's race times to avoid clashes with F1 in 2027.",
+   "people": [
+    "Liberty Media"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-12T08:55:00Z",
+   "last_seen": "2026-12-12T08:55:00Z",
+   "sources": [
+    {
+     "title": "MotoGP race times changed to avoid clashing with F1 in 2027",
+     "source": "GPFans",
+     "date": "2026-12-12T08:55:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094151/f1-motogp-2027-season-clashes-calendar-changes-liberty-media/"
+    }
+   ],
+   "cards": [
+    "c9f92c97c"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-12T09:10:47Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-12)",
+     "reason": "No known rumour covers MotoGP scheduling, so this is a new claim.",
+     "card": "MotoGP race times reportedly changed to avoid F1 clashes in 2027"
+    },
+    {
+     "time": "2026-12-26T12:23:13Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "id": "rfed89aee",
+   "claim": "Sky F1 pundit Matteo Bobbi is reportedly set to join Kimi Antonelli's inner circle for next season, with Mercedes also reportedly signing him.",
+   "people": [
+    "Matteo Bobbi",
+    "Kimi Antonelli",
+    "Mercedes"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-11T20:44:00Z",
+   "last_seen": "2026-12-12T06:01:19Z",
+   "sources": [
+    {
+     "title": "Mercedes set to sign Sky F1 pundit to join Kimi Antonelli's inner circle",
+     "source": "GPFans",
+     "date": "2026-12-11T20:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094153/mercedes-set-sign-sky-f1-pundit-matteo-bobbi-kimi-antonelli-personal-staff/"
+    },
+    {
+     "title": "Sky F1 pundit to officially join Kimi Antonelli’s inner circle for F1 2027 season",
+     "source": "PlanetF1",
+     "date": "2026-12-12T06:01:19Z",
+     "link": "https://www.planetf1.com/news/sky-f1-kimi-antonelli-matteo-bobbi"
+    }
+   ],
+   "cards": [
+    "cc948620e"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-12T09:10:47Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-11); PlanetF1 (2026-12-12)",
+     "reason": "No known rumour concerns Matteo Bobbi or a role in Antonelli's team, so this is a new claim.",
+     "card": "Sky F1 pundit Matteo Bobbi set to join Antonelli's inner circle"
+    },
+    {
+     "time": "2026-12-26T12:23:13Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -3176,25 +3188,9 @@
   }
  ],
  "tracked_cards": {
-  "c03886e43": "2|Confirmed",
-  "c5c726138": "1|Reported",
-  "c4882c359": "3|Reported",
-  "cbbdf3965": "5|Confirmed",
-  "c43117d14": "1|Confirmed",
-  "c4e5e0228": "1|Reported",
-  "c825da304": "1|Reported",
-  "c7dc491f7": "1|Confirmed",
-  "cf63d5e8b": "1|Confirmed",
-  "ccd7aa288": "1|Confirmed",
-  "c9bd07da5": "1|Reported",
-  "c48bb3db2": "1|Reported",
-  "cb8d7320f": "12|Confirmed",
-  "c9fd10a11": "1|Reported",
-  "cd7af29ce": "2|Reported",
-  "cb9d013d7": "1|Confirmed",
-  "c2c74dbe4": "1|Reported",
-  "c13853f5e": "1|Reported",
-  "c1c9b1f79": "1|Reported",
+  "c03886e43": "1|Confirmed",
+  "c4882c359": "2|Reported",
+  "cb8d7320f": "3|Confirmed",
   "cd5811143": "1|Reported",
   "c53bfc778": "1|Reported",
   "cbc57a26e": "1|Reported",
@@ -3203,7 +3199,7 @@
   "c85707dcd": "1|Reported",
   "cd85caad1": "1|Reported",
   "cea5567bc": "2|Rumour",
-  "c8deed846": "3|Reported",
+  "c8deed846": "2|Reported",
   "c2be954b8": "1|Reported",
   "cb44d9266": "1|Reported",
   "c7c485108": "1|Reported",
@@ -4157,6 +4153,11 @@
   "c9b7e581e": "1|Reported",
   "cf709940e": "2|Reported",
   "c2bce49fa": "1|Reported",
-  "c340d3e2a": "1|Reported"
+  "c340d3e2a": "1|Reported",
+  "ca37e4431": "1|Reported",
+  "cdde22c97": "1|Reported",
+  "c25da4c94": "1|Reported",
+  "c28e34b3a": "2|Reported",
+  "c8c411ee6": "1|Reported"
  }
 }
