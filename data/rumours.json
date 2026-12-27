@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-26T23:22:36Z",
+ "updated": "2026-12-27T12:37:55Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "racf57232",
+   "claim": "Ferrari reportedly is split over its team principal search after another candidate reportedly entered the race.",
+   "people": [
+    "Ferrari",
+    "Lewis Hamilton"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-27T11:28:00Z",
+   "last_seen": "2026-12-27T11:28:00Z",
+   "sources": [
+    {
+     "title": "Ferrari split on Lewis Hamilton's new F1 boss as new contender emerges",
+     "source": "GPFans",
+     "date": "2026-12-27T11:28:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094633/f1-ferrari-team-principal-new-jerome-dambrosio-lewis-hamilton-boss/"
+    }
+   ],
+   "cards": [
+    "c4346deca"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-27T12:37:55Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-27)",
+     "reason": "The new-contender element overlaps with a known rumour about an Italian media name, but the card adds a claim that Ferrari is internally split, which is not in any known rumour.",
+     "card": "Ferrari reportedly split as new contender emerges for team principal"
+    }
+   ]
+  },
+  {
+   "id": "rcf8e3bd6",
+   "claim": "Christian Horner reportedly is being heavily linked with becoming Ferrari's next team principal, with his political skills reportedly a key factor.",
+   "people": [
+    "Christian Horner",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-27T07:57:00Z",
+   "last_seen": "2026-12-27T07:57:00Z",
+   "sources": [
+    {
+     "title": "Christian Horner to Ferrari: The FIA power play behind huge F1 move",
+     "source": "GPFans",
+     "date": "2026-12-27T07:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/"
+    }
+   ],
+   "cards": [
+    "c7e4b3eca"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-27T12:37:55Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-27)",
+     "reason": "The card links Horner to the Ferrari boss role, but it does not say talks have opened or that he is a candidate, so it is not clearly the same claim as the known rumours about talks or candidacy.",
+     "card": "Horner linked with Ferrari role, with FIA political factor highlighted"
+    }
+   ]
+  },
   {
    "id": "r346ce180",
    "claim": "Ferrari reportedly has put its team principal decision on hold, affecting its pursuit of Christian Horner and Massimo Rivola.",
@@ -310,7 +376,7 @@
     "FIA"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-22T11:28:00Z",
    "last_seen": "2026-12-22T11:28:00Z",
    "sources": [
@@ -344,7 +410,7 @@
     "Elkann"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-22T07:58:00Z",
    "last_seen": "2026-12-22T10:36:00Z",
    "sources": [
@@ -383,7 +449,7 @@
     "Fred Vasseur"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-22T07:14:00Z",
    "last_seen": "2026-12-22T07:14:00Z",
    "sources": [
@@ -879,41 +945,6 @@
      "detail": "First seen: GPFans (2026-12-13)",
      "reason": "No known rumour covers a Verstappen move to Mercedes, so this is a new rumour, though it is only a teaser and gives few specifics.",
      "card": "Dutch insider hints at a Verstappen Mercedes transfer revelation"
-    }
-   ]
-  },
-  {
-   "id": "r3b65d302",
-   "claim": "Guenther Steiner has reportedly warned that George Russell could be replaced at Mercedes, with Toto Wolff named as the possible replacement.",
-   "people": [
-    "George Russell",
-    "Guenther Steiner",
-    "Toto Wolff",
-    "Mercedes"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-13T07:57:00Z",
-   "last_seen": "2026-12-13T07:57:00Z",
-   "sources": [
-    {
-     "title": "George Russell facing Mercedes exit as F1 insider claims no way back",
-     "source": "GPFans",
-     "date": "2026-12-13T07:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094183/f1-george-russell-mercedes-replaced-toto-wolff-guenther-steiner/"
-    }
-   ],
-   "cards": [
-    "c7792ff16"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-13T15:30:41Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-13)",
-     "reason": "No known rumour covers a Russell replacement at Mercedes, so this is a new claim.",
-     "card": "Steiner warns George Russell could be replaced at Mercedes"
     }
    ]
   },
@@ -1743,6 +1774,47 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "r3b65d302",
+   "claim": "Guenther Steiner has reportedly warned that George Russell could be replaced at Mercedes, with Toto Wolff named as the possible replacement.",
+   "people": [
+    "George Russell",
+    "Guenther Steiner",
+    "Toto Wolff",
+    "Mercedes"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-13T07:57:00Z",
+   "last_seen": "2026-12-13T07:57:00Z",
+   "sources": [
+    {
+     "title": "George Russell facing Mercedes exit as F1 insider claims no way back",
+     "source": "GPFans",
+     "date": "2026-12-13T07:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094183/f1-george-russell-mercedes-replaced-toto-wolff-guenther-steiner/"
+    }
+   ],
+   "cards": [
+    "c7792ff16"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-13T15:30:41Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-13)",
+     "reason": "No known rumour covers a Russell replacement at Mercedes, so this is a new claim.",
+     "card": "Steiner warns George Russell could be replaced at Mercedes"
+    },
+    {
+     "time": "2026-12-27T12:37:55Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -3133,10 +3205,6 @@
   }
  ],
  "tracked_cards": {
-  "cea5567bc": "1|Rumour",
-  "c8deed846": "1|Reported",
-  "cb44d9266": "1|Reported",
-  "c7c485108": "1|Reported",
   "c2cbf76e7": "5|Confirmed",
   "c3b4ccbe8": "1|Reported",
   "cb12f047c": "6|Confirmed",
@@ -3224,22 +3292,7 @@
   "c7adc9b89": "1|Confirmed",
   "cc0499158": "1|Reported",
   "c3ddb7ba9": "1|Reported",
-  "c8fd45f48": "1|Rumour",
-  "c6641dc55": "1|Reported",
-  "cc42bfcf8": "1|Reported",
-  "cda824459": "1|Confirmed",
-  "c2ce4c55d": "2|Reported",
-  "c9ae51dab": "1|Reported",
-  "c52dae281": "1|Reported",
-  "c1376b25b": "2|Reported",
-  "c42dfd05e": "1|Confirmed",
-  "cab73b7e9": "2|Reported",
-  "c840d132a": "2|Reported",
-  "c15df66b5": "1|Reported",
-  "c4c3229a1": "1|Confirmed",
-  "c1edb926a": "2|Reported",
-  "c02b90a02": "2|Reported",
-  "cd38d09d9": "1|Reported",
+  "c02b90a02": "1|Reported",
   "ce5d856dc": "11|Confirmed",
   "c732f505e": "2|Reported",
   "c5495a30c": "4|Confirmed",
@@ -4071,7 +4124,7 @@
   "c340d3e2a": "1|Reported",
   "ca37e4431": "1|Reported",
   "cdde22c97": "1|Reported",
-  "c25da4c94": "1|Reported",
+  "c25da4c94": "2|Reported",
   "c28e34b3a": "2|Reported",
   "c8c411ee6": "1|Reported",
   "c42b43961": "1|Rumour",
@@ -4079,6 +4132,14 @@
   "c7caf4e01": "1|Reported",
   "cc3233371": "1|Reported",
   "cb2f90143": "1|Reported",
-  "c347e9ea6": "1|Reported"
+  "c347e9ea6": "1|Reported",
+  "c7e4b3eca": "1|Rumour",
+  "c4346deca": "1|Rumour",
+  "c53c1b88c": "1|Reported",
+  "ca4579b2d": "2|Reported",
+  "c5b547016": "1|Confirmed",
+  "ce83e756d": "1|Reported",
+  "cb4ba82e3": "1|Reported",
+  "ca8a89668": "2|Reported"
  }
 }
