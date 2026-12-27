@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-27T18:42:03Z",
+ "updated": "2026-12-27T23:28:01Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r11ed9dbe",
+   "claim": "Aston Martin reportedly could have the best chassis on the F1 grid for the start of the 2027 season.",
+   "people": [
+    "Aston Martin",
+    "Adrian Newey"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-27T18:44:00Z",
+   "last_seen": "2026-12-27T18:44:00Z",
+   "sources": [
+    {
+     "title": "Adrian Newey's Aston Martin 2027 chassis 'could be the best on the F1 grid'",
+     "source": "GPFans",
+     "date": "2026-12-27T18:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/"
+    }
+   ],
+   "cards": [
+    "c3f50d906"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-27T23:28:01Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-27)",
+     "reason": "No known rumour covers Aston Martin's 2027 chassis strength; the closest, R17, is about the team's aerodynamic testing capacity, which is a different claim.",
+     "card": "Aston Martin could have F1's best 2027 chassis, Spanish reports say"
+    }
+   ]
+  },
   {
    "id": "r25ad27e6",
    "claim": "McLaren reportedly is changing its approach to its new 2027 F1 car and could be the last team to unveil its new design.",
@@ -309,7 +342,7 @@
     "Lotus"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-22T20:45:00Z",
    "last_seen": "2026-12-22T20:45:00Z",
    "sources": [
@@ -342,7 +375,7 @@
     "Massimo Rivola"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-22T19:55:00Z",
    "last_seen": "2026-12-22T19:55:00Z",
    "sources": [
@@ -374,7 +407,7 @@
     "Adrian Sutil"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-22T18:45:00Z",
    "last_seen": "2026-12-22T18:45:00Z",
    "sources": [
@@ -943,40 +976,6 @@
      "detail": "First seen: Crash.net (2026-12-14)",
      "reason": "The card does not name the candidate, so it cannot be matched to the known rumour about Massimo Rivola or any other named candidate.",
      "card": "Italian media tip new name for Ferrari top job"
-    }
-   ]
-  },
-  {
-   "id": "rb58c4d07",
-   "claim": "A Dutch insider reportedly hints that a Max Verstappen transfer revelation, apparently involving Mercedes, will be made public soon.",
-   "people": [
-    "Max Verstappen",
-    "Mercedes",
-    "Jack Plooij"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-13T18:45:00Z",
-   "last_seen": "2026-12-13T18:45:00Z",
-   "sources": [
-    {
-     "title": "Max Verstappen Mercedes transfer revelation teased by Dutch F1 insider",
-     "source": "GPFans",
-     "date": "2026-12-13T18:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094187/max-verstappen-mercedes-f1-transfer-revelation-jack-plooij/"
-    }
-   ],
-   "cards": [
-    "c103e967d"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-14T06:04:14Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-13)",
-     "reason": "No known rumour covers a Verstappen move to Mercedes, so this is a new rumour, though it is only a teaser and gives few specifics.",
-     "card": "Dutch insider hints at a Verstappen Mercedes transfer revelation"
     }
    ]
   },
@@ -1806,6 +1805,46 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "rb58c4d07",
+   "claim": "A Dutch insider reportedly hints that a Max Verstappen transfer revelation, apparently involving Mercedes, will be made public soon.",
+   "people": [
+    "Max Verstappen",
+    "Mercedes",
+    "Jack Plooij"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-13T18:45:00Z",
+   "last_seen": "2026-12-13T18:45:00Z",
+   "sources": [
+    {
+     "title": "Max Verstappen Mercedes transfer revelation teased by Dutch F1 insider",
+     "source": "GPFans",
+     "date": "2026-12-13T18:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094187/max-verstappen-mercedes-f1-transfer-revelation-jack-plooij/"
+    }
+   ],
+   "cards": [
+    "c103e967d"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-14T06:04:14Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-13)",
+     "reason": "No known rumour covers a Verstappen move to Mercedes, so this is a new rumour, though it is only a teaser and gives few specifics.",
+     "card": "Dutch insider hints at a Verstappen Mercedes transfer revelation"
+    },
+    {
+     "time": "2026-12-27T23:28:01Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -3237,25 +3276,18 @@
   }
  ],
  "tracked_cards": {
-  "c2cbf76e7": "2|Confirmed",
-  "cb12f047c": "2|Confirmed",
-  "c73e40055": "1|Confirmed",
-  "c05ce06a1": "2|Confirmed",
-  "c5d8b48fd": "2|Reported",
+  "c2cbf76e7": "1|Confirmed",
+  "cb12f047c": "1|Confirmed",
+  "c05ce06a1": "1|Confirmed",
+  "c5d8b48fd": "1|Reported",
   "c6a686219": "1|Reported",
   "c6c8fa886": "3|Reported",
-  "c886ec313": "2|Confirmed",
+  "c886ec313": "1|Confirmed",
   "c6b1ebb23": "2|Confirmed",
-  "ca5421596": "1|Reported",
-  "ca4862afa": "3|Reported",
-  "c24b2e41a": "1|Reported",
-  "c45d6dd25": "3|Reported",
-  "c1dabcc8e": "1|Reported",
-  "cb04c6fc7": "1|Reported",
-  "c0a52dd06": "1|Reported",
-  "c853cd40a": "1|Reported",
-  "c7925357e": "3|Reported",
-  "c4deafcbf": "5|Confirmed",
+  "ca4862afa": "1|Reported",
+  "c45d6dd25": "1|Reported",
+  "c7925357e": "2|Reported",
+  "c4deafcbf": "4|Confirmed",
   "c2d52a83e": "1|Reported",
   "ce7b2140f": "1|Reported",
   "c325ca965": "1|Confirmed",
@@ -4163,6 +4195,10 @@
   "c1928e34e": "1|Reported",
   "cf31b7a2c": "1|Reported",
   "c4349737a": "1|Reported",
-  "cd077ba5d": "1|Reported"
+  "cd077ba5d": "1|Reported",
+  "c3f50d906": "1|Rumour",
+  "cf907d23d": "1|Reported",
+  "c2c6c33bf": "1|Reported",
+  "c56b385f0": "1|Reported"
  }
 }
