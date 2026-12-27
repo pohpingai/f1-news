@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-27T12:37:55Z",
+ "updated": "2026-12-27T18:42:03Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r25ad27e6",
+   "claim": "McLaren reportedly is changing its approach to its new 2027 F1 car and could be the last team to unveil its new design.",
+   "people": [
+    "McLaren"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-27T16:28:00Z",
+   "last_seen": "2026-12-27T16:28:00Z",
+   "sources": [
+    {
+     "title": "McLaren 'change plans on new 2027 F1 car' and could now be last to unveil new design",
+     "source": "GPFans",
+     "date": "2026-12-27T16:28:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094635/f1-mclaren-mcl41-wheel-base-weight-mercedes-change-plans/"
+    }
+   ],
+   "cards": [
+    "c7c53a7c1"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-27T18:42:03Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-27)",
+     "reason": "No known rumour covers McLaren's 2027 car plans, so this is a new claim.",
+     "card": "McLaren reportedly changing plans for its new 2027 F1 car"
+    }
+   ]
+  },
   {
    "id": "racf57232",
    "claim": "Ferrari reportedly is split over its team principal search after another candidate reportedly entered the race.",
@@ -3205,18 +3237,15 @@
   }
  ],
  "tracked_cards": {
-  "c2cbf76e7": "5|Confirmed",
-  "c3b4ccbe8": "1|Reported",
-  "cb12f047c": "6|Confirmed",
-  "c10fe2ea9": "1|Confirmed",
-  "c73e40055": "8|Confirmed",
-  "ceb9c2e92": "3|Confirmed",
+  "c2cbf76e7": "2|Confirmed",
+  "cb12f047c": "2|Confirmed",
+  "c73e40055": "1|Confirmed",
   "c05ce06a1": "2|Confirmed",
   "c5d8b48fd": "2|Reported",
   "c6a686219": "1|Reported",
-  "c6c8fa886": "5|Reported",
-  "c886ec313": "3|Confirmed",
-  "c6b1ebb23": "3|Confirmed",
+  "c6c8fa886": "3|Reported",
+  "c886ec313": "2|Confirmed",
+  "c6b1ebb23": "2|Confirmed",
   "ca5421596": "1|Reported",
   "ca4862afa": "3|Reported",
   "c24b2e41a": "1|Reported",
@@ -3292,18 +3321,6 @@
   "c7adc9b89": "1|Confirmed",
   "cc0499158": "1|Reported",
   "c3ddb7ba9": "1|Reported",
-  "c02b90a02": "1|Reported",
-  "ce5d856dc": "11|Confirmed",
-  "c732f505e": "2|Reported",
-  "c5495a30c": "4|Confirmed",
-  "c86d656b8": "1|Reported",
-  "c1d7b54e5": "1|Confirmed",
-  "cc41bdfe1": "1|Reported",
-  "c52292c62": "1|Confirmed",
-  "cca857408": "1|Reported",
-  "c9b6d2259": "1|Confirmed",
-  "ca6a80162": "1|Reported",
-  "c0d4e410f": "2|Confirmed",
   "ce624a16f": "1|Reported",
   "caa468892": "1|Reported",
   "cd1b25899": "1|Reported",
@@ -3311,8 +3328,7 @@
   "cd6adbe00": "1|Reported",
   "c03223ac2": "1|Confirmed",
   "cf10238e7": "1|Reported",
-  "cc961cbac": "4|Reported",
-  "ce7ccd95a": "1|Confirmed",
+  "cc961cbac": "2|Reported",
   "c0f407331": "1|Reported",
   "ce6e23662": "1|Confirmed",
   "cbb01268a": "6|Confirmed",
@@ -4140,6 +4156,13 @@
   "c5b547016": "1|Confirmed",
   "ce83e756d": "1|Reported",
   "cb4ba82e3": "1|Reported",
-  "ca8a89668": "2|Reported"
+  "ca8a89668": "3|Reported",
+  "c7c53a7c1": "1|Rumour",
+  "c3ddf2100": "1|Reported",
+  "c602ea383": "1|Reported",
+  "c1928e34e": "1|Reported",
+  "cf31b7a2c": "1|Reported",
+  "c4349737a": "1|Reported",
+  "cd077ba5d": "1|Reported"
  }
 }
