@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:37:59Z",
+ "updated": "2026-12-28T15:30:33Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -235,7 +235,7 @@
     "Brundle"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-16T07:07:59Z",
    "last_seen": "2026-12-23T11:49:36Z",
    "sources": [
@@ -310,7 +310,7 @@
     "Vowles"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-23T07:58:00Z",
    "last_seen": "2026-12-23T07:58:00Z",
    "sources": [
@@ -943,39 +943,6 @@
      "detail": "First seen: PlanetF1 (2026-12-16)",
      "reason": "This is a claim about Hamilton's contact with Horner, which is not the same as the known rumour that Horner is a candidate for Ferrari's team principal role.",
      "card": "Report says Hamilton is in contact with Christian Horner over Ferrari"
-    }
-   ]
-  },
-  {
-   "id": "re0af7fb2",
-   "claim": "Italian media reportedly suggest a new name has emerged as a candidate to replace Fred Vasseur as Ferrari's team principal.",
-   "people": [
-    "Fred Vasseur",
-    "Ferrari"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-14T12:37:38Z",
-   "last_seen": "2026-12-14T12:37:38Z",
-   "sources": [
-    {
-     "title": "Here’s who Italian media think is getting the top job at Ferrari as new name emerges",
-     "source": "Crash.net",
-     "date": "2026-12-14T12:37:38Z",
-     "link": "https://www.crash.net/f1/news/1112380/1/heres-who-italian-media-think-getting-top-job-ferrari-new-name-emerges"
-    }
-   ],
-   "cards": [
-    "c83ba6e49"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-17T04:34:01Z",
-     "event": "created",
-     "detail": "First seen: Crash.net (2026-12-14)",
-     "reason": "The card does not name the candidate, so it cannot be matched to the known rumour about Massimo Rivola or any other named candidate.",
-     "card": "Italian media tip new name for Ferrari top job"
     }
    ]
   },
@@ -1805,6 +1772,45 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "re0af7fb2",
+   "claim": "Italian media reportedly suggest a new name has emerged as a candidate to replace Fred Vasseur as Ferrari's team principal.",
+   "people": [
+    "Fred Vasseur",
+    "Ferrari"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-14T12:37:38Z",
+   "last_seen": "2026-12-14T12:37:38Z",
+   "sources": [
+    {
+     "title": "Here’s who Italian media think is getting the top job at Ferrari as new name emerges",
+     "source": "Crash.net",
+     "date": "2026-12-14T12:37:38Z",
+     "link": "https://www.crash.net/f1/news/1112380/1/heres-who-italian-media-think-getting-top-job-ferrari-new-name-emerges"
+    }
+   ],
+   "cards": [
+    "c83ba6e49"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-17T04:34:01Z",
+     "event": "created",
+     "detail": "First seen: Crash.net (2026-12-14)",
+     "reason": "The card does not name the candidate, so it cannot be matched to the known rumour about Massimo Rivola or any other named candidate.",
+     "card": "Italian media tip new name for Ferrari top job"
+    },
+    {
+     "time": "2026-12-28T15:30:33Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -3276,29 +3282,15 @@
   }
  ],
  "tracked_cards": {
-  "c2cbf76e7": "1|Confirmed",
   "c05ce06a1": "1|Confirmed",
-  "c5d8b48fd": "1|Reported",
-  "c6a686219": "1|Reported",
-  "c6c8fa886": "3|Reported",
+  "c6c8fa886": "2|Reported",
   "c886ec313": "1|Confirmed",
-  "c6b1ebb23": "2|Confirmed",
-  "c7925357e": "2|Reported",
-  "c4deafcbf": "4|Confirmed",
-  "cc23acab9": "3|Rumour",
-  "cf69232fc": "1|Reported",
-  "caf5e84c1": "1|Reported",
-  "ce68ed84d": "8|Reported",
-  "ccd9f62ad": "3|Rumour",
-  "c1d54b754": "1|Rumour",
+  "c6b1ebb23": "1|Confirmed",
+  "ce68ed84d": "6|Reported",
+  "ccd9f62ad": "1|Rumour",
   "c8c82bbbf": "1|Rumour",
-  "c72bfb782": "1|Reported",
-  "c9a03c4b2": "1|Reported",
-  "c2560412f": "1|Reported",
-  "c17b41662": "1|Reported",
-  "c67a3b2b8": "17|Confirmed",
-  "c71cd63f1": "1|Reported",
-  "c1294f472": "14|Confirmed",
+  "c67a3b2b8": "16|Confirmed",
+  "c1294f472": "13|Confirmed",
   "c094e3103": "1|Confirmed",
   "cd6f79492": "1|Reported",
   "c2ee6dfda": "1|Reported",
@@ -3352,8 +3344,7 @@
   "cd6adbe00": "1|Reported",
   "c03223ac2": "1|Confirmed",
   "cf10238e7": "1|Reported",
-  "cc961cbac": "2|Reported",
-  "c0f407331": "1|Reported",
+  "cc961cbac": "1|Reported",
   "ce6e23662": "1|Confirmed",
   "cbb01268a": "6|Confirmed",
   "c67d47b6d": "5|Reported",
@@ -4186,12 +4177,29 @@
   "c602ea383": "1|Reported",
   "c1928e34e": "1|Reported",
   "cf31b7a2c": "1|Reported",
-  "c4349737a": "1|Reported",
+  "c4349737a": "2|Reported",
   "cd077ba5d": "1|Reported",
   "c3f50d906": "1|Rumour",
   "cf907d23d": "1|Reported",
   "c2c6c33bf": "1|Reported",
   "c56b385f0": "1|Reported",
-  "cf3c5cd39": "1|Reported"
+  "cf3c5cd39": "1|Reported",
+  "c8a105675": "1|Reported",
+  "cce3b6e00": "1|Reported",
+  "c4f6d8a65": "1|Reported",
+  "ca38b01cd": "1|Reported",
+  "cdff0539f": "2|Reported",
+  "cef73be5c": "1|Reported",
+  "cc4141af7": "1|Reported",
+  "ce9f60e90": "1|Reported",
+  "c4cca3614": "1|Reported",
+  "c08e7e30f": "1|Reported",
+  "cde4f127e": "1|Reported",
+  "c03ec02b7": "1|Reported",
+  "cdef05d7d": "1|Reported",
+  "c87d546db": "1|Reported",
+  "c5c8bef58": "1|Reported",
+  "cdd0aba05": "1|Reported",
+  "c100e97f3": "1|Reported"
  }
 }
