@@ -1,7 +1,107 @@
 {
- "updated": "2026-12-29T00:26:04Z",
+ "updated": "2026-12-29T09:03:47Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r44297fe4",
+   "claim": "Ferrari reportedly are considering Andrea Stella, currently at McLaren, as a team principal option.",
+   "people": [
+    "Ferrari",
+    "Andrea Stella",
+    "McLaren"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-29T08:44:00Z",
+   "last_seen": "2026-12-29T08:44:00Z",
+   "sources": [
+    {
+     "title": "Ferrari 'plan for Andrea Stella' swoop from McLaren as new team boss but there's a problem",
+     "source": "GPFans",
+     "date": "2026-12-29T08:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094688/f1-ferrari-andrea-stella-mclaren-team-principal-stalling-time/"
+    }
+   ],
+   "cards": [
+    "cb65ef640"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-29T09:03:47Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-29)",
+     "reason": "No known rumour names Andrea Stella as a Ferrari candidate, so this is a new claim.",
+     "card": "Ferrari reportedly eye Andrea Stella as team principal option"
+    }
+   ]
+  },
+  {
+   "id": "r0f4d5fe0",
+   "claim": "Christian Horner reportedly is doing everything possible to become Ferrari's new team principal.",
+   "people": [
+    "Christian Horner",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-29T07:58:00Z",
+   "last_seen": "2026-12-29T07:58:00Z",
+   "sources": [
+    {
+     "title": "Christian Horner doing 'everything possible' to become new Ferrari F1 team boss",
+     "source": "GPFans",
+     "date": "2026-12-29T07:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094687/f1-christian-horner-ferrari-team-principal-everything-possible/"
+    }
+   ],
+   "cards": [
+    "c572f5a82"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-29T09:03:47Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-29)",
+     "reason": "The known Horner rumours cover him being linked to or considered for the role, but none describe his own active effort to win it, so this is a distinct claim.",
+     "card": "Horner reportedly doing everything possible to land Ferrari role"
+    }
+   ]
+  },
+  {
+   "id": "r1ba0dcf2",
+   "claim": "Ferrari's 2027 F1 car reportedly has already been finished.",
+   "people": [
+    "Ferrari",
+    "Lewis Hamilton"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-29T07:14:00Z",
+   "last_seen": "2026-12-29T07:14:00Z",
+   "sources": [
+    {
+     "title": "Lewis Hamilton boost as new Ferrari F1 car for 2027 is 'already finished'",
+     "source": "GPFans",
+     "date": "2026-12-29T07:14:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094684/f1-lewis-hamilton-ferrari-sf27-completed-loic-serra-before-break/"
+    }
+   ],
+   "cards": [
+    "c4f7f9e50"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-29T09:03:47Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-29)",
+     "reason": "No known rumour covers the state of Ferrari's 2027 car, so this is a new claim.",
+     "card": "Ferrari's 2027 F1 car reportedly already finished"
+    }
+   ]
+  },
   {
    "id": "rf42b46de",
    "claim": "Ferrari's interim team principal reportedly is urging president John Elkann not to appoint Christian Horner and to pursue an alternate plan instead.",
@@ -44,7 +144,7 @@
     "Ferrari"
    ],
    "status": "Active",
-   "trend": "rising",
+   "trend": "steady",
    "first_seen": "2026-12-27T07:57:00Z",
    "last_seen": "2026-12-28T16:25:32Z",
    "sources": [
@@ -222,7 +322,7 @@
     "Christian Horner"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-22T17:44:00Z",
    "last_seen": "2026-12-24T07:58:00Z",
    "sources": [
@@ -3332,7 +3432,6 @@
   "c6c8fa886": "2|Reported",
   "c6b1ebb23": "1|Confirmed",
   "ce68ed84d": "6|Reported",
-  "cae79a50d": "1|Confirmed",
   "cbcedb710": "17|Confirmed",
   "c0ac45804": "3|Confirmed",
   "c8653ad1d": "13|Reported",
@@ -3359,15 +3458,11 @@
   "cd6adbe00": "1|Reported",
   "c03223ac2": "1|Confirmed",
   "cf10238e7": "1|Reported",
-  "cc961cbac": "1|Reported",
-  "cbb01268a": "3|Confirmed",
-  "c67d47b6d": "3|Reported",
+  "cbb01268a": "1|Confirmed",
+  "c67d47b6d": "2|Reported",
   "cd1794e3c": "1|Reported",
   "caf3e732f": "4|Confirmed",
-  "cb8238414": "5|Reported",
-  "cbdf6b0be": "1|Reported",
-  "cc8eeab0e": "1|Reported",
-  "ce30d7596": "1|Reported",
+  "cb8238414": "4|Reported",
   "ca3b0fd07": "4|Reported",
   "ca65b1efa": "1|Confirmed",
   "cb7183c78": "2|Reported",
@@ -4199,7 +4294,7 @@
   "c8a105675": "1|Reported",
   "cce3b6e00": "1|Reported",
   "c4f6d8a65": "1|Reported",
-  "ca38b01cd": "1|Reported",
+  "ca38b01cd": "2|Reported",
   "cdff0539f": "2|Reported",
   "cef73be5c": "1|Reported",
   "cc4141af7": "1|Reported",
@@ -4221,8 +4316,15 @@
   "cb2c41af9": "1|Reported",
   "c54b4beb2": "1|Reported",
   "c36ad47a9": "1|Reported",
-  "c00dfeac9": "2|Confirmed",
+  "c00dfeac9": "4|Confirmed",
   "c63ff1787": "1|Reported",
-  "c52ec5b54": "1|Reported"
+  "c52ec5b54": "1|Reported",
+  "c4f7f9e50": "1|Rumour",
+  "c572f5a82": "1|Rumour",
+  "cb65ef640": "1|Rumour",
+  "cbc198205": "1|Reported",
+  "c3cd7a234": "1|Reported",
+  "c0ad6b0c9": "1|Reported",
+  "ccd1195a2": "1|Reported"
  }
 }
