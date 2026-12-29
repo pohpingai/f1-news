@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-29T09:03:47Z",
+ "updated": "2026-12-29T17:42:00Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rf137ff74",
+   "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
+   "people": [
+    "Ferrari",
+    "Christian Horner"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-12-22T17:44:00Z",
+   "last_seen": "2026-12-29T11:16:50Z",
+   "sources": [
+    {
+     "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
+     "source": "GPFans",
+     "date": "2026-12-22T17:44:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/"
+    },
+    {
+     "title": "Ferrari open Christian Horner talks as sensational grid return tipped - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-23T06:29:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094566/f1-news-today-ferrari-christian-horner-talks-lotus-return-tipped/"
+    },
+    {
+     "title": "Horner emerges as Elkann's Ferrari favourite after Rivola talks cool",
+     "source": "GPFans",
+     "date": "2026-12-24T07:58:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094587/christian-horner-john-elkann-favourite-ferrari-team-principal-massimo-rivola-talks-cool/"
+    },
+    {
+     "title": "Christian Horner to Ferrari: The FIA power play behind huge F1 move",
+     "source": "GPFans",
+     "date": "2026-12-27T07:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/"
+    },
+    {
+     "title": "Horner in the running to be Ferrari team boss",
+     "source": "BBC Sport",
+     "date": "2026-12-28T16:25:32Z",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "Ferrari ‘approached Horner over team principal role’ – report | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-12-29T09:55:55Z",
+     "link": "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/"
+    },
+    {
+     "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
+     "source": "Motorsport.com",
+     "date": "2026-12-29T11:16:50Z",
+     "link": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    }
+   ],
+   "cards": [
+    "cfb670dc4",
+    "c7e4b3eca"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-22T18:44:31Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-22)",
+     "reason": "The known Horner rumours say he is among the candidates being considered or that his chances are threatened, but none say Ferrari has opened talks with him, which is a more specific claim.",
+     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
+    },
+    {
+     "time": "2026-12-23T08:16:48Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-23)",
+     "reason": "Ferrari reportedly opening talks with Christian Horner about becoming their team principal is the same specific claim as the known rumour R4.",
+     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
+    },
+    {
+     "time": "2026-12-24T13:11:58Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-24)",
+     "reason": "The card reports that Ferrari have opened talks with Horner about becoming team principal, which is the same claim as the known rumour about Ferrari opening talks with Horner.",
+     "card": "Ferrari reportedly pursue Christian Horner as next team principal"
+    },
+    {
+     "time": "2026-12-29T17:42:00Z",
+     "event": "new sources",
+     "detail": "4 new source(s): GPFans (2026-12-27); BBC Sport (2026-12-28); RaceFans (2026-12-29); Motorsport.com (2026-12-29)",
+     "reason": "The card reports that Ferrari approached Christian Horner about the team principal role, which is the same specific claim as the known rumour that Ferrari could have opened talks with Horner about becoming team principal.",
+     "card": "Ferrari reportedly approached Christian Horner about team principal role"
+    }
+   ]
+  },
   {
    "id": "r44297fe4",
    "claim": "Ferrari reportedly are considering Andrea Stella, currently at McLaren, as a team principal option.",
@@ -311,65 +402,6 @@
      "detail": "First seen: PlanetF1 (2026-12-26)",
      "reason": "The card reports a pause in the whole team principal search covering both Horner and Rivola, which differs from the known rumours about Horner's talks or candidacy and about Ferrari changing plans over Rivola alone.",
      "card": "Ferrari reportedly pauses team principal decision on Horner and Rivola"
-    }
-   ]
-  },
-  {
-   "id": "rf137ff74",
-   "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
-   "people": [
-    "Ferrari",
-    "Christian Horner"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-22T17:44:00Z",
-   "last_seen": "2026-12-24T07:58:00Z",
-   "sources": [
-    {
-     "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
-     "source": "GPFans",
-     "date": "2026-12-22T17:44:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/"
-    },
-    {
-     "title": "Ferrari open Christian Horner talks as sensational grid return tipped - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-12-23T06:29:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094566/f1-news-today-ferrari-christian-horner-talks-lotus-return-tipped/"
-    },
-    {
-     "title": "Horner emerges as Elkann's Ferrari favourite after Rivola talks cool",
-     "source": "GPFans",
-     "date": "2026-12-24T07:58:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094587/christian-horner-john-elkann-favourite-ferrari-team-principal-massimo-rivola-talks-cool/"
-    }
-   ],
-   "cards": [
-    "cfb670dc4"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-22T18:44:31Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-22)",
-     "reason": "The known Horner rumours say he is among the candidates being considered or that his chances are threatened, but none say Ferrari has opened talks with him, which is a more specific claim.",
-     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
-    },
-    {
-     "time": "2026-12-23T08:16:48Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-12-23)",
-     "reason": "Ferrari reportedly opening talks with Christian Horner about becoming their team principal is the same specific claim as the known rumour R4.",
-     "card": "Ferrari reportedly open talks with Christian Horner over team principal role"
-    },
-    {
-     "time": "2026-12-24T13:11:58Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-12-24)",
-     "reason": "The card reports that Ferrari have opened talks with Horner about becoming team principal, which is the same claim as the known rumour about Ferrari opening talks with Horner.",
-     "card": "Ferrari reportedly pursue Christian Horner as next team principal"
     }
    ]
   },
@@ -3429,13 +3461,12 @@
   }
  ],
  "tracked_cards": {
-  "c6c8fa886": "2|Reported",
-  "c6b1ebb23": "1|Confirmed",
+  "c6c8fa886": "1|Reported",
   "ce68ed84d": "6|Reported",
-  "cbcedb710": "17|Confirmed",
+  "cbcedb710": "7|Confirmed",
   "c0ac45804": "3|Confirmed",
   "c8653ad1d": "13|Reported",
-  "ca41af64e": "7|Reported",
+  "ca41af64e": "6|Reported",
   "cc839befb": "3|Reported",
   "c73d4939a": "2|Reported",
   "c82f593bd": "1|Reported",
@@ -3458,20 +3489,7 @@
   "cd6adbe00": "1|Reported",
   "c03223ac2": "1|Confirmed",
   "cf10238e7": "1|Reported",
-  "cbb01268a": "1|Confirmed",
-  "c67d47b6d": "2|Reported",
-  "cd1794e3c": "1|Reported",
-  "caf3e732f": "4|Confirmed",
-  "cb8238414": "4|Reported",
-  "ca3b0fd07": "4|Reported",
-  "ca65b1efa": "1|Confirmed",
-  "cb7183c78": "2|Reported",
-  "cd880a0a3": "3|Reported",
-  "c34a2fc70": "1|Reported",
-  "ca59d3b76": "2|Reported",
-  "c4193c70d": "1|Reported",
-  "c8dd8c5b2": "1|Reported",
-  "ca116265c": "1|Reported",
+  "cb8238414": "1|Reported",
   "cfdc0482b": "1|Reported",
   "ce328fa08": "1|Reported",
   "cbbd914fa": "1|Reported",
@@ -4271,7 +4289,7 @@
   "cc3233371": "1|Reported",
   "cb2f90143": "1|Reported",
   "c347e9ea6": "1|Reported",
-  "c7e4b3eca": "2|Rumour",
+  "c7e4b3eca": "4|Rumour",
   "c4346deca": "1|Rumour",
   "c53c1b88c": "1|Reported",
   "ca4579b2d": "2|Reported",
@@ -4316,7 +4334,7 @@
   "cb2c41af9": "1|Reported",
   "c54b4beb2": "1|Reported",
   "c36ad47a9": "1|Reported",
-  "c00dfeac9": "4|Confirmed",
+  "c00dfeac9": "6|Confirmed",
   "c63ff1787": "1|Reported",
   "c52ec5b54": "1|Reported",
   "c4f7f9e50": "1|Rumour",
@@ -4325,6 +4343,20 @@
   "cbc198205": "1|Reported",
   "c3cd7a234": "1|Reported",
   "c0ad6b0c9": "1|Reported",
-  "ccd1195a2": "1|Reported"
+  "ccd1195a2": "1|Reported",
+  "c4050c100": "1|Rumour",
+  "c75abb961": "1|Reported",
+  "c611353ad": "1|Reported",
+  "ceca7c5f2": "3|Confirmed",
+  "c3880ad17": "1|Reported",
+  "cd3e86773": "1|Reported",
+  "c5e5ece3f": "1|Confirmed",
+  "c495def1b": "1|Reported",
+  "cbd2b3156": "1|Reported",
+  "c21edb7ce": "1|Reported",
+  "cd1079021": "2|Reported",
+  "c20108fde": "1|Reported",
+  "c737b1039": "1|Confirmed",
+  "cf51093c6": "1|Reported"
  }
 }
