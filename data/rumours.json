@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-28T15:30:33Z",
+ "updated": "2026-12-29T00:26:04Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rf42b46de",
+   "claim": "Ferrari's interim team principal reportedly is urging president John Elkann not to appoint Christian Horner and to pursue an alternate plan instead.",
+   "people": [
+    "Ferrari",
+    "Christian Horner",
+    "John Elkann"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-28T17:45:00Z",
+   "last_seen": "2026-12-28T17:45:00Z",
+   "sources": [
+    {
+     "title": "Ferrari CEO urging president against Christian Horner as new F1 team boss in favour of alternate plan",
+     "source": "GPFans",
+     "date": "2026-12-28T17:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094678/f1-ferrari-christian-horner-team-principal-benedetto-vigna-alternate-plan-jerome-dambrosio/"
+    }
+   ],
+   "cards": [
+    "ce9262c18"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-29T00:26:04Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-28)",
+     "reason": "No known rumour covers an interim Ferrari figure opposing Horner's appointment; the closest, R13, is about talks between a different target and Elkann.",
+     "card": "Ferrari figure reportedly urges Elkann against appointing Horner"
+    }
+   ]
+  },
+  {
+   "id": "rcf8e3bd6",
+   "claim": "Christian Horner reportedly is being heavily linked with becoming Ferrari's next team principal, with his political skills reportedly a key factor.",
+   "people": [
+    "Christian Horner",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-12-27T07:57:00Z",
+   "last_seen": "2026-12-28T16:25:32Z",
+   "sources": [
+    {
+     "title": "Christian Horner to Ferrari: The FIA power play behind huge F1 move",
+     "source": "GPFans",
+     "date": "2026-12-27T07:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/"
+    },
+    {
+     "title": "Horner in the running to be Ferrari team boss",
+     "source": "BBC Sport",
+     "date": "2026-12-28T16:25:32Z",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "cards": [
+    "c7e4b3eca"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-27T12:37:55Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-27)",
+     "reason": "The card links Horner to the Ferrari boss role, but it does not say talks have opened or that he is a candidate, so it is not clearly the same claim as the known rumours about talks or candidacy.",
+     "card": "Horner linked with Ferrari role, with FIA political factor highlighted"
+    },
+    {
+     "time": "2026-12-29T00:26:04Z",
+     "event": "new sources",
+     "detail": "1 new source(s): BBC Sport (2026-12-28)",
+     "reason": "The card says Christian Horner is being heavily linked with becoming Ferrari's next team boss because of his political ability, which is the same claim as the existing rumour R4.",
+     "card": "Christian Horner linked with Ferrari team principal role"
+    }
+   ]
+  },
   {
    "id": "r11ed9dbe",
    "claim": "Aston Martin reportedly could have the best chassis on the F1 grid for the start of the 2027 season.",
@@ -97,39 +177,6 @@
      "detail": "First seen: GPFans (2026-12-27)",
      "reason": "The new-contender element overlaps with a known rumour about an Italian media name, but the card adds a claim that Ferrari is internally split, which is not in any known rumour.",
      "card": "Ferrari reportedly split as new contender emerges for team principal"
-    }
-   ]
-  },
-  {
-   "id": "rcf8e3bd6",
-   "claim": "Christian Horner reportedly is being heavily linked with becoming Ferrari's next team principal, with his political skills reportedly a key factor.",
-   "people": [
-    "Christian Horner",
-    "Ferrari"
-   ],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-12-27T07:57:00Z",
-   "last_seen": "2026-12-27T07:57:00Z",
-   "sources": [
-    {
-     "title": "Christian Horner to Ferrari: The FIA power play behind huge F1 move",
-     "source": "GPFans",
-     "date": "2026-12-27T07:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/"
-    }
-   ],
-   "cards": [
-    "c7e4b3eca"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-27T12:37:55Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-27)",
-     "reason": "The card links Horner to the Ferrari boss role, but it does not say talks have opened or that he is a candidate, so it is not clearly the same claim as the known rumours about talks or candidacy.",
-     "card": "Horner linked with Ferrari role, with FIA political factor highlighted"
     }
    ]
   },
@@ -3282,41 +3329,9 @@
   }
  ],
  "tracked_cards": {
-  "c05ce06a1": "1|Confirmed",
   "c6c8fa886": "2|Reported",
-  "c886ec313": "1|Confirmed",
   "c6b1ebb23": "1|Confirmed",
   "ce68ed84d": "6|Reported",
-  "ccd9f62ad": "1|Rumour",
-  "c8c82bbbf": "1|Rumour",
-  "c67a3b2b8": "16|Confirmed",
-  "c1294f472": "13|Confirmed",
-  "c094e3103": "1|Confirmed",
-  "cd6f79492": "1|Reported",
-  "c2ee6dfda": "1|Reported",
-  "c0d9688b0": "3|Confirmed",
-  "c8cb29bd9": "11|Reported",
-  "cfeb6c064": "1|Reported",
-  "ca5575201": "1|Reported",
-  "c7987a10f": "1|Reported",
-  "c39a72e08": "1|Reported",
-  "c639ed6ac": "4|Confirmed",
-  "ca6425d7c": "1|Reported",
-  "c5bcb0351": "2|Reported",
-  "ca976805e": "2|Reported",
-  "c12fdf1ed": "1|Reported",
-  "caa0793b1": "1|Reported",
-  "cd7ef15ce": "2|Reported",
-  "cd5b63574": "1|Reported",
-  "c87da086c": "1|Reported",
-  "c7491aea9": "1|Reported",
-  "c0c380123": "1|Reported",
-  "cc0120093": "1|Reported",
-  "c112bc844": "1|Reported",
-  "c40a3d3e5": "1|Reported",
-  "ced79b970": "1|Reported",
-  "cb7453804": "1|Reported",
-  "c3c64d622": "1|Reported",
   "cae79a50d": "1|Confirmed",
   "cbcedb710": "17|Confirmed",
   "c0ac45804": "3|Confirmed",
@@ -3345,13 +3360,10 @@
   "c03223ac2": "1|Confirmed",
   "cf10238e7": "1|Reported",
   "cc961cbac": "1|Reported",
-  "ce6e23662": "1|Confirmed",
-  "cbb01268a": "6|Confirmed",
-  "c67d47b6d": "5|Reported",
-  "c66490f04": "1|Confirmed",
-  "cd1794e3c": "2|Reported",
-  "cb8ee187b": "1|Reported",
-  "caf3e732f": "5|Confirmed",
+  "cbb01268a": "3|Confirmed",
+  "c67d47b6d": "3|Reported",
+  "cd1794e3c": "1|Reported",
+  "caf3e732f": "4|Confirmed",
   "cb8238414": "5|Reported",
   "cbdf6b0be": "1|Reported",
   "cc8eeab0e": "1|Reported",
@@ -4164,7 +4176,7 @@
   "cc3233371": "1|Reported",
   "cb2f90143": "1|Reported",
   "c347e9ea6": "1|Reported",
-  "c7e4b3eca": "1|Rumour",
+  "c7e4b3eca": "2|Rumour",
   "c4346deca": "1|Rumour",
   "c53c1b88c": "1|Reported",
   "ca4579b2d": "2|Reported",
@@ -4200,6 +4212,17 @@
   "c87d546db": "1|Reported",
   "c5c8bef58": "1|Reported",
   "cdd0aba05": "1|Reported",
-  "c100e97f3": "1|Reported"
+  "c100e97f3": "1|Reported",
+  "ce9262c18": "1|Rumour",
+  "c42de37de": "1|Reported",
+  "cdb7a9193": "1|Reported",
+  "c0ab14725": "1|Reported",
+  "c53cf6865": "1|Reported",
+  "cb2c41af9": "1|Reported",
+  "c54b4beb2": "1|Reported",
+  "c36ad47a9": "1|Reported",
+  "c00dfeac9": "2|Confirmed",
+  "c63ff1787": "1|Reported",
+  "c52ec5b54": "1|Reported"
  }
 }
