@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-29T17:42:00Z",
+ "updated": "2026-12-29T23:02:13Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rd3953810",
+   "claim": "Reportedly, F1's 2027 calendar could be reshaped before the season starts.",
+   "people": [],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-29T20:45:00Z",
+   "last_seen": "2026-12-29T20:45:00Z",
+   "sources": [
+    {
+     "title": "F1 could face major 2027 calendar change before season has even started",
+     "source": "GPFans",
+     "date": "2026-12-29T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/"
+    }
+   ],
+   "cards": [
+    "c44de7cde"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-29T23:02:13Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-29)",
+     "reason": "The card reports an Italian media claim about a major 2027 calendar change, which is not among the known rumours.",
+     "card": "F1 may face major 2027 calendar change before season starts"
+    }
+   ]
+  },
   {
    "id": "rf137ff74",
    "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
@@ -12,7 +42,7 @@
    "status": "Active",
    "trend": "rising",
    "first_seen": "2026-12-22T17:44:00Z",
-   "last_seen": "2026-12-29T11:16:50Z",
+   "last_seen": "2026-12-29T19:45:00Z",
    "sources": [
     {
      "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
@@ -55,6 +85,18 @@
      "source": "Motorsport.com",
      "date": "2026-12-29T11:16:50Z",
      "link": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Ferrari hold talks with Horner and other candidates",
+     "source": "Sky Sports",
+     "date": "2026-12-29T17:42:00Z",
+     "link": "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates"
+    },
+    {
+     "title": "Ferrari's Christian Horner approach confirmed as BBC reveal stunning financial details",
+     "source": "GPFans",
+     "date": "2026-12-29T19:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094694/ferrari-f1-christian-horner-approach-pay-cut/"
     }
    ],
    "cards": [
@@ -90,6 +132,13 @@
      "detail": "4 new source(s): GPFans (2026-12-27); BBC Sport (2026-12-28); RaceFans (2026-12-29); Motorsport.com (2026-12-29)",
      "reason": "The card reports that Ferrari approached Christian Horner about the team principal role, which is the same specific claim as the known rumour that Ferrari could have opened talks with Horner about becoming team principal.",
      "card": "Ferrari reportedly approached Christian Horner about team principal role"
+    },
+    {
+     "time": "2026-12-29T23:02:13Z",
+     "event": "new sources",
+     "detail": "2 new source(s): Sky Sports (2026-12-29); GPFans (2026-12-29)",
+     "reason": "The card reports Ferrari holding talks with Christian Horner about the team principal role, which is the same claim as the known rumour that Ferrari opened talks with Horner about becoming team principal.",
+     "card": "Ferrari hold talks with Christian Horner over team principal role"
     }
    ]
   },
@@ -3462,26 +3511,12 @@
  ],
  "tracked_cards": {
   "c6c8fa886": "1|Reported",
-  "ce68ed84d": "6|Reported",
-  "cbcedb710": "7|Confirmed",
-  "c0ac45804": "3|Confirmed",
-  "c8653ad1d": "13|Reported",
-  "ca41af64e": "6|Reported",
-  "cc839befb": "3|Reported",
-  "c73d4939a": "2|Reported",
-  "c82f593bd": "1|Reported",
-  "cbe02d95a": "1|Reported",
-  "c5bca3d3d": "1|Reported",
-  "ced83f896": "4|Reported",
-  "c34390d3c": "2|Reported",
-  "cece1c829": "7|Reported",
-  "c0da8f845": "1|Confirmed",
-  "c91b9f603": "4|Reported",
-  "c2bfe757c": "2|Confirmed",
-  "cfb309dfd": "1|Reported",
-  "c7adc9b89": "1|Confirmed",
-  "cc0499158": "1|Reported",
-  "c3ddb7ba9": "1|Reported",
+  "ce68ed84d": "1|Reported",
+  "cbcedb710": "1|Confirmed",
+  "c8653ad1d": "1|Reported",
+  "c73d4939a": "1|Reported",
+  "c34390d3c": "1|Reported",
+  "c2bfe757c": "1|Confirmed",
   "ce624a16f": "1|Reported",
   "caa468892": "1|Reported",
   "cd1b25899": "1|Reported",
@@ -3498,7 +3533,7 @@
   "cd64ab989": "1|Reported",
   "ce287815d": "1|Confirmed",
   "c17777143": "1|Rumour",
-  "cf3aa0b3f": "2|Reported",
+  "cf3aa0b3f": "1|Reported",
   "ca19a3d22": "4|Reported",
   "c08060638": "1|Reported",
   "ceaff9ab3": "1|Reported",
@@ -4289,7 +4324,7 @@
   "cc3233371": "1|Reported",
   "cb2f90143": "1|Reported",
   "c347e9ea6": "1|Reported",
-  "c7e4b3eca": "4|Rumour",
+  "c7e4b3eca": "6|Rumour",
   "c4346deca": "1|Rumour",
   "c53c1b88c": "1|Reported",
   "ca4579b2d": "2|Reported",
@@ -4345,7 +4380,7 @@
   "c0ad6b0c9": "1|Reported",
   "ccd1195a2": "1|Reported",
   "c4050c100": "1|Rumour",
-  "c75abb961": "1|Reported",
+  "c75abb961": "2|Reported",
   "c611353ad": "1|Reported",
   "ceca7c5f2": "3|Confirmed",
   "c3880ad17": "1|Reported",
@@ -4357,6 +4392,8 @@
   "cd1079021": "2|Reported",
   "c20108fde": "1|Reported",
   "c737b1039": "1|Confirmed",
-  "cf51093c6": "1|Reported"
+  "cf51093c6": "1|Reported",
+  "c44de7cde": "1|Rumour",
+  "c537fb883": "1|Reported"
  }
 }
