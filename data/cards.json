@@ -1,12 +1,31 @@
 {
- "updated": "2026-12-29T23:01:55Z",
+ "updated": "2026-12-30T04:50:09Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
   "date": "2026-12-30",
-  "text": "Ferrari are reportedly holding talks with Christian Horner as they evaluate candidates to replace Fred Vasseur as team principal, making him the day's biggest story.",
-  "written": "2026-12-29T23:01:55Z"
+  "text": "Ferrari have held talks with Christian Horner as they evaluate candidates to replace Fred Vasseur as team principal, the day's biggest story.",
+  "written": "2026-12-30T04:50:09Z"
  },
  "cards": [
+  {
+   "id": "cc60d30c5",
+   "created": "2026-12-30T04:50:09Z",
+   "stories": [
+    {
+     "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
+     "source": "Motorsport.com",
+     "date": "2026-12-29T23:18:22Z",
+     "link": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid made the most of…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "How F1 drivers spent Christmas during the winter shutdown",
+   "summary": "Formula 1's factories were closed during the FIA's winter shutdown from 24 December to 1 January. Motorsport.com reports on how the grid spent the break before pre-season testing in Bahrain.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-30T04:50:09Z"
+  },
   {
    "id": "c537fb883",
    "created": "2026-12-29T23:01:55Z",
@@ -34421,102 +34440,6 @@
    "updated": "2026-12-03T09:47:21Z"
   },
   {
-   "id": "c6e6a22e0",
-   "created": "2026-11-30T05:59:32Z",
-   "stories": [
-    {
-     "title": "Mercedes boss Toto Wolff reveals his heavy-lifting routine and zero-supplement diet",
-     "source": "Motorsport.com",
-     "date": "2026-11-29T23:31:08Z",
-     "link": "https://www.motorsport.com/f1/news/mercedes-boss-toto-wolff-reveals-his-heavy-lifting-routine-and-zero-supplement-diet/10874994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Surviving the modern Formula 1 calendar requires elite physical endurance, and that requirement extends beyond the drivers in the cockpit to those operating the pitwall. For 54-year-old Mercedes team…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Toto Wolff's heavy-lifting routine and zero-supplement diet",
-   "summary": "Motorsport.com profiles Mercedes team principal Toto Wolff's physical routine and diet. The feature looks at the physical demands of running a team on the F1 calendar.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-30T05:59:32Z"
-  },
-  {
-   "id": "cbcedb710",
-   "created": "2026-11-29T22:27:36Z",
-   "stories": [
-    {
-     "title": "Antonelli wins Qatar GP; more heartbreak for Merc teammate George Russell",
-     "source": "ESPN",
-     "date": "2026-11-29T23:03:49Z",
-     "link": "https://www.espn.com/f1/story/_/id/50603982/kimi-antonelli-george-russell-mercedes-qatar-grand-prix-formula-1",
-     "snippet": "George Russell's misery continued as a block of polystyrene stuck under his Mercedes handed victory at the Qatar Grand Prix to world champion Kimi Antonelli."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-11-29T22:27:36Z",
-     "added": [
-      "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/",
-      "https://www.gpfans.com/en/f1-news/1093564/f1-qatar-grand-prix-2026-results-times-positions/",
-      "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
-      "https://www.the-race.com/formula-1/antonelli-dominates-qatar-gp-after-unusual-russell-damage/",
-      "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/",
-      "https://www.skysports.com/f1/news/12433/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race",
-      "https://www.racefans.net/2026/11/29/antonelli-wins-in-losail-after-debris-destroys-russells-victory-hopes/",
-      "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "https://www.motorsport.com/f1/news/f1-qatar-gp-report/10879106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
-      "https://www.fia.com/news/f1-antonelli-wins-qatar-damage-hampers-russell"
-     ],
-     "joined_existing": false,
-     "reason": "All of these stories report the official result of the same 2026 Qatar Grand Prix race won by Antonelli."
-    },
-    {
-     "time": "2026-11-30T05:59:32Z",
-     "added": [
-      "https://www.planetf1.com/news/f1-qatar-gp-live-2026-race-updates",
-      "https://www.crash.net/f1/race-report/1111534/1/kimi-antonelli-wins-qatar-gp-after-damage-robs-george-russell",
-      "https://www.planetf1.com/news/f1-results-qatar-grand-prix-2026-lusail",
-      "https://www.espn.com/f1/story/_/id/50604069/qatar-grand-prix-2026-live-updates-results-analysis-commentary",
-      "https://www.espn.com/f1/story/_/id/50603982/kimi-antonelli-george-russell-mercedes-qatar-grand-prix-formula-1"
-     ],
-     "joined_existing": true,
-     "reason": "All of these report the same Qatar Grand Prix race result and the same debris-damage story for Russell."
-    },
-    {
-     "time": "2026-12-01T09:14:19Z",
-     "added": [
-      "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole"
-     ],
-     "joined_existing": true,
-     "reason": "The live race coverage reports the same Qatar Grand Prix result."
-    }
-   ],
-   "title": "Antonelli wins Qatar GP after debris damage hits Russell's Mercedes",
-   "summary": "Kimi Antonelli won the Qatar Grand Prix, his 10th win of 2026, after debris damaged George Russell's Mercedes. Live coverage followed the race as Antonelli led Russell home.",
-   "disagreement": "",
-   "label": "Confirmed",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
-   "id": "c49ffb045",
-   "created": "2026-11-30T05:59:32Z",
-   "stories": [
-    {
-     "title": "Qatar showcased Mercedes culture -- and more bad luck for George Russell",
-     "source": "ESPN",
-     "date": "2026-11-29T23:03:49Z",
-     "link": "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix",
-     "snippet": "Qatar briefly showed what Mercedes could look like in 2027, with Russell's bad luck hopefully behind him."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Qatar showcased Mercedes culture and more bad luck for Russell",
-   "summary": "ESPN argues that Qatar gave a glimpse of what Mercedes could look like in 2027. The piece says Russell's bad luck may be behind him.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-11-30T05:59:32Z"
-  },
-  {
    "id": "c715f5449",
    "created": "2026-11-30T18:57:54Z",
    "stories": [
@@ -40946,6 +40869,21 @@
     }
    ],
    "reason": "The PlanetF1 roundup covers several different stories, so it is not a report of the specific Red Bull technical staff contract extensions."
+  },
+  {
+   "time": "2026-12-30T04:50:09Z",
+   "items": [
+    {
+     "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
+     "source": "Motorsport.com",
+     "link": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "card": "cadc808d7",
+     "title": "How F1 drivers spent Christmas, from football to rallying"
+    }
+   ],
+   "reason": "Both are features about drivers' Christmas breaks, but they are separate pieces covering different activities and are not reporting the same specific event, so they stay apart."
   }
  ],
  "processed": [
@@ -41309,7 +41247,6 @@
   "https://www.crash.net/f2/news/1112101/1/alpine-f1-junior-alex-dunne-wins-f2-title-first-corner-crash-nikola-tsolov",
   "https://www.crash.net/motogp/news/1111795/1/marc-marquez-snubbed-bbc-spoty-award-f1-champion-kimi-antonelli-earns",
   "https://www.espn.com/f1/story/_/id/50603981/lewis-hamilton-charles-leclerc-ferrari-qatar-grand-prix-formula-1",
-  "https://www.espn.com/f1/story/_/id/50603982/kimi-antonelli-george-russell-mercedes-qatar-grand-prix-formula-1",
   "https://www.espn.com/f1/story/_/id/50603997/lewis-hamilton-ferrari-2026-season-formula-1",
   "https://www.espn.com/f1/story/_/id/50604002/kimi-antonelli-max-verstappen-nordschleife-endurance-racing",
   "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
@@ -41341,7 +41278,6 @@
   "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
   "https://www.espn.com/f1/story/_/id/50849380/franco-colapinto-carlos-tevez-exhibition-dream",
   "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican",
-  "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix",
   "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
   "https://www.espn.com/racing/f1/story/_/id/50742705/early-f1-2027-predictions",
   "https://www.espn.com/racing/f1/story/_/id/50849535/formula-1-2026-regulations",
@@ -41919,6 +41855,7 @@
   "https://www.gpfans.com/en/f1-news/1094729/f1-team-principals-ranked-2026-drivers-surprises-verstappen-antonelli-norris-alonso/",
   "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/",
   "https://www.gpfans.com/en/f1-news/1094732/max-verstappen-f1-effect-daytona-24-hours-historic-interest/",
+  "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -42158,7 +42095,6 @@
   "https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mclarens-strategy-cost-oscar-piastri-abu-dhabi-victory-says-jolyon-palmer/10881355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mercedes-apologises-to-ferrari-after-toto-wolff-wrongly-blames-ferrari-for-russells-qatar-gp-damage/10879406/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/mercedes-boss-toto-wolff-reveals-his-heavy-lifting-routine-and-zero-supplement-diet/10874994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mercedes-to-run-split-spec-w17s-in-abu-dhabi-to-evaluate-sepang-upgrade/10880031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
