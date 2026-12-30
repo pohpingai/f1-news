@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-29T23:02:13Z",
+ "updated": "2026-12-30T13:38:35Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
-  {
-   "id": "rd3953810",
-   "claim": "Reportedly, F1's 2027 calendar could be reshaped before the season starts.",
-   "people": [],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-12-29T20:45:00Z",
-   "last_seen": "2026-12-29T20:45:00Z",
-   "sources": [
-    {
-     "title": "F1 could face major 2027 calendar change before season has even started",
-     "source": "GPFans",
-     "date": "2026-12-29T20:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/"
-    }
-   ],
-   "cards": [
-    "c44de7cde"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-29T23:02:13Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-29)",
-     "reason": "The card reports an Italian media claim about a major 2027 calendar change, which is not among the known rumours.",
-     "card": "F1 may face major 2027 calendar change before season starts"
-    }
-   ]
-  },
   {
    "id": "rf137ff74",
    "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
@@ -42,7 +12,7 @@
    "status": "Active",
    "trend": "rising",
    "first_seen": "2026-12-22T17:44:00Z",
-   "last_seen": "2026-12-29T19:45:00Z",
+   "last_seen": "2026-12-30T11:03:33Z",
    "sources": [
     {
      "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
@@ -97,6 +67,18 @@
      "source": "GPFans",
      "date": "2026-12-29T19:45:00Z",
      "link": "https://www.gpfans.com/en/f1-news/1094694/ferrari-f1-christian-horner-approach-pay-cut/"
+    },
+    {
+     "title": "Horner to Ferrari financial details revealed as Hamilton gets major boost - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-30T06:27:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/"
+    },
+    {
+     "title": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
+     "source": "ESPN",
+     "date": "2026-12-30T11:03:33Z",
+     "link": "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton"
     }
    ],
    "cards": [
@@ -139,6 +121,77 @@
      "detail": "2 new source(s): Sky Sports (2026-12-29); GPFans (2026-12-29)",
      "reason": "The card reports Ferrari holding talks with Christian Horner about the team principal role, which is the same claim as the known rumour that Ferrari opened talks with Horner about becoming team principal.",
      "card": "Ferrari hold talks with Christian Horner over team principal role"
+    },
+    {
+     "time": "2026-12-30T13:38:35Z",
+     "event": "new sources",
+     "detail": "2 new source(s): GPFans (2026-12-30); ESPN (2026-12-30)",
+     "reason": "The card describes Ferrari holding talks with Christian Horner about the team principal role, the same claim as the known rumour about Ferrari opening talks with Horner.",
+     "card": "Ferrari hold talks with Christian Horner over team principal role"
+    }
+   ]
+  },
+  {
+   "id": "rc03159e6",
+   "claim": "Renault reportedly considers buying back its stake in the Alpine F1 team, which could revive interest from Christian Horner.",
+   "people": [
+    "Renault",
+    "Alpine",
+    "Christian Horner"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-30T08:45:00Z",
+   "last_seen": "2026-12-30T08:45:00Z",
+   "sources": [
+    {
+     "title": "Renault's plan to buy back Alpine F1 stake sparks fresh Christian Horner intrigue",
+     "source": "GPFans",
+     "date": "2026-12-30T08:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094728/renault-buy-alpine-f1-stake-otro-capital-christian-horner-intrigue/"
+    }
+   ],
+   "cards": [
+    "c10a617da"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-30T13:38:35Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-30)",
+     "reason": "This is a different claim, about Renault buying back an Alpine stake, and does not match the known rumour about Horner's hopes of owning part of an F1 team being complicated by Ferrari.",
+     "card": "Renault considers buying back Alpine stake, reviving Horner intrigue"
+    }
+   ]
+  },
+  {
+   "id": "rd3953810",
+   "claim": "Reportedly, F1's 2027 calendar could be reshaped before the season starts.",
+   "people": [],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-29T20:45:00Z",
+   "last_seen": "2026-12-29T20:45:00Z",
+   "sources": [
+    {
+     "title": "F1 could face major 2027 calendar change before season has even started",
+     "source": "GPFans",
+     "date": "2026-12-29T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/"
+    }
+   ],
+   "cards": [
+    "c44de7cde"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-29T23:02:13Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-29)",
+     "reason": "The card reports an Italian media claim about a major 2027 calendar change, which is not among the known rumours.",
+     "card": "F1 may face major 2027 calendar change before season starts"
     }
    ]
   },
@@ -3512,7 +3565,6 @@
  "tracked_cards": {
   "c6c8fa886": "1|Reported",
   "ce68ed84d": "1|Reported",
-  "cbcedb710": "1|Confirmed",
   "c8653ad1d": "1|Reported",
   "c73d4939a": "1|Reported",
   "c34390d3c": "1|Reported",
@@ -3532,29 +3584,10 @@
   "ced46e9ef": "1|Reported",
   "cd64ab989": "1|Reported",
   "ce287815d": "1|Confirmed",
-  "c17777143": "1|Rumour",
   "cf3aa0b3f": "1|Reported",
-  "ca19a3d22": "4|Reported",
-  "c08060638": "1|Reported",
-  "ceaff9ab3": "1|Reported",
-  "c41cef091": "1|Reported",
-  "c2bdf8d44": "4|Reported",
-  "c2d7bcf35": "1|Confirmed",
-  "c987c3b8d": "1|Reported",
-  "c5d78c2b6": "1|Reported",
-  "c139e23ee": "1|Reported",
-  "cce94d475": "1|Reported",
-  "c1754c129": "1|Reported",
-  "cab3539b1": "1|Reported",
-  "ca9911814": "2|Reported",
-  "ca1ca260b": "2|Reported",
-  "ca83ceec1": "3|Reported",
-  "cfd2c821b": "1|Reported",
-  "c8356e0b2": "1|Reported",
-  "c70718133": "1|Reported",
-  "c3e904ac3": "1|Reported",
-  "c6ed80378": "1|Reported",
-  "c8b8dda51": "2|Reported",
+  "ca19a3d22": "1|Reported",
+  "ca83ceec1": "1|Reported",
+  "c8b8dda51": "1|Reported",
   "ca469b014": "1|Reported",
   "ce05ac4a8": "1|Reported",
   "cbe1fcf68": "13|Reported",
@@ -4324,7 +4357,7 @@
   "cc3233371": "1|Reported",
   "cb2f90143": "1|Reported",
   "c347e9ea6": "1|Reported",
-  "c7e4b3eca": "6|Rumour",
+  "c7e4b3eca": "8|Rumour",
   "c4346deca": "1|Rumour",
   "c53c1b88c": "1|Reported",
   "ca4579b2d": "2|Reported",
@@ -4387,13 +4420,27 @@
   "cd3e86773": "1|Reported",
   "c5e5ece3f": "1|Confirmed",
   "c495def1b": "1|Reported",
-  "cbd2b3156": "1|Reported",
+  "cbd2b3156": "3|Reported",
   "c21edb7ce": "1|Reported",
   "cd1079021": "2|Reported",
   "c20108fde": "1|Reported",
   "c737b1039": "1|Confirmed",
   "cf51093c6": "1|Reported",
   "c44de7cde": "1|Rumour",
-  "c537fb883": "1|Reported"
+  "c537fb883": "1|Reported",
+  "c10a617da": "1|Rumour",
+  "cc2e7c471": "1|Reported",
+  "c6332852c": "1|Reported",
+  "c773b9c52": "1|Reported",
+  "ca618a84c": "1|Reported",
+  "cfdaf520c": "2|Reported",
+  "c195d3187": "1|Reported",
+  "cdb08a8bf": "1|Reported",
+  "cbe60a738": "1|Reported",
+  "cd67ae404": "1|Reported",
+  "c8f125249": "1|Reported",
+  "cb9469ef0": "1|Reported",
+  "cd9a0966d": "1|Reported",
+  "c690509f1": "1|Reported"
  }
 }
