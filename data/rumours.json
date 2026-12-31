@@ -1,74 +1,7 @@
 {
- "updated": "2026-12-31T02:08:10Z",
+ "updated": "2026-12-31T11:55:08Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
-  {
-   "id": "r76d2ad75",
-   "claim": "Mercedes could reportedly face a large FIA bill for 2027 because Red Bull is expected to pay less in entry fees.",
-   "people": [
-    "Mercedes",
-    "Red Bull"
-   ],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-12-30T20:45:00Z",
-   "last_seen": "2026-12-30T20:45:00Z",
-   "sources": [
-    {
-     "title": "Mercedes set for huge FIA bill as Red Bull pay millions less for 2027",
-     "source": "GPFans",
-     "date": "2026-12-30T20:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/"
-    }
-   ],
-   "cards": [
-    "cebc02907"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-31T02:08:10Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-30)",
-     "reason": "No known rumour covers FIA entry fee costs for 2027, so this is a new claim.",
-     "card": "Mercedes expected to face large FIA bill as Red Bull pays less for 2027"
-    }
-   ]
-  },
-  {
-   "id": "r2f80063f",
-   "claim": "Hamilton reportedly got a power advantage from Ferrari over team-mate Leclerc in the closing rounds of 2026, so his win over Leclerc may not have been a fair comparison.",
-   "people": [
-    "Hamilton",
-    "Leclerc",
-    "Ferrari"
-   ],
-   "status": "Active",
-   "trend": "steady",
-   "first_seen": "2026-12-30T16:45:00Z",
-   "last_seen": "2026-12-30T16:45:00Z",
-   "sources": [
-    {
-     "title": "Hamilton vs Leclerc comparison thrown into doubt by shock Ferrari power revelation",
-     "source": "GPFans",
-     "date": "2026-12-30T16:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094757/hamilton-vs-leclerc-comparison-doubt-ferrari-power-unit-revelation/"
-    }
-   ],
-   "cards": [
-    "cb50c928f"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-30T20:32:18Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-30)",
-     "reason": "This is a specific claim about an unequal Ferrari power setup, which is not the same as any known rumour about Hamilton's influence at Ferrari (R52) or Ferrari choosing a lead driver (R62).",
-     "card": "Doubt cast on Hamilton-Leclerc comparison over Ferrari power claim"
-    }
-   ]
-  },
   {
    "id": "rf137ff74",
    "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
@@ -79,7 +12,7 @@
    "status": "Active",
    "trend": "rising",
    "first_seen": "2026-12-22T17:44:00Z",
-   "last_seen": "2026-12-30T11:03:33Z",
+   "last_seen": "2026-12-31T09:57:00Z",
    "sources": [
     {
      "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
@@ -146,6 +79,12 @@
      "source": "ESPN",
      "date": "2026-12-30T11:03:33Z",
      "link": "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton"
+    },
+    {
+     "title": "Elkann to have final say on Christian Horner signing as Ferrari wrestle with huge decision",
+     "source": "GPFans",
+     "date": "2026-12-31T09:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/"
     }
    ],
    "cards": [
@@ -195,6 +134,120 @@
      "detail": "2 new source(s): GPFans (2026-12-30); ESPN (2026-12-30)",
      "reason": "The card describes Ferrari holding talks with Christian Horner about the team principal role, the same claim as the known rumour about Ferrari opening talks with Horner.",
      "card": "Ferrari hold talks with Christian Horner over team principal role"
+    },
+    {
+     "time": "2026-12-31T11:55:08Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-31)",
+     "reason": "The card reports that Ferrari has approached Christian Horner about its vacant team principal role, which is the same claim as the known rumour that Ferrari opened talks with Horner.",
+     "card": "Ferrari in talks with Christian Horner over team principal role"
+    }
+   ]
+  },
+  {
+   "id": "r33c2664e",
+   "claim": "Christian Horner could reportedly be a factor behind Red Bull's double contract extensions for two key stars.",
+   "people": [
+    "Christian Horner",
+    "Erik van Haren",
+    "Red Bull"
+   ],
+   "status": "Active",
+   "trend": "rising",
+   "first_seen": "2026-12-30T07:14:00Z",
+   "last_seen": "2026-12-31T06:30:00Z",
+   "sources": [
+    {
+     "title": "F1 journalist drops Christian Horner hint as Red Bull seal double deal",
+     "source": "GPFans",
+     "date": "2026-12-30T07:14:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094726/f1-red-bull-double-signing-christian-horner-erik-van-haren-analysis/"
+    },
+    {
+     "title": "F1 journalist drops Horner hint as Hamilton given brutal verdict - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-31T06:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094769/f1-news-today-van-haren-christian-horner-hint-lewis-hamilton-verdict-peter-windsor/"
+    }
+   ],
+   "cards": [
+    "c0436356f"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-31T11:55:08Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-30); GPFans (2026-12-31)",
+     "reason": "No known rumour covers Horner being linked to Red Bull's contract extensions, so this is a new speculative claim.",
+     "card": "Journalist suggests Horner may be factor in Red Bull double extension"
+    }
+   ]
+  },
+  {
+   "id": "r76d2ad75",
+   "claim": "Mercedes could reportedly face a large FIA bill for 2027 because Red Bull is expected to pay less in entry fees.",
+   "people": [
+    "Mercedes",
+    "Red Bull"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-30T20:45:00Z",
+   "last_seen": "2026-12-30T20:45:00Z",
+   "sources": [
+    {
+     "title": "Mercedes set for huge FIA bill as Red Bull pay millions less for 2027",
+     "source": "GPFans",
+     "date": "2026-12-30T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/"
+    }
+   ],
+   "cards": [
+    "cebc02907"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-31T02:08:10Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-30)",
+     "reason": "No known rumour covers FIA entry fee costs for 2027, so this is a new claim.",
+     "card": "Mercedes expected to face large FIA bill as Red Bull pays less for 2027"
+    }
+   ]
+  },
+  {
+   "id": "r2f80063f",
+   "claim": "Hamilton reportedly got a power advantage from Ferrari over team-mate Leclerc in the closing rounds of 2026, so his win over Leclerc may not have been a fair comparison.",
+   "people": [
+    "Hamilton",
+    "Leclerc",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-30T16:45:00Z",
+   "last_seen": "2026-12-30T16:45:00Z",
+   "sources": [
+    {
+     "title": "Hamilton vs Leclerc comparison thrown into doubt by shock Ferrari power revelation",
+     "source": "GPFans",
+     "date": "2026-12-30T16:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094757/hamilton-vs-leclerc-comparison-doubt-ferrari-power-unit-revelation/"
+    }
+   ],
+   "cards": [
+    "cb50c928f"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-30T20:32:18Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-30)",
+     "reason": "This is a specific claim about an unequal Ferrari power setup, which is not the same as any known rumour about Hamilton's influence at Ferrari (R52) or Ferrari choosing a lead driver (R62).",
+     "card": "Doubt cast on Hamilton-Leclerc comparison over Ferrari power claim"
     }
    ]
   },
@@ -1153,73 +1206,6 @@
    ]
   },
   {
-   "id": "raa8ad3f0",
-   "claim": "Christian Horner's hopes of owning part of an F1 team could reportedly be complicated by a demand from Ferrari.",
-   "people": [
-    "Christian Horner",
-    "Ferrari"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-17T10:24:00Z",
-   "last_seen": "2026-12-17T10:24:00Z",
-   "sources": [
-    {
-     "title": "Christian Horner return shock as Ferrari boss issues demand - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-12-17T10:24:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/"
-    }
-   ],
-   "cards": [
-    "cffce324e"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-23T00:09:55Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-17)",
-     "reason": "No known rumour covers Horner taking a stake in a team or a Ferrari demand; the known Horner rumours concern a Ferrari role, a second season out of F1, and the Cadillac deal.",
-     "card": "Horner's Ferrari hopes face a twist as Ferrari issue demand"
-    }
-   ]
-  },
-  {
-   "id": "r75f17e99",
-   "claim": "Martin Brundle reportedly understands that an important contract clause could affect Lewis Hamilton's future at Ferrari.",
-   "people": [
-    "Lewis Hamilton",
-    "Ferrari",
-    "Martin Brundle"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-17T06:00:31Z",
-   "last_seen": "2026-12-17T06:00:31Z",
-   "sources": [
-    {
-     "title": "Lewis Hamilton’s Ferrari future under spotlight as Martin Brundle makes contract clause claim",
-     "source": "PlanetF1",
-     "date": "2026-12-17T06:00:31Z",
-     "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-clause-2028-martin-brundle"
-    }
-   ],
-   "cards": [
-    "cd238a885"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-23T00:09:55Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-12-17)",
-     "reason": "This contract-clause claim is not among the known rumours, which cover Hamilton's future only in general terms (his future being unclear, or a move back to McLaren).",
-     "card": "Brundle says contract clause may affect Hamilton's Ferrari future"
-    }
-   ]
-  },
-  {
    "id": "r7d0951df",
    "claim": "Another key Ferrari figure reportedly is set to leave Maranello, following Fred Vasseur's departure and reportedly after disagreements involving Lewis Hamilton.",
    "people": [
@@ -2045,6 +2031,85 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "raa8ad3f0",
+   "claim": "Christian Horner's hopes of owning part of an F1 team could reportedly be complicated by a demand from Ferrari.",
+   "people": [
+    "Christian Horner",
+    "Ferrari"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-17T10:24:00Z",
+   "last_seen": "2026-12-17T10:24:00Z",
+   "sources": [
+    {
+     "title": "Christian Horner return shock as Ferrari boss issues demand - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-17T10:24:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/"
+    }
+   ],
+   "cards": [
+    "cffce324e"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-23T00:09:55Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-17)",
+     "reason": "No known rumour covers Horner taking a stake in a team or a Ferrari demand; the known Horner rumours concern a Ferrari role, a second season out of F1, and the Cadillac deal.",
+     "card": "Horner's Ferrari hopes face a twist as Ferrari issue demand"
+    },
+    {
+     "time": "2026-12-31T11:55:08Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "id": "r75f17e99",
+   "claim": "Martin Brundle reportedly understands that an important contract clause could affect Lewis Hamilton's future at Ferrari.",
+   "people": [
+    "Lewis Hamilton",
+    "Ferrari",
+    "Martin Brundle"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-17T06:00:31Z",
+   "last_seen": "2026-12-17T06:00:31Z",
+   "sources": [
+    {
+     "title": "Lewis Hamilton’s Ferrari future under spotlight as Martin Brundle makes contract clause claim",
+     "source": "PlanetF1",
+     "date": "2026-12-17T06:00:31Z",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-clause-2028-martin-brundle"
+    }
+   ],
+   "cards": [
+    "cd238a885"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-23T00:09:55Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-17)",
+     "reason": "This contract-clause claim is not among the known rumours, which cover Hamilton's future only in general terms (his future being unclear, or a move back to McLaren).",
+     "card": "Brundle says contract clause may affect Hamilton's Ferrari future"
+    },
+    {
+     "time": "2026-12-31T11:55:08Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -3642,22 +3707,11 @@
   }
  ],
  "tracked_cards": {
-  "c34390d3c": "1|Reported",
-  "cbbd914fa": "1|Reported",
-  "c1267811b": "1|Reported",
-  "ced46e9ef": "1|Reported",
-  "cd64ab989": "1|Reported",
   "ce287815d": "1|Confirmed",
-  "cbe1fcf68": "11|Reported",
-  "cb159f042": "1|Reported",
-  "ce4e00d45": "2|Reported",
-  "ca169edf2": "1|Reported",
-  "ca1ece787": "1|Reported",
-  "cc1d19bb5": "2|Reported",
-  "c7804d86f": "1|Reported",
-  "c21c9cc99": "3|Confirmed",
-  "cf928dd86": "3|Reported",
-  "c7f4785d4": "1|Reported",
+  "cbe1fcf68": "10|Reported",
+  "ce4e00d45": "1|Reported",
+  "c21c9cc99": "2|Confirmed",
+  "cf928dd86": "2|Reported",
   "cae1674b2": "1|Reported",
   "c691af43f": "1|Reported",
   "cc7e1e5b9": "1|Reported",
@@ -4413,7 +4467,7 @@
   "cc3233371": "1|Reported",
   "cb2f90143": "1|Reported",
   "c347e9ea6": "1|Reported",
-  "c7e4b3eca": "8|Rumour",
+  "c7e4b3eca": "9|Rumour",
   "c4346deca": "1|Rumour",
   "c53c1b88c": "1|Reported",
   "ca4579b2d": "2|Reported",
@@ -4508,6 +4562,10 @@
   "ced364259": "1|Reported",
   "c8c721dbb": "1|Reported",
   "cb2e95a29": "1|Reported",
-  "cb266981b": "1|Confirmed"
+  "cb266981b": "7|Confirmed",
+  "c0436356f": "2|Rumour",
+  "c12c0891b": "1|Reported",
+  "c13353b6f": "1|Reported",
+  "c0013a324": "1|Reported"
  }
 }

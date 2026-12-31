@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T02:08:00Z",
+ "updated": "2026-12-31T11:54:49Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
   "date": "2026-12-31",
-  "text": "Ferrari dominates the day's F1 news, with Eddie Irvine criticising the Hamilton-Leclerc rows and chairman John Elkann facing pressure over a looming Horner decision.",
-  "written": "2026-12-31T02:08:00Z"
+  "text": "Ferrari are in talks with Christian Horner as they seek a replacement for Frederic Vasseur, with chairman John Elkann reportedly having the final say.",
+  "written": "2026-12-31T11:54:49Z"
  },
  "cards": [
   {
@@ -17,14 +17,397 @@
      "date": "2026-12-30T22:30:00Z",
      "link": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
      "snippet": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list."
+    },
+    {
+     "title": "F1 champion Lando Norris handed major honour by King Charles",
+     "source": "GPFans",
+     "date": "2026-12-31T07:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/",
+     "snippet": "F1 champion Lando Norris will end 2026 on a massive high after being recognised in King Charles' New Year Honours List."
+    },
+    {
+     "title": "Lando Norris recognised in King’s New Year Honours list",
+     "source": "Crash.net",
+     "date": "2026-12-31T09:25:46Z",
+     "link": "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+     "snippet": "Lando Norris has been recognised by the crown in the King's New Year Honours."
+    },
+    {
+     "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
+     "source": "Motorsport.com",
+     "date": "2026-12-31T09:53:53Z",
+     "link": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware. Appointed a Member of the Order of the British Empire (MBE) in King Charles III’s…"
+    },
+    {
+     "title": "Lando Norris explains why MBE is ‘bigger’ achievement than F1 title in first reaction",
+     "source": "PlanetF1",
+     "date": "2026-12-31T11:31:05Z",
+     "link": "https://www.planetf1.com/news/lando-norris-first-reaction-mbe",
+     "snippet": "Lando Norris MBE..."
+    },
+    {
+     "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs",
+     "source": "Motorsport.com",
+     "date": "2026-12-31T11:50:40Z",
+     "link": "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "2025 Formula 1 champion Lando Norris has appeared on the New Year Honours list as a Member of the Order of the British Empire “for services to Motorsport and to Charity”. While he is the only…"
+    },
+    {
+     "title": "Norris appointed MBE in New Year Honours list",
+     "source": "Formula1.com",
+     "date": "2026-12-31T11:54:46Z",
+     "link": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
+     "snippet": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-31T11:54:49Z",
+     "added": [
+      "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/",
+      "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+      "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.planetf1.com/news/lando-norris-first-reaction-mbe",
+      "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe"
+     ],
+     "joined_existing": true,
+     "reason": "All these stories report Lando Norris's appointment as an MBE in the King's New Year Honours list, including the official list coverage and his reaction to it."
+    }
+   ],
+   "title": "Norris and Bairstow named on King's New Year Honours list",
+   "summary": "Lando Norris and Jonny Bairstow are among sports stars recognised on the King's New Year Honours list. Norris was appointed an MBE for services to motorsport and charity, and he has said the honour is a bigger achievement than his F1 title.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "c84d5133b",
+   "created": "2026-12-31T11:54:49Z",
+   "stories": [
+    {
+     "title": "Why the winter break is the perfect time for F1 bettors",
+     "source": "Formula1.com",
+     "date": "2026-12-31T11:54:46Z",
+     "link": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
+     "snippet": "We take a look at the pros and cons of F1 betting before testing takes place in February."
     }
    ],
    "merge_reasons": [],
-   "title": "Norris and Bairstow named on King's New Year's Honours list",
-   "summary": "Lando Norris and Jonny Bairstow are among several sports stars recognised on the King's New Year's Honours list. Sky Sports reported the honours.",
+   "title": "Why the winter break is a good time for F1 bettors",
+   "summary": "Formula 1's winter break gives bettors time before testing starts in February. The article looks at the pros and cons of F1 betting.",
    "disagreement": "",
-   "label": "Confirmed",
-   "updated": "2026-12-31T02:08:00Z"
+   "label": "Opinion",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "c0013a324",
+   "created": "2026-12-31T11:54:49Z",
+   "stories": [
+    {
+     "title": "How Nico Rosberg dispelled father’s Fred Vasseur ‘cheating’ theory",
+     "source": "PlanetF1",
+     "date": "2026-12-31T10:29:52Z",
+     "link": "https://www.planetf1.com/news/nico-rosberg-fred-vasseur-cheating-keke-rosberg",
+     "snippet": "Nico Rosberg: \"My dad was like, 'They're just cheating. They can't be that good.'\""
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Nico Rosberg recalls his father's view on Fred Vasseur",
+   "summary": "Nico Rosberg says his father thought Ferrari's rivals were cheating because they could not be that good. Rosberg explains how he came to dispel that theory.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "c7e4b3eca",
+   "created": "2026-12-27T12:37:32Z",
+   "stories": [
+    {
+     "title": "Christian Horner to Ferrari: The FIA power play behind huge F1 move",
+     "source": "GPFans",
+     "date": "2026-12-27T07:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/",
+     "snippet": "Former Red Bull boss Christian Horner is being heavily linked with becoming Ferrari's next F1 boss, and one key factor appears to be his ability to play the political game."
+    },
+    {
+     "title": "Horner in the running to be Ferrari team boss",
+     "source": "BBC Sport",
+     "date": "2026-12-28T16:25:32Z",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+     "snippet": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role."
+    },
+    {
+     "title": "Ferrari ‘approached Horner over team principal role’ – report | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-12-29T09:55:55Z",
+     "link": "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
+     "snippet": "Ferrari is reportedly considering former Red Bull team principal Christian Horner as a replacement for Frederic Vasseur."
+    },
+    {
+     "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
+     "source": "Motorsport.com",
+     "date": "2026-12-29T11:16:50Z",
+     "link": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief executive Benedetto Vigna, according…"
+    },
+    {
+     "title": "Ferrari hold talks with Horner and other candidates",
+     "source": "Sky Sports",
+     "date": "2026-12-29T17:42:00Z",
+     "link": "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
+     "snippet": "Ferrari have held talks with Christian Horner as they evaluate who will replace Fred Vasseur as team principal, Sky Sports News understands."
+    },
+    {
+     "title": "Ferrari's Christian Horner approach confirmed as BBC reveal stunning financial details",
+     "source": "GPFans",
+     "date": "2026-12-29T19:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094694/ferrari-f1-christian-horner-approach-pay-cut/",
+     "snippet": "Ferrari's pursuit of Christian Horner to become their new team principal is very very real, and we now have the first sight of the intriguing financial details."
+    },
+    {
+     "title": "Horner to Ferrari financial details revealed as Hamilton gets major boost - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-30T06:27:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/",
+     "snippet": "The financial terms of Christian Horner joining Ferrari have been revealed in a blockbusting new report."
+    },
+    {
+     "title": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
+     "source": "ESPN",
+     "date": "2026-12-30T11:03:33Z",
+     "link": "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton",
+     "snippet": "How realistic is Christian Horner's return to F1 with Ferrari? ESPN explores the obstacles to a deal and what his arrival could mean for Lewis Hamilton."
+    },
+    {
+     "title": "Elkann to have final say on Christian Horner signing as Ferrari wrestle with huge decision",
+     "source": "GPFans",
+     "date": "2026-12-31T09:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/",
+     "snippet": "Christian Horner remains very much in the running to become Ferrari's new team principal, and a fresh detail could be very good news for the former Red Bull boss."
+    }
+   ],
+   "merge_reasons": [
+    {
+     "time": "2026-12-29T00:25:38Z",
+     "added": [
+      "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
+     ],
+     "joined_existing": true,
+     "reason": "Both the BBC Sport report and the GPFans piece cover Ferrari's interest in Christian Horner as its next team boss."
+    },
+    {
+     "time": "2026-12-29T17:41:26Z",
+     "added": [
+      "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
+      "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+     ],
+     "joined_existing": true,
+     "reason": "The RaceFans and Motorsport.com stories both report that Ferrari approached Horner about the vacant team principal role, the same report already covered by the existing card."
+    },
+    {
+     "time": "2026-12-29T23:01:55Z",
+     "added": [
+      "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
+      "https://www.gpfans.com/en/f1-news/1094694/ferrari-f1-christian-horner-approach-pay-cut/"
+     ],
+     "joined_existing": true,
+     "reason": "Both the Sky Sports report and the GPFans piece on the BBC financial details cover Ferrari's approach to Christian Horner about the team principal role."
+    },
+    {
+     "time": "2026-12-30T13:37:56Z",
+     "added": [
+      "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/",
+      "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton"
+     ],
+     "joined_existing": true,
+     "reason": "All the stories report on Ferrari's approach to Christian Horner about its vacant team principal role."
+    }
+   ],
+   "title": "Ferrari in talks with Christian Horner over team principal role",
+   "summary": "Ferrari have held talks with Christian Horner as they look for a replacement for Frederic Vasseur as team principal. A new report says chairman John Elkann will have the final say on any Horner signing.",
+   "disagreement": "",
+   "label": "Rumour",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "cdc017c3b",
+   "created": "2026-12-31T11:54:49Z",
+   "stories": [
+    {
+     "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
+     "source": "Motorsport.com",
+     "date": "2026-12-31T09:13:06Z",
+     "link": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and nine further podiums was a…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "McLaren's 2026 title defence falls flat despite three wins",
+   "summary": "McLaren ended 2026 with three grand prix wins, one sprint win and nine further podiums. Motorsport.com describes the season as a defence of its title that fell flat.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "c13353b6f",
+   "created": "2026-12-31T11:54:49Z",
+   "stories": [
+    {
+     "title": "Lewis Hamilton reveals lifestyle fix made him “two and a half years younger”",
+     "source": "Crash.net",
+     "date": "2026-12-31T09:00:00Z",
+     "link": "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
+     "snippet": "Lewis Hamilton shares his secret to dealing with increasingly-long F1 seasons as he gets older."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Hamilton says a lifestyle change makes him feel younger",
+   "summary": "Lewis Hamilton shares how he copes with increasingly long F1 seasons as he gets older. He says a lifestyle fix has made him feel \"two and a half years younger\".",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "cb8dc26b2",
+   "created": "2026-12-31T11:54:49Z",
+   "stories": [
+    {
+     "title": "Kimi Antonelli F1 2026 surge draws Lewis Hamilton and Max Verstappen comparison",
+     "source": "PlanetF1",
+     "date": "2026-12-31T08:36:28Z",
+     "link": "https://www.planetf1.com/news/kimi-antonelli-f1-2026-improvement-lewis-hamilton-max-verstappen-karun-chandhok",
+     "snippet": "Kimi Antonelli's rise drew a Lewis Hamilton and Max Verstappen comparison."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Kimi Antonelli's 2026 surge compared with Hamilton and Verstappen",
+   "summary": "Kimi Antonelli's rise in the 2026 season has drawn comparisons with Lewis Hamilton and Max Verstappen. The comparison is the focus of this analysis.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "c4565d8e4",
+   "created": "2026-12-31T11:54:49Z",
+   "stories": [
+    {
+     "title": "Eight things that went wrong with F1's 2026 rules",
+     "source": "The Race",
+     "date": "2026-12-31T07:37:22Z",
+     "link": "https://www.the-race.com/formula-1/eight-things-that-went-wrong-with-f1s-2026-rules/",
+     "snippet": "Formula 1's current era of technical regulations has had a divisive first season - to put it mildly..."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Eight things that went wrong with F1's 2026 rules",
+   "summary": "F1's current technical regulations had a divisive first season. The Race looks at eight things that went wrong with them.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "c12c0891b",
+   "created": "2026-12-31T11:54:49Z",
+   "stories": [
+    {
+     "title": "Carlos Sainz issues Williams challenge after F1 2026 concept ‘all went wrong’",
+     "source": "PlanetF1",
+     "date": "2026-12-31T07:31:00Z",
+     "link": "https://www.planetf1.com/news/carlos-sainz-williams-challenge-f1-2026-issues",
+     "snippet": "Carlos Sainz hoped for a big step forward at Williams in 2026, only to score his lowest season-long points tally in Formula 1."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Carlos Sainz issues Williams challenge after tough 2026 season",
+   "summary": "Carlos Sainz hoped for a big step forward at Williams in 2026. He instead scored his lowest season-long points tally in Formula 1.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "c27339f21",
+   "created": "2026-12-31T11:54:49Z",
+   "stories": [
+    {
+     "title": "RaceFans’ end-of-year Formula 1 Awards 2026 | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-12-31T07:15:11Z",
+     "link": "https://www.racefans.net/2026/12/31/racefans-end-of-year-formula-1-awards-2026/",
+     "snippet": "As we bid farewell to 2026, RaceFans names its award winners for Best Actor, Luckiest Marshal, Best Excuse for a Slow Lap and more."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "RaceFans announces its end-of-year 2026 F1 Awards winners",
+   "summary": "RaceFans has named its end-of-year Formula 1 Awards 2026 winners. The categories include Best Actor, Luckiest Marshal and Best Excuse for a Slow Lap.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "cd9af9f63",
+   "created": "2026-12-31T11:54:49Z",
+   "stories": [
+    {
+     "title": "What unmissable sporting moments are coming up in 2027?",
+     "source": "Sky Sports",
+     "date": "2026-12-31T07:00:00Z",
+     "link": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+     "snippet": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion?…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Sporting moments to watch in 2027, including F1 title race",
+   "summary": "Sky Sports previews major sporting events due in 2027, including the Ryder Cup and Premier League title race. It also asks who will be crowned Formula 1 World Champion.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "c0436356f",
+   "created": "2026-12-30T13:37:56Z",
+   "stories": [
+    {
+     "title": "F1 journalist drops Christian Horner hint as Red Bull seal double deal",
+     "source": "GPFans",
+     "date": "2026-12-30T07:14:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094726/f1-red-bull-double-signing-christian-horner-erik-van-haren-analysis/",
+     "snippet": "Red Bull tied two key stars down to major contract extensions this week, and leading Dutch F1 insider Erik van Haren believes the Christian Horner factor could well be at play."
+    },
+    {
+     "title": "F1 journalist drops Horner hint as Hamilton given brutal verdict - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-31T06:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094769/f1-news-today-van-haren-christian-horner-hint-lewis-hamilton-verdict-peter-windsor/",
+     "snippet": "Red Bull tied two key stars down to major contract extensions this week, and leading Dutch F1 insider Erik van Haren believes the Christian Horner factor could well be at play."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Journalist suggests Horner may be factor in Red Bull double extension",
+   "summary": "Red Bull tied two key drivers to contract extensions this week. Dutch F1 insider Erik van Haren believes Christian Horner could be a factor in the deal.",
+   "disagreement": "",
+   "label": "Rumour",
+   "updated": "2026-12-31T11:54:49Z"
+  },
+  {
+   "id": "c877bf460",
+   "created": "2026-12-31T11:54:49Z",
+   "stories": [
+    {
+     "title": "Lewis Hamilton retirement called off by Martin Brundle in ‘shocked’ Ferrari theory",
+     "source": "PlanetF1",
+     "date": "2026-12-31T06:05:23Z",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-future-martin-brundle",
+     "snippet": "Lewis Hamilton may have been \"pretty shocked\" by Fred Vasseur's exit, but Martin Brundle rejected a resulting Ferrari theory."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Brundle rejects Ferrari theory on Hamilton's retirement",
+   "summary": "Martin Brundle has dismissed a theory linked to Lewis Hamilton's possible retirement. The theory follows Fred Vasseur's exit from Ferrari, which Hamilton may have found shocking.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-31T11:54:49Z"
   },
   {
    "id": "cb2e95a29",
@@ -551,110 +934,6 @@
    "updated": "2026-12-30T13:37:56Z"
   },
   {
-   "id": "c7e4b3eca",
-   "created": "2026-12-27T12:37:32Z",
-   "stories": [
-    {
-     "title": "Christian Horner to Ferrari: The FIA power play behind huge F1 move",
-     "source": "GPFans",
-     "date": "2026-12-27T07:57:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/",
-     "snippet": "Former Red Bull boss Christian Horner is being heavily linked with becoming Ferrari's next F1 boss, and one key factor appears to be his ability to play the political game."
-    },
-    {
-     "title": "Horner in the running to be Ferrari team boss",
-     "source": "BBC Sport",
-     "date": "2026-12-28T16:25:32Z",
-     "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
-     "snippet": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role."
-    },
-    {
-     "title": "Ferrari ‘approached Horner over team principal role’ – report | Formula 1",
-     "source": "RaceFans",
-     "date": "2026-12-29T09:55:55Z",
-     "link": "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
-     "snippet": "Ferrari is reportedly considering former Red Bull team principal Christian Horner as a replacement for Frederic Vasseur."
-    },
-    {
-     "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
-     "source": "Motorsport.com",
-     "date": "2026-12-29T11:16:50Z",
-     "link": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief executive Benedetto Vigna, according…"
-    },
-    {
-     "title": "Ferrari hold talks with Horner and other candidates",
-     "source": "Sky Sports",
-     "date": "2026-12-29T17:42:00Z",
-     "link": "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
-     "snippet": "Ferrari have held talks with Christian Horner as they evaluate who will replace Fred Vasseur as team principal, Sky Sports News understands."
-    },
-    {
-     "title": "Ferrari's Christian Horner approach confirmed as BBC reveal stunning financial details",
-     "source": "GPFans",
-     "date": "2026-12-29T19:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094694/ferrari-f1-christian-horner-approach-pay-cut/",
-     "snippet": "Ferrari's pursuit of Christian Horner to become their new team principal is very very real, and we now have the first sight of the intriguing financial details."
-    },
-    {
-     "title": "Horner to Ferrari financial details revealed as Hamilton gets major boost - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-12-30T06:27:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/",
-     "snippet": "The financial terms of Christian Horner joining Ferrari have been revealed in a blockbusting new report."
-    },
-    {
-     "title": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
-     "source": "ESPN",
-     "date": "2026-12-30T11:03:33Z",
-     "link": "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton",
-     "snippet": "How realistic is Christian Horner's return to F1 with Ferrari? ESPN explores the obstacles to a deal and what his arrival could mean for Lewis Hamilton."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-12-29T00:25:38Z",
-     "added": [
-      "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
-     ],
-     "joined_existing": true,
-     "reason": "Both the BBC Sport report and the GPFans piece cover Ferrari's interest in Christian Horner as its next team boss."
-    },
-    {
-     "time": "2026-12-29T17:41:26Z",
-     "added": [
-      "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
-      "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-     ],
-     "joined_existing": true,
-     "reason": "The RaceFans and Motorsport.com stories both report that Ferrari approached Horner about the vacant team principal role, the same report already covered by the existing card."
-    },
-    {
-     "time": "2026-12-29T23:01:55Z",
-     "added": [
-      "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
-      "https://www.gpfans.com/en/f1-news/1094694/ferrari-f1-christian-horner-approach-pay-cut/"
-     ],
-     "joined_existing": true,
-     "reason": "Both the Sky Sports report and the GPFans piece on the BBC financial details cover Ferrari's approach to Christian Horner about the team principal role."
-    },
-    {
-     "time": "2026-12-30T13:37:56Z",
-     "added": [
-      "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/",
-      "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton"
-     ],
-     "joined_existing": true,
-     "reason": "All the stories report on Ferrari's approach to Christian Horner about its vacant team principal role."
-    }
-   ],
-   "title": "Ferrari hold talks with Christian Horner over team principal role",
-   "summary": "Ferrari have reportedly approached Christian Horner about replacing Frederic Vasseur as team principal, with a report now detailing the financial terms of a possible move. An ESPN explainer looks at the obstacles to a deal and what it could mean for Lewis Hamilton.",
-   "disagreement": "",
-   "label": "Rumour",
-   "updated": "2026-12-30T13:37:56Z"
-  },
-  {
    "id": "c392aa283",
    "created": "2026-12-30T13:37:56Z",
    "stories": [
@@ -938,25 +1217,6 @@
    "merge_reasons": [],
    "title": "Red Bull catches George Russell's eye as Mercedes faces 2027 warning",
    "summary": "PlanetF1 reports that Red Bull has caught George Russell's attention. The article frames Mercedes as facing a warning for 2027 after a difficult season.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-12-30T13:37:56Z"
-  },
-  {
-   "id": "c0436356f",
-   "created": "2026-12-30T13:37:56Z",
-   "stories": [
-    {
-     "title": "F1 journalist drops Christian Horner hint as Red Bull seal double deal",
-     "source": "GPFans",
-     "date": "2026-12-30T07:14:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094726/f1-red-bull-double-signing-christian-horner-erik-van-haren-analysis/",
-     "snippet": "Red Bull tied two key stars down to major contract extensions this week, and leading Dutch F1 insider Erik van Haren believes the Christian Horner factor could well be at play."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Journalist links Horner to Red Bull's double contract extension",
-   "summary": "Red Bull have tied two key figures to contract extensions this week. Dutch F1 journalist Erik van Haren believes the Christian Horner factor could be at play.",
    "disagreement": "",
    "label": "Opinion",
    "updated": "2026-12-30T13:37:56Z"
@@ -28181,13 +28441,6 @@
    "created": "2026-12-03T09:47:21Z",
    "stories": [
     {
-     "title": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
-     "source": "Motorsport.com",
-     "date": "2026-12-01T11:00:03Z",
-     "link": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Fresh off watching Mercedes dominate the 2026 Qatar Grand Prix with a 1–2 finish, Toto Wolff turned his fire toward an off-track saga threatening to reopen Formula 1’s bitterest expansion debate…"
-    },
-    {
      "title": "Toto Wolff takes aim at potential Cadillac F1 sale with blunt warning",
      "source": "PlanetF1",
      "date": "2026-12-01T12:43:51Z",
@@ -32972,13 +33225,6 @@
    "created": "2026-12-03T09:47:21Z",
    "stories": [
     {
-     "title": "Kimi Antonelli sends message to Toto Wolff after Qatar GP radio intervention",
-     "source": "Crash.net",
-     "date": "2026-12-01T11:20:00Z",
-     "link": "https://www.crash.net/f1/news/1111672/1/kimi-antonelli-sends-message-toto-wolff-after-qatar-gp-radio-intervention",
-     "snippet": "Kimi Antonelli has played down Toto Wolff's concerns over his battle with George Russell at the Qatar Grand Prix."
-    },
-    {
      "title": "The reason why Toto Wolff stopped Kimi Antonelli's fight with George Russell at Qatar GP",
      "source": "Motorsport.com",
      "date": "2026-12-01T15:13:14Z",
@@ -33107,13 +33353,6 @@
    "created": "2026-12-03T09:47:21Z",
    "stories": [
     {
-     "title": "FIA reviews procedures after Qatar GP started with a marshal on the grid | Formula 1",
-     "source": "RaceFans",
-     "date": "2026-12-01T11:02:57Z",
-     "link": "https://www.racefans.net/2026/12/01/fia-reviews-procedures-after-qatar-gp-started-with-a-marshal-on-the-grid/",
-     "snippet": "A marshal was standing in a dangerous position in front of cars at the start of the Qatar Grand Prix on Sunday."
-    },
-    {
      "title": "FIA reinforces procedures after Qatar grid running marshal scare",
      "source": "The Race",
      "date": "2026-12-01T14:06:52Z",
@@ -33188,13 +33427,6 @@
    "id": "ce4e00d45",
    "created": "2026-12-03T09:47:21Z",
    "stories": [
-    {
-     "title": "Colton Herta receives public apology from Will Buxton after brutal criticism",
-     "source": "Crash.net",
-     "date": "2026-12-01T09:40:00Z",
-     "link": "https://www.crash.net/f1/news/1111626/1/colton-herta-receives-public-apology-will-buxton-after-brutal-criticism",
-     "snippet": "Will Buxton has publicly apologised to Colton Herta after his previous criticism of the American driver's decision to walk away from F2"
-    },
     {
      "title": "Will Buxton apologises for Colton Herta outburst after F1 snub",
      "source": "PlanetF1",
@@ -33354,408 +33586,6 @@
    "updated": "2026-12-03T09:47:21Z"
   },
   {
-   "id": "c7f4785d4",
-   "created": "2026-12-03T09:47:21Z",
-   "stories": [
-    {
-     "title": "Aston Martin addresses Lance Stroll injury amid Abu Dhabi GP doubt",
-     "source": "PlanetF1",
-     "date": "2026-12-01T11:52:01Z",
-     "link": "https://www.planetf1.com/news/lance-stroll-injury-aston-martin-fitness-update",
-     "snippet": "Lance Stroll placed a degree of doubt on his participation in Abu Dhabi, after injury ruled him out during the Qatar GP."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Aston Martin addresses Stroll injury doubt for Abu Dhabi",
-   "summary": "Aston Martin has addressed Lance Stroll's injury, which ruled him out during the Qatar Grand Prix. The team said there is a degree of doubt over his participation in Abu Dhabi.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-03T09:47:21Z"
-  },
-  {
-   "id": "cf3ab1273",
-   "created": "2026-12-03T09:47:21Z",
-   "stories": [
-    {
-     "title": "What actually went wrong with Lewis Hamilton’s steering wheel in F1 Qatar GP",
-     "source": "Motorsport.com",
-     "date": "2026-12-01T11:50:09Z",
-     "link": "https://www.motorsport.com/f1/news/what-went-wrong-with-lewis-hamiltons-steering-wheel-in-f1-qatar-gp/10879601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "One number captures the scale of Ferrari's struggles at Formula 1’s Qatar Grand Prix: Kimi Antonelli finished a minute clear of Lewis Hamilton and Charles Leclerc. Yet that gap does not tell the…"
-    },
-    {
-     "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
-     "source": "Autosport",
-     "date": "2026-12-01T11:50:32Z",
-     "link": "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "snippet": "One number captures the scale of Ferrari's struggles at Formula 1’s Qatar Grand Prix: Kimi Antonelli finished a minute clear of Lewis Hamilton and Charles Leclerc. Yet that gap does not tell the…"
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-12-03T09:47:21Z",
-     "added": [
-      "https://www.motorsport.com/f1/news/what-went-wrong-with-lewis-hamiltons-steering-wheel-in-f1-qatar-gp/10879601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-     ],
-     "joined_existing": false,
-     "reason": "Both pieces are the same analysis of Hamilton's steering wheel problem in Qatar."
-    }
-   ],
-   "title": "What went wrong with Hamilton's steering wheel in Qatar",
-   "summary": "An analysis examines what went wrong with Lewis Hamilton's steering wheel at the Qatar Grand Prix. It notes that Antonelli finished a minute clear of Hamilton and Leclerc, a gap that does not tell the full story.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-12-03T09:47:21Z"
-  },
-  {
-   "id": "c7804d86f",
-   "created": "2026-12-03T09:47:21Z",
-   "stories": [
-    {
-     "title": "McLaren boss stumps up after lost Qatar bet",
-     "source": "PlanetF1",
-     "date": "2026-12-01T11:00:23Z",
-     "link": "https://www.planetf1.com/news/mclaren-andrea-stella-qatar-pizza-bet",
-     "snippet": "McLaren boss Andrea Stella will have to honour his end of the bargain with his engineers."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "McLaren's Andrea Stella pays up after losing Qatar bet",
-   "summary": "McLaren boss Andrea Stella will honour a bet he lost to his engineers after the Qatar Grand Prix. The report gives no further details.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-03T09:47:21Z"
-  },
-  {
-   "id": "cc1d19bb5",
-   "created": "2026-12-03T09:47:21Z",
-   "stories": [
-    {
-     "title": "‘We will always be hybrid’ – Domenicali makes F1 engine declaration ahead of V8 return",
-     "source": "PlanetF1",
-     "date": "2026-12-01T10:02:18Z",
-     "link": "https://www.planetf1.com/news/f1-v8-engine-always-hybrid-stefano-domenicali",
-     "snippet": "F1 will be moving to V8 turbo engines from 2030."
-    },
-    {
-     "title": "Stefano Domenicali makes defiant statement over future of F1 engines",
-     "source": "Crash.net",
-     "date": "2026-12-01T10:40:00Z",
-     "link": "https://www.crash.net/f1/news/1111659/1/stefano-domenicali-makes-defiant-statement-over-future-f1-engines",
-     "snippet": "Stefano Domenicali has outlined his vision for Formula 1's future power units ahead of the planned return of V8 engines in 2030."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-12-03T09:47:21Z",
-     "added": [
-      "https://www.planetf1.com/news/f1-v8-engine-always-hybrid-stefano-domenicali",
-      "https://www.crash.net/f1/news/1111659/1/stefano-domenicali-makes-defiant-statement-over-future-f1-engines"
-     ],
-     "joined_existing": false,
-     "reason": "Both report the same Domenicali statement on F1's future engine plans."
-    }
-   ],
-   "title": "Domenicali says F1 will always be hybrid as V8s return",
-   "summary": "Stefano Domenicali has outlined his vision for F1's future power units, including the planned V8 turbo return from 2030. He declared that \"we will always be hybrid\".",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-03T09:47:21Z"
-  },
-  {
-   "id": "cdd4ff817",
-   "created": "2026-12-03T09:47:21Z",
-   "stories": [
-    {
-     "title": "What would you like to ask Juan Pablo Montoya?",
-     "source": "Autosport",
-     "date": "2026-12-01T10:07:47Z",
-     "link": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "snippet": "As the 2026 Formula 1 campaign comes to a close at the Abu Dhabi Grand Prix, so does the maiden season of You Ask The Questions, and our final guest will be Juan Pablo Montoya this weekend. Montoya…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Readers asked to submit questions for Juan Pablo Montoya",
-   "summary": "Autosport's You Ask The Questions season closes with Juan Pablo Montoya as the final guest at Abu Dhabi. Readers are invited to suggest questions for him.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-12-03T09:47:21Z"
-  },
-  {
-   "id": "ca1ece787",
-   "created": "2026-12-03T09:47:21Z",
-   "stories": [
-    {
-     "title": "Scheckter “sad” F1 chose Rwanda over South Africa for grand prix return | Formula 1",
-     "source": "RaceFans",
-     "date": "2026-12-01T09:48:15Z",
-     "link": "https://www.racefans.net/2026/12/01/scheckter-sad-f1-chose-rwanda-over-south-africa-for-grand-prix-return/",
-     "snippet": "South African world champion Jody Scheckter says it's \"madness\" his home country missed an opportunity to revive its grand prix."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Scheckter says F1 choosing Rwanda over South Africa is \"sad\"",
-   "summary": "Jody Scheckter says it is \"madness\" that South Africa missed the chance to revive its grand prix. He said he was \"sad\" that F1 chose Rwanda instead.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-03T09:47:21Z"
-  },
-  {
-   "id": "ca169edf2",
-   "created": "2026-12-03T09:47:21Z",
-   "stories": [
-    {
-     "title": "'Overtaking is impossible' - F1 drivers renew calls for Qatar GP changes",
-     "source": "The Race",
-     "date": "2026-12-01T09:42:36Z",
-     "link": "https://www.the-race.com/formula-1/overtaking-is-impossible-f1-drivers-renew-calls-for-qatar-gp-changes/",
-     "snippet": "Formula 1 drivers have called for changes to be made to the Qatar Grand Prix venue due to the extreme difficulty to overtake"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Drivers renew calls for Qatar Grand Prix changes",
-   "summary": "Formula 1 drivers have called for changes to the Qatar Grand Prix venue because overtaking is extremely difficult. The drivers renewed the demand after the race.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-03T09:47:21Z"
-  },
-  {
-   "id": "cb159f042",
-   "created": "2026-12-03T09:47:21Z",
-   "stories": [
-    {
-     "title": "Liam Lawson apologises for \"rude\" clash with Arvid Lindblad in F1 Qatar GP",
-     "source": "Motorsport.com",
-     "date": "2026-12-01T09:20:34Z",
-     "link": "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "snippet": "Liam Lawson apologised for the lap-one clash with his Racing Bulls Formula 1 team-mate Arvid Lindblad at the Qatar Grand Prix. Lindblad started eighth with Lawson in 10th at Lusail on Sunday but the…"
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Liam Lawson apologises for lap-one clash with Lindblad",
-   "summary": "Liam Lawson has apologised for the lap-one clash with Racing Bulls team-mate Arvid Lindblad at the Qatar Grand Prix. Lindblad started eighth, with Lawson in 10th.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-03T09:47:21Z"
-  },
-  {
-   "id": "cd64ab989",
-   "created": "2026-12-01T09:14:19Z",
-   "stories": [
-    {
-     "title": "Red Bull makes admission over latest Isack Hadjar issue in Qatar",
-     "source": "PlanetF1",
-     "date": "2026-12-01T09:12:45Z",
-     "link": "https://www.planetf1.com/qatar-grand-prix/red-bull-isack-hadjar-qatar-issue-admission",
-     "snippet": "Isack Hadjar saw another strong result go begging in Qatar."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Red Bull admits latest Isack Hadjar issue in Qatar",
-   "summary": "Red Bull has made an admission about the latest Isack Hadjar issue in Qatar. Hadjar missed out on another strong result as a consequence.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
-   "id": "cf4f448c6",
-   "created": "2026-12-01T09:14:19Z",
-   "stories": [
-    {
-     "title": "F1 insider destroys Toto Wolff Mercedes claim in X-rated rant: 'Total b******s'",
-     "source": "GPFans",
-     "date": "2026-12-01T08:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093622/f1-insider-will-buxton-destroys-toto-wolff-mercedes-claim-x-rated-rant/",
-     "snippet": "F1 insider Will Buxton has destroyed Toto Wolff's claim that Mercedes would never ask their driver to give up a grand prix victory, branding it as 'boll***s'."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Will Buxton rejects Wolff's claim Mercedes would never ask for win",
-   "summary": "F1 insider Will Buxton has rejected Toto Wolff's claim that Mercedes would never ask a driver to give up a grand prix win. The criticism is Buxton's own opinion.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
-   "id": "c34390d3c",
-   "created": "2026-11-29T22:27:36Z",
-   "stories": [
-    {
-     "title": "Kimi Antonelli issues Toto Wolff plea after Mercedes Qatar GP team orders",
-     "source": "PlanetF1",
-     "date": "2026-12-01T08:17:01Z",
-     "link": "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-plea-mercedes-qatar-gp-team-orders",
-     "snippet": "Toto Wolff called off Kimi Antonelli and George Russell's initial battle in Qatar."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-12-01T09:14:19Z",
-     "added": [
-      "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-plea-mercedes-qatar-gp-team-orders"
-     ],
-     "joined_existing": true,
-     "reason": "Both stories cover Wolff's call-off of the Russell and Antonelli battle in Qatar."
-    }
-   ],
-   "title": "Wolff explains why he told Russell and Antonelli to stop racing",
-   "summary": "Toto Wolff said the battle between his drivers was too much for his wellbeing, so he called off their fight in Qatar. Kimi Antonelli has since made a plea to Wolff about the team orders.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
-   "id": "cb33bcc2e",
-   "created": "2026-12-01T09:14:19Z",
-   "stories": [
-    {
-     "title": "Leclerc criticised for Qatar antics as Lewis Hamilton rival makes shocking admission - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-12-01T06:30:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093620/f1-news-today-fernando-alonso-shocked-retirement-announcement-lewis-hamilton-heartbreaking-admission/",
-     "snippet": "If Ferrari thought their newly-implemented 'rules of engagement' for Lewis Hamilton and Charles Leclerc would calm the troubled waters at Maranello, they got it wrong."
-    },
-    {
-     "title": "Leclerc called out over Lewis Hamilton disrespect: 'They won't be friends again'",
-     "source": "GPFans",
-     "date": "2026-12-01T07:58:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093623/charles-leclerc-lewis-hamilton-disrespect-claims-ralf-schumacher-ferrari-f1/",
-     "snippet": "If Ferrari thought their newly-implemented 'rules of engagement' for Lewis Hamilton and Charles Leclerc would calm the troubled waters at Maranello, they got it wrong."
-    }
-   ],
-   "merge_reasons": [
-    {
-     "time": "2026-12-01T09:14:19Z",
-     "added": [
-      "https://www.gpfans.com/en/f1-news/1093620/f1-news-today-fernando-alonso-shocked-retirement-announcement-lewis-hamilton-heartbreaking-admission/",
-      "https://www.gpfans.com/en/f1-news/1093623/charles-leclerc-lewis-hamilton-disrespect-claims-ralf-schumacher-ferrari-f1/"
-     ],
-     "joined_existing": false,
-     "reason": "Two GPFans articles cover the same Leclerc and Hamilton 'rules of engagement' story and its fallout after Qatar."
-    }
-   ],
-   "title": "Leclerc criticised over Qatar antics and Hamilton rules of engagement",
-   "summary": "GPFans reports that Ferrari's 'rules of engagement' for Hamilton and Leclerc have not calmed things, and Leclerc has been criticised for his Qatar antics. The article suggests the two drivers will not be friends again.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
-   "id": "c37db9d1a",
-   "created": "2026-12-01T09:14:19Z",
-   "stories": [
-    {
-     "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
-     "source": "BBC Sport",
-     "date": "2026-12-01T07:35:39Z",
-     "link": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
-     "snippet": "BBC F1 correspondent Andrew Benson answers your latest questions after the Qatar Grand Prix."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "BBC F1 Q&A covers Mercedes rivals, Honda and penalties",
-   "summary": "Andrew Benson answers reader questions after the Qatar Grand Prix. Topics include Mercedes' rivals in 2027, Honda and penalties.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
-   "id": "ced46e9ef",
-   "created": "2026-12-01T09:14:19Z",
-   "stories": [
-    {
-     "title": "Fernando Alonso jokes Dakar machine ‘more robust’ than Aston Martin AMR26",
-     "source": "PlanetF1",
-     "date": "2026-12-01T07:22:56Z",
-     "link": "https://www.planetf1.com/news/fernando-alonso-dakar-robust-aston-martin",
-     "snippet": "Fernando Alonso recorded an eighth retirement of the F1 2026 season in Qatar."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Alonso jokes Dakar machine more robust than Aston Martin",
-   "summary": "Fernando Alonso joked that a Dakar machine is more robust than the Aston Martin AMR26. He recorded his eighth retirement of the 2026 season in Qatar.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
-   "id": "c27a60bac",
-   "created": "2026-12-03T09:47:21Z",
-   "stories": [
-    {
-     "title": "Stats: Ferrari slump to biggest one-lap pace deficit since 2023 | 2026 Qatar Grand Prix stats and facts",
-     "source": "RaceFans",
-     "date": "2026-12-01T07:15:38Z",
-     "link": "https://www.racefans.net/2026/12/01/stats-ferrari-slump-to-biggest-one-lap-pace-deficit-since-2023/",
-     "snippet": "Ferrari had their worst race weekend for outright pace for over three years in Losail. Here are more stats and facts from the Qatar Grand Prix."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Ferrari have biggest one-lap pace deficit since 2023",
-   "summary": "Ferrari had their worst race weekend for outright pace in over three years at Losail. The figures show their biggest one-lap deficit since 2023.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-12-03T09:47:21Z"
-  },
-  {
-   "id": "c654c9283",
-   "created": "2026-12-01T09:14:19Z",
-   "stories": [
-    {
-     "title": "Max Verstappen and Gianpiero Lambiase F1 partnership is already over - Sky Sports star",
-     "source": "GPFans",
-     "date": "2026-12-01T07:15:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093619/sky-sports-f1-ted-kravitz-max-verstappen-gianpiero-lambiase-red-bull-partnership-already-over/",
-     "snippet": "Sky Sports F1 broadcaster Ted Kravitz thinks that Max Verstappen and Gianpiero Lambiase's working relationship at Red Bull could already be over."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Ted Kravitz thinks Verstappen-Lambiase partnership may be over",
-   "summary": "Sky Sports broadcaster Ted Kravitz believes the working relationship between Max Verstappen and Gianpiero Lambiase at Red Bull could already be over. This is his own view.",
-   "disagreement": "",
-   "label": "Opinion",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
-   "id": "c1267811b",
-   "created": "2026-12-01T09:14:19Z",
-   "stories": [
-    {
-     "title": "Mercedes reveals George Russell talks over Max Verstappen spat",
-     "source": "PlanetF1",
-     "date": "2026-12-01T06:48:32Z",
-     "link": "https://www.planetf1.com/news/mercedes-george-russell-talks-max-verstappen-spat",
-     "snippet": "Mercedes has lifted the lid on its reaction after George Russell and Max Verstappen renewed tensions."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Mercedes reveals talks with Russell after Verstappen spat",
-   "summary": "Mercedes has lifted the lid on its reaction after George Russell and Max Verstappen renewed tensions. The report says Mercedes spoke with Russell about the spat.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
-   "id": "cbbd914fa",
-   "created": "2026-12-01T09:14:19Z",
-   "stories": [
-    {
-     "title": "Hamilton reveals Ferrari power deficit to rivals",
-     "source": "Sky Sports",
-     "date": "2026-12-01T06:00:00Z",
-     "link": "https://www.skysports.com/f1/news/12433/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
-     "snippet": "Lewis Hamilton has revealed Ferrari face a deficit of 40 brake horsepower compared to Mercedes and Red Bull going into 2027."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Hamilton says Ferrari face 40bhp deficit heading into 2027",
-   "summary": "Lewis Hamilton has revealed that Ferrari face a 40 brake horsepower deficit compared with Mercedes and Red Bull. The comment looks ahead to the 2027 season.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
    "id": "c715f5449",
    "created": "2026-11-30T18:57:54Z",
    "stories": [
@@ -33776,174 +33606,6 @@
   }
  ],
  "decisions": [
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "Lewis Hamilton rues familiar Ferrari flaw after nightmare Qatar qualifying",
-     "source": "PlanetF1",
-     "link": "https://www.planetf1.com/news/lewis-hamilton-rues-ferrari-qatar-qualifying"
-    },
-    {
-     "card": "cc0499158",
-     "title": "Hamilton and Leclerc explain Ferrari's painful Qatar race"
-    }
-   ],
-   "reason": "Hamilton's comments concern Ferrari's qualifying pace, while the existing card covers the team's race explanations."
-  },
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "FIA announce verdict as Red Bull and McLaren break curfew at Qatar Grand Prix",
-     "source": "GPFans",
-     "link": "https://www.gpfans.com/en/f1-news/1093512/f1-fia-red-bull-mclaren-curfew-qatar-grand-prix-breach-engine-change/"
-    },
-    {
-     "card": "c6b1ebb23",
-     "title": "Red Bull fined by FIA over Hadjar pit lane incident in Qatar"
-    }
-   ],
-   "reason": "The curfew breach and the Hadjar pit lane fine are separate FIA decisions about different incidents."
-  },
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "Max Verstappen expects \"tyres with no rubber left\" in Qatar, despite Pirelli simulations",
-     "source": "Motorsport.com",
-     "link": "https://www.motorsport.com/f1/news/max-verstappen-expects-tyres-with-no-rubber-left-in-qatar-despite-pirelli-simulations/10879025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-    },
-    {
-     "title": "Pirelli announce major Qatar Grand Prix decision after team concerns",
-     "source": "GPFans",
-     "link": "https://www.gpfans.com/en/f1-news/1093557/f1-qatar-grand-prix-pirelli-stint-length-decision-team-concerns/"
-    }
-   ],
-   "reason": "Verstappen's expectation about tyre wear is a view, whereas the Pirelli item is the official stint-limit decision."
-  },
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "Our final Qatar Grand Prix betting predictions",
-     "source": "Formula1.com",
-     "link": "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6"
-    },
-    {
-     "card": "ccb5e98d2",
-     "title": "Abu Dhabi Grand Prix betting guide and latest odds"
-    }
-   ],
-   "reason": "The Qatar betting predictions are about a different race from the existing Abu Dhabi betting guide."
-  },
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "‘Mercedes sent a message to the paddock’ with Qatar front row lock-out",
-     "source": "PlanetF1",
-     "link": "https://www.planetf1.com/news/mclaren-mercedes-qatar-pace-f1-rivals"
-    },
-    {
-     "title": "Russell beats frustrated Antonelli for pole as Mercedes dominate Losail qualifying | 2026 Qatar Grand Prix qualifying report",
-     "source": "RaceFans",
-     "link": "https://www.racefans.net/2026/11/28/russell-beats-frustrated-antonelli-for-pole-as-mercedes-dominate-losail-qualifying/"
-    }
-   ],
-   "reason": "The Mercedes front row analysis is opinion, while the qualifying report is a straight result."
-  },
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "Why Qatar’s high-speed corners hurt Red Bull, and how Hadjar made the most of it",
-     "source": "PlanetF1",
-     "link": "https://www.planetf1.com/features/isack-hadjar-max-verstappen-qatar-qualifying-telemetry"
-    },
-    {
-     "title": "Hadjar says Red Bull “could have done better” despite beating Verstappen | Formula 1",
-     "source": "RaceFans",
-     "link": "https://www.racefans.net/2026/11/28/hadjar-says-red-bull-could-have-done-better-despite-beating-verstappen/"
-    }
-   ],
-   "reason": "The Hadjar analysis is about how Qatar's corners suited him, while the other piece is his own comments on qualifying."
-  },
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "Leclerc criticised for Qatar antics as Lewis Hamilton rival makes shocking admission - F1 News Today",
-     "source": "GPFans",
-     "link": "https://www.gpfans.com/en/f1-news/1093620/f1-news-today-fernando-alonso-shocked-retirement-announcement-lewis-hamilton-heartbreaking-admission/"
-    },
-    {
-     "card": "c91b9f603",
-     "title": "Ferrari issues team orders at Qatar GP; Hamilton and Leclerc respond"
-    }
-   ],
-   "reason": "The Leclerc criticism pieces are opinion about the rules of engagement, while the existing card reports the team orders incident itself."
-  },
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "Ferrari held ‘tough’ team orders talks as Russell reveals damage extent – round-up",
-     "source": "PlanetF1",
-     "link": "https://www.planetf1.com/news/f1-news-fia-aston-martin-punishment-lewis-hamilton-qatar-gp-changes"
-    },
-    {
-     "card": "c91b9f603",
-     "title": "Ferrari issues team orders at Qatar GP; Hamilton and Leclerc respond"
-    }
-   ],
-   "reason": "The post-Qatar round-up covers several topics at once, so it is not the same specific Ferrari team orders story."
-  },
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "Red Bull makes admission over latest Isack Hadjar issue in Qatar",
-     "source": "PlanetF1",
-     "link": "https://www.planetf1.com/qatar-grand-prix/red-bull-isack-hadjar-qatar-issue-admission"
-    },
-    {
-     "card": "c6b1ebb23",
-     "title": "Red Bull fined by FIA over Hadjar pit lane incident in Qatar"
-    }
-   ],
-   "reason": "It is unclear whether the Red Bull admission concerns the Hadjar pit lane fine or a different Qatar race incident, so they stay separate."
-  },
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "Red Bull makes admission over latest Isack Hadjar issue in Qatar",
-     "source": "PlanetF1",
-     "link": "https://www.planetf1.com/qatar-grand-prix/red-bull-isack-hadjar-qatar-issue-admission"
-    },
-    {
-     "card": "cd6adbe00",
-     "title": "Mekies explains how unfortunate sequence hit Red Bull in Qatar"
-    }
-   ],
-   "reason": "The Mekies explanation of an unfortunate sequence may relate to this Hadjar issue, but the link is not clear enough to merge."
-  },
-  {
-   "time": "2026-12-01T09:14:19Z",
-   "items": [
-    {
-     "title": "F1 insider destroys Toto Wolff Mercedes claim in X-rated rant: 'Total b******s'",
-     "source": "GPFans",
-     "link": "https://www.gpfans.com/en/f1-news/1093622/f1-insider-will-buxton-destroys-toto-wolff-mercedes-claim-x-rated-rant/"
-    },
-    {
-     "card": "ca41af64e",
-     "title": "Antonelli offered Russell the Qatar win; Russell and Mercedes declined it"
-    }
-   ],
-   "reason": "Will Buxton's rebuttal is his own opinion on a Wolff claim, not the same comments as the existing card's Wolff and Mercedes statements."
-  },
   {
    "time": "2026-12-02T07:32:22Z",
    "items": [
@@ -40053,6 +39715,36 @@
     }
    ],
    "reason": "Both involve FIA president Ben Sulayem, but the Middle East race warning and the driver pay allowance are different topics and statements."
+  },
+  {
+   "time": "2026-12-31T11:54:49Z",
+   "items": [
+    {
+     "title": "Lewis Hamilton retirement called off by Martin Brundle in ‘shocked’ Ferrari theory",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-future-martin-brundle"
+    },
+    {
+     "card": "c7e4b3eca",
+     "title": "Ferrari in talks with Christian Horner over team principal role"
+    }
+   ],
+   "reason": "The Brundle piece is about a theory on Hamilton's retirement after Vasseur's exit, not about Ferrari's talks with Christian Horner."
+  },
+  {
+   "time": "2026-12-31T11:54:49Z",
+   "items": [
+    {
+     "title": "How Nico Rosberg dispelled father’s Fred Vasseur ‘cheating’ theory",
+     "source": "PlanetF1",
+     "link": "https://www.planetf1.com/news/nico-rosberg-fred-vasseur-cheating-keke-rosberg"
+    },
+    {
+     "card": "c8f125249",
+     "title": "Rosberg reveals Toto Wolff's reaction to his 2016 retirement"
+    }
+   ],
+   "reason": "The Rosberg story is about his father's view of Ferrari under Vasseur, while the existing card covers Rosberg's 2016 retirement and Wolff's reaction."
   }
  ],
  "processed": [
@@ -40089,7 +39781,6 @@
   "https://www.autosport.com/f1/news/hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-leclerc/10880103/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -40133,7 +39824,6 @@
   "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-  "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -40176,7 +39866,6 @@
   "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c5rmg7dxklmjo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
@@ -40219,9 +39908,6 @@
   "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-will-isack-hadjar-convert-surprise-pole-maiden-win",
   "https://www.crash.net/f1/news/1009871/1/f1-abu-dhabi-2021-lewis-hamilton-max-verstappen-what-happened",
   "https://www.crash.net/f1/news/1092987/1/all-time-f1-winners-list",
-  "https://www.crash.net/f1/news/1111626/1/colton-herta-receives-public-apology-will-buxton-after-brutal-criticism",
-  "https://www.crash.net/f1/news/1111659/1/stefano-domenicali-makes-defiant-statement-over-future-f1-engines",
-  "https://www.crash.net/f1/news/1111672/1/kimi-antonelli-sends-message-toto-wolff-after-qatar-gp-radio-intervention",
   "https://www.crash.net/f1/news/1111690/1/george-russells-private-talks-mercedes-revealed-amid-max-verstappen-feud",
   "https://www.crash.net/f1/news/1111707/1/fernando-alonsos-cheeky-dakar-joke-highlights-aston-martins-f1-struggles",
   "https://www.crash.net/f1/news/1111738/1/lewis-hamilton-questions-qatar-gps-place-f1-calendar-without-circuit-changes",
@@ -40327,6 +40013,7 @@
   "https://www.crash.net/f1/news/1112320/1/liam-lawson-questioned-whether-they-were-waiting-me-fail-amid-f1-contract-delay",
   "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
   "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
+  "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
   "https://www.crash.net/f1/news/1112328/1/adrian-newey-hailed-despite-aston-martin-f1-2026-disaster-he-ahead-time",
   "https://www.crash.net/f1/news/1112333/1/mclaren-present-new-evidence-bid-overturn-costly-lando-norris-penalty",
   "https://www.crash.net/f1/news/1112337/1/f1-takeover-wwe-owner-reports-shut-down-categorically-false",
@@ -40398,6 +40085,7 @@
   "https://www.crash.net/f1/news/1112453/1/max-verstappen-explains-why-new-f1-race-engineer-doesnt-need-replicate-gianpiero",
   "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
   "https://www.crash.net/f1/news/1112458/1/f1-team-bosses-top-10-drivers-2026-vote-revealed",
+  "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
   "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake",
   "https://www.crash.net/f1/results/1111876/1/2026-f1-abu-dhabi-grand-prix-friday-practice-results",
   "https://www.crash.net/f1/results/1112019/1/f1-abu-dhabi-grand-prix-full-final-practice-results",
@@ -40555,6 +40243,7 @@
   "https://www.formula1.com/en/latest/article/mclaren-sign-ella-hakkinen-for-2027-f1-academy-season.5DBykucmhtpcI73dFNKKgv",
   "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK",
   "https://www.formula1.com/en/latest/article/no-better-way-to-finish-the-season-komatsu-praises-haas-for-beating-audi-to-teams-p7-in-abu-dhabi.7AGZnvRKqCd4jC5P3gAYX1",
+  "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
   "https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn",
   "https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP",
   "https://www.formula1.com/en/latest/article/norris-has-been-a-great-world-champion-and-doubtless-will-be-again.3DMoGPdniAM5EwSMYzF548",
@@ -40625,14 +40314,11 @@
   "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP",
   "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
   "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
+  "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
   "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
   "https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j",
   "https://www.formula1.com/en/latest/article/you-need-to-have-a-review-on-the-season-vasseur-reflects-on-ferraris-2026-campaign-after-abu-dhabi-gp.4pnaYOwaTvSkXBFbBzG2vn",
   "https://www.gpfans.com/en/f1-news/1093610/ferrari-f1-lewis-hamilton-charles-leclerc-truce-questioned-italian-media/",
-  "https://www.gpfans.com/en/f1-news/1093619/sky-sports-f1-ted-kravitz-max-verstappen-gianpiero-lambiase-red-bull-partnership-already-over/",
-  "https://www.gpfans.com/en/f1-news/1093620/f1-news-today-fernando-alonso-shocked-retirement-announcement-lewis-hamilton-heartbreaking-admission/",
-  "https://www.gpfans.com/en/f1-news/1093622/f1-insider-will-buxton-destroys-toto-wolff-mercedes-claim-x-rated-rant/",
-  "https://www.gpfans.com/en/f1-news/1093623/charles-leclerc-lewis-hamilton-disrespect-claims-ralf-schumacher-ferrari-f1/",
   "https://www.gpfans.com/en/f1-news/1093632/mclaren-take-legal-action-gordon-murray-f1-design-chief/",
   "https://www.gpfans.com/en/f1-news/1093633/christian-horner-geri-52m-mansion-details-pride-and-prejudice/",
   "https://www.gpfans.com/en/f1-news/1093638/lance-stroll-unwanted-f1-record-most-dnfs-single-season-not-what-it-seems/",
@@ -40999,6 +40685,7 @@
   "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/",
   "https://www.gpfans.com/en/f1-news/1094732/max-verstappen-f1-effect-daytona-24-hours-historic-interest/",
   "https://www.gpfans.com/en/f1-news/1094735/f1-highest-paid-drivers-2026-forbes-hamilton-verstappen-antonelli/",
+  "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/",
   "https://www.gpfans.com/en/f1-news/1094742/aston-martin-dump-honda-former-f1-chief-warns-split-yasuyuki-asaki/",
   "https://www.gpfans.com/en/f1-news/1094747/liam-lawson-f1-driver-rankings-2026-top-5-racing-bulls/",
   "https://www.gpfans.com/en/f1-news/1094752/ferrari-f1-john-elkann-massive-mistakes-peter-windsor-analysis/",
@@ -41006,7 +40693,9 @@
   "https://www.gpfans.com/en/f1-news/1094757/hamilton-vs-leclerc-comparison-doubt-ferrari-power-unit-revelation/",
   "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/",
   "https://www.gpfans.com/en/f1-news/1094765/kelly-piquet-holiday-pictures-footage-max-verstappen-daughter-lily/",
+  "https://www.gpfans.com/en/f1-news/1094769/f1-news-today-van-haren-christian-horner-hint-lewis-hamilton-verdict-peter-windsor/",
   "https://www.gpfans.com/en/f1-news/1094771/lewis-hamilton-shows-class-incredible-christmas-gesture-ferrari-workers/",
+  "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/",
   "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -41057,6 +40746,7 @@
   "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/end-of-school-vibes-abu-dhabi-2026-meandering-f1-season-comes-to-a-close/10880303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -41064,6 +40754,7 @@
   "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-2027-race-start-times-in-full/10881745/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -41175,6 +40866,7 @@
   "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lance-stroll-set-to-contest-f1-abu-dhabi-gp-despite-recent-injury/10880050/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-investigation-threatens-mclarens-p3-in-f1-constructors-championship/10881008/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -41204,7 +40896,6 @@
   "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -41317,7 +41008,6 @@
   "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/toto-wolff-regulation-naysayers-got-quieter-during-2026-f1-season/10883673/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/toto-wolff-says-qatar-travel-risk-matched-france-as-he-backs-f1-and-fia-over-middle-east-finale/10879657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -41337,7 +41027,6 @@
   "https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-  "https://www.motorsport.com/f1/news/what-went-wrong-with-lewis-hamiltons-steering-wheel-in-f1-qatar-gp/10879601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -41449,6 +41138,7 @@
   "https://www.planetf1.com/news/carlos-sainz-james-vowles-unfair",
   "https://www.planetf1.com/news/carlos-sainz-max-verstappen-f1-abu-dhabi-test",
   "https://www.planetf1.com/news/carlos-sainz-uncovers-drastic-williams-action-f1-2026",
+  "https://www.planetf1.com/news/carlos-sainz-williams-challenge-f1-2026-issues",
   "https://www.planetf1.com/news/channel-4-f1-highlights-announcement-tributes",
   "https://www.planetf1.com/news/charles-leclerc-dispels-popular-f1-myth-parenthood",
   "https://www.planetf1.com/news/charles-leclerc-f1-calendar-burnout",
@@ -41510,12 +41200,10 @@
   "https://www.planetf1.com/news/f1-senior-staff-changes-2027-haas-alpine",
   "https://www.planetf1.com/news/f1-starting-grid-2026-abu-dhabi-grand-prix",
   "https://www.planetf1.com/news/f1-v8-2030-engine-details",
-  "https://www.planetf1.com/news/f1-v8-engine-always-hybrid-stefano-domenicali",
   "https://www.planetf1.com/news/felipe-massa-lewis-hamilton-2008-title-court",
   "https://www.planetf1.com/news/fernando-alonso-adrian-newey-quality-never-seen",
   "https://www.planetf1.com/news/fernando-alonso-borderline-unsafe-aston-martin-speed",
   "https://www.planetf1.com/news/fernando-alonso-brutal-prediction-aston-martin",
-  "https://www.planetf1.com/news/fernando-alonso-dakar-robust-aston-martin",
   "https://www.planetf1.com/news/fernando-alonso-f1-2015-2026-honda-comparison",
   "https://www.planetf1.com/news/fernando-alonso-ferrari-f2012-barcelona",
   "https://www.planetf1.com/news/fernando-alonso-indy-500-return",
@@ -41615,16 +41303,15 @@
   "https://www.planetf1.com/news/jonathan-wheatley-joins-aston-martin-sergio-perez-retirement-plan",
   "https://www.planetf1.com/news/kimi-antonelli-abu-dhabi-gp-lost",
   "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions",
+  "https://www.planetf1.com/news/kimi-antonelli-f1-2026-improvement-lewis-hamilton-max-verstappen-karun-chandhok",
   "https://www.planetf1.com/news/kimi-antonelli-f1-driver-dinner-2025",
   "https://www.planetf1.com/news/kimi-antonelli-handed-huge-bill-as-f1-2027-fia-super-licence-costs-revealed",
   "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-maiden-f1-title-win-challenge",
   "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-message-f1-2026-finale",
-  "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-plea-mercedes-qatar-gp-team-orders",
   "https://www.planetf1.com/news/koji-watanabe-honda-f1-2026",
   "https://www.planetf1.com/news/lance-stroll-abu-dhabi-gp-injury-update",
   "https://www.planetf1.com/news/lance-stroll-esteban-ocon-aston-martin",
   "https://www.planetf1.com/news/lance-stroll-honda-power-aston-martin-write-offs",
-  "https://www.planetf1.com/news/lance-stroll-injury-aston-martin-fitness-update",
   "https://www.planetf1.com/news/lance-stroll-oscar-piastri-fia-abu-dhabi-grand-prix-2026-investigation",
   "https://www.planetf1.com/news/lando-norris-abu-dhabi-gp-2026-qualifying-mclaren",
   "https://www.planetf1.com/news/lando-norris-abu-dhabi-penalty-hamilton-verstappen-2021",
@@ -41633,6 +41320,7 @@
   "https://www.planetf1.com/news/lando-norris-explains-mclaren-strategy",
   "https://www.planetf1.com/news/lando-norris-failed-f1-2026-title-defence-thoughts",
   "https://www.planetf1.com/news/lando-norris-fia-verdict-odds-george-russell-sabu-dhabi-gp",
+  "https://www.planetf1.com/news/lando-norris-first-reaction-mbe",
   "https://www.planetf1.com/news/lando-norris-mclaren-radio-lying-tyres",
   "https://www.planetf1.com/news/lando-norris-penalty-fia-verdict-mclaren-statement",
   "https://www.planetf1.com/news/lando-norris-penalty-new-evidence-abu-dhabi-explained",
@@ -41652,6 +41340,7 @@
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-clause-2028-martin-brundle",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-michael-schumacher-number-one-ralf-schumacher",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-f1-2026-progress-fred-vasseur",
+  "https://www.planetf1.com/news/lewis-hamilton-ferrari-future-martin-brundle",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-influence-jenson-button",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-mercedes-red-bull-engine-title-claim",
   "https://www.planetf1.com/news/lewis-hamilton-ferrari-plan-charles-leclerc-response",
@@ -41726,7 +41415,6 @@
   "https://www.planetf1.com/news/max-verstappen-red-bull-issues-abu-dhabi-pole",
   "https://www.planetf1.com/news/max-verstappen-response-helping-isack-hadjar-win-abu-dhabi-gp",
   "https://www.planetf1.com/news/max-verstappen-tom-hart-requirement-gp-lambiase-red-bull-departure",
-  "https://www.planetf1.com/news/mclaren-andrea-stella-qatar-pizza-bet",
   "https://www.planetf1.com/news/mclaren-auction-2027",
   "https://www.planetf1.com/news/mclaren-driver-development-triple-departure",
   "https://www.planetf1.com/news/mclaren-fia-lando-norris-penalty-appeal",
@@ -41741,7 +41429,6 @@
   "https://www.planetf1.com/news/mercedes-abu-dhabi-gp-investigation",
   "https://www.planetf1.com/news/mercedes-f1-2027-advantage-rules",
   "https://www.planetf1.com/news/mercedes-f1-v8-verdict",
-  "https://www.planetf1.com/news/mercedes-george-russell-talks-max-verstappen-spat",
   "https://www.planetf1.com/news/mercedes-macarena-rear-wing-abu-dhabi-f1-update",
   "https://www.planetf1.com/news/mercedes-macarena-wing-upgrade-antonelli-russell-upgrades",
   "https://www.planetf1.com/news/mercedes-qatar-pace-tarmac-kimi-antonelli",
@@ -41753,6 +41440,7 @@
   "https://www.planetf1.com/news/mike-krack-aston-martin-exit-formula-1-sabbatical",
   "https://www.planetf1.com/news/most-read-f1-articles-2026",
   "https://www.planetf1.com/news/nico-hulkenberg-audi-missed-opportunities-haas",
+  "https://www.planetf1.com/news/nico-rosberg-fred-vasseur-cheating-keke-rosberg",
   "https://www.planetf1.com/news/nico-rosberg-frosties-f1-2016-title",
   "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-never-friends-again",
   "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-versus-charles-leclerc-ferrari-rivalry",
@@ -41802,11 +41490,7 @@
   "https://www.planetf1.com/news/zak-brown-cadillac-f1-twg-sale",
   "https://www.planetf1.com/news/zak-brown-fia-lando-norris-abu-dhabi-grand-prix-2026-penalty",
   "https://www.planetf1.com/news/zak-brown-gianpiero-lambiase-mclaren-red-bull-rumours",
-  "https://www.planetf1.com/qatar-grand-prix/red-bull-isack-hadjar-qatar-issue-admission",
   "https://www.planetf1.com/quizzes/f1-2026-quiz",
-  "https://www.racefans.net/2026/12/01/fia-reviews-procedures-after-qatar-gp-started-with-a-marshal-on-the-grid/",
-  "https://www.racefans.net/2026/12/01/scheckter-sad-f1-chose-rwanda-over-south-africa-for-grand-prix-return/",
-  "https://www.racefans.net/2026/12/01/stats-ferrari-slump-to-biggest-one-lap-pace-deficit-since-2023/",
   "https://www.racefans.net/2026/12/02/drugovich-and-zhou-to-drive-for-cadillac-in-post-season-testing/",
   "https://www.racefans.net/2026/12/02/on-this-day-nico-rosberg-announces-retirement/",
   "https://www.racefans.net/2026/12/02/red-bull-vs-mclaren-haas-vs-audi-and-more-talking-points-for-the-2026-abu-dhabi-grand-prix/",
@@ -41925,13 +41609,13 @@
   "https://www.racefans.net/2026/12/30/alonso-races-on-and-no-points-for-cadillac-our-readers-right-and-wrong-2026-predictions/",
   "https://www.racefans.net/2026/12/30/ben-sulayem-warned-drivers-they-could-lose-their-position-if-they-missed-middle-east-races/",
   "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
+  "https://www.racefans.net/2026/12/31/racefans-end-of-year-formula-1-awards-2026/",
   "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
   "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
   "https://www.skysports.com/f1/live-blog/12433/13619456/f1-abu-dhabi-gp-live-friday-practice-updates-results-stream-highlights-from-final-2026-formula-1-race-weekend-at-yas-marina-circuit",
   "https://www.skysports.com/f1/live-blog/12433/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit",
   "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
   "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
-  "https://www.skysports.com/f1/news/12433/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
   "https://www.skysports.com/f1/news/12433/13618431/f1-2027-calendar-race-schedule-highlights-results-sprint-venues-driver-line-ups-regulation-changes-live-sky-sports-coverage",
   "https://www.skysports.com/f1/news/12433/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race",
   "https://www.skysports.com/f1/news/12433/13619172/mercedes-chief-toto-wolff-accuses-cadillac-owners-of-being-all-talk-no-substance-amid-f1-team-sale-rumours",
@@ -41983,6 +41667,7 @@
   "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
   "https://www.skysports.com/football/news/12433/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
   "https://www.skysports.com/football/news/12433/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
+  "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
   "https://www.skysports.com/football/story-telling/12433/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
   "https://www.skysports.com/football/story-telling/12433/13628055/the-most-eye-catching-sports-images-of-2026",
   "https://www.the-race.com/business/bidding-wars-mid-season-exits-true-cost-f2-seat/",
@@ -42009,6 +41694,7 @@
   "https://www.the-race.com/formula-1/both-aston-martin-race-drivers-to-skip-abu-dhabi-f1-test/",
   "https://www.the-race.com/formula-1/cadillac-f1-2030-engine-factory-opens-in-us/",
   "https://www.the-race.com/formula-1/cadillac-new-us-f1-driver-plan-after-herta-rejection/",
+  "https://www.the-race.com/formula-1/eight-things-that-went-wrong-with-f1s-2026-rules/",
   "https://www.the-race.com/formula-1/every-2026-f1-driver-ranked-worst-best/",
   "https://www.the-race.com/formula-1/every-gp2-f2-champion-ranked/",
   "https://www.the-race.com/formula-1/everything-we-learned-from-f1s-2026-abu-dhabi-grand-prix/",
@@ -42056,7 +41742,6 @@
   "https://www.the-race.com/formula-1/our-verdict-on-fred-vasseur-sudden-ferrari-f1-exit/",
   "https://www.the-race.com/formula-1/our-verdict-on-mclaren-10-million-losing-penalty/",
   "https://www.the-race.com/formula-1/our-verdict-on-the-worst-moment-of-f1-2026/",
-  "https://www.the-race.com/formula-1/overtaking-is-impossible-f1-drivers-renew-calls-for-qatar-gp-changes/",
   "https://www.the-race.com/formula-1/podcast-how-mclaren-lost-to-red-bull-twice-in-abu-dhabi/",
   "https://www.the-race.com/formula-1/red-bull-finally-reveals-lambiase-exit-plans/",
   "https://www.the-race.com/formula-1/sainz-surprised-f1-drivers-are-skipping-abu-dhabi-test/",
