@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-31T11:55:08Z",
+ "updated": "2026-12-31T19:29:08Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r05d9684b",
+   "claim": "LEGO could release an F1 wind tunnel set featuring an Audi car in 2027.",
+   "people": [
+    "LEGO",
+    "Audi"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-31T16:00:03Z",
+   "last_seen": "2026-12-31T16:00:03Z",
+   "sources": [
+    {
+     "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
+     "source": "Motorsport.com",
+     "date": "2026-12-31T16:00:03Z",
+     "link": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    }
+   ],
+   "cards": [
+    "c3cbbf5b4"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-31T19:29:08Z",
+     "event": "created",
+     "detail": "First seen: Motorsport.com (2026-12-31)",
+     "reason": "No known rumour covers a LEGO wind tunnel set, so this is a new claim.",
+     "card": "LEGO may release an F1 wind tunnel set with an Audi car"
+    }
+   ]
+  },
+  {
+   "id": "r131eec79",
+   "claim": "Kimi Antonelli reportedly earned a large bonus at Mercedes in 2026 despite a low basic salary.",
+   "people": [
+    "Kimi Antonelli",
+    "Mercedes"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-31T11:57:00Z",
+   "last_seen": "2026-12-31T11:57:00Z",
+   "sources": [
+    {
+     "title": "Kimi Antonelli's bonus bonanza: How new F1 champion hit Mercedes jackpot",
+     "source": "GPFans",
+     "date": "2026-12-31T11:57:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094750/kimi-antonelli-f1-world-champion-bonus-mercedes-jackpot/"
+    }
+   ],
+   "cards": [
+    "c1d8b8f63"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-31T19:29:08Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-31)",
+     "reason": "No known rumour covers Antonelli's bonus arrangements at Mercedes, so this is a new claim.",
+     "card": "Kimi Antonelli reportedly earned a large bonus at Mercedes in 2026"
+    }
+   ]
+  },
   {
    "id": "rf137ff74",
    "claim": "Ferrari could reportedly have opened talks with Christian Horner about becoming their team principal.",
@@ -10,7 +76,7 @@
     "Christian Horner"
    ],
    "status": "Active",
-   "trend": "rising",
+   "trend": "steady",
    "first_seen": "2026-12-22T17:44:00Z",
    "last_seen": "2026-12-31T09:57:00Z",
    "sources": [
@@ -602,7 +668,7 @@
     "Massimo Rivola"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-26T14:27:45Z",
    "last_seen": "2026-12-26T14:27:45Z",
    "sources": [
@@ -1148,60 +1214,6 @@
      "detail": "First seen: GPFans (2026-12-18)",
      "reason": "The card describes a formal offer already made, which is a newer development than the known rumours about who is the leading candidate, and it does not name the candidate.",
      "card": "Ferrari reportedly make formal team principal offer to leading candidate"
-    }
-   ]
-  },
-  {
-   "id": "r139e66f3",
-   "claim": "Massimo Rivola reportedly is emerging as the leading candidate to replace Fred Vasseur as Ferrari's team principal.",
-   "people": [
-    "Massimo Rivola",
-    "Ferrari",
-    "Fred Vasseur"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-15T12:13:27Z",
-   "last_seen": "2026-12-17T16:55:00Z",
-   "sources": [
-    {
-     "title": "Major Fred Vasseur replacement update as leading Ferrari candidate emerges",
-     "source": "PlanetF1",
-     "date": "2026-12-15T12:13:27Z",
-     "link": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement"
-    },
-    {
-     "title": "Who is Massimo Rivola? The surprise contender to replace Fred Vasseur",
-     "source": "PlanetF1",
-     "date": "2026-12-15T13:07:02Z",
-     "link": "https://www.planetf1.com/news/massimo-rivola-ferrari-f1-aprilia-minardi"
-    },
-    {
-     "title": "Ferrari chairman set for crucial talks with frontrunner to replace Fred Vasseur",
-     "source": "Crash.net",
-     "date": "2026-12-17T16:55:00Z",
-     "link": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur"
-    }
-   ],
-   "cards": [
-    "c9753ba31",
-    "cd1f9ef57"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-16T01:55:43Z",
-     "event": "created",
-     "detail": "First seen: PlanetF1 (2026-12-15); PlanetF1 (2026-12-15)",
-     "reason": "No known rumour covers Rivola or a Ferrari team principal replacement, so this is a new claim.",
-     "card": "Massimo Rivola emerges as leading candidate for Ferrari role"
-    },
-    {
-     "time": "2026-12-17T18:50:49Z",
-     "event": "new sources",
-     "detail": "1 new source(s): Crash.net (2026-12-17)",
-     "reason": "The card says Massimo Rivola is reportedly set to meet Ferrari chairman John Elkann as the frontrunner to replace Fred Vasseur, which is the same claim as the known rumour that Rivola is emerging as the leading candidate for the role.",
-     "card": "Ferrari chairman reportedly to meet Rivola over Vasseur successor"
     }
    ]
   },
@@ -2031,6 +2043,66 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "r139e66f3",
+   "claim": "Massimo Rivola reportedly is emerging as the leading candidate to replace Fred Vasseur as Ferrari's team principal.",
+   "people": [
+    "Massimo Rivola",
+    "Ferrari",
+    "Fred Vasseur"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-15T12:13:27Z",
+   "last_seen": "2026-12-17T16:55:00Z",
+   "sources": [
+    {
+     "title": "Major Fred Vasseur replacement update as leading Ferrari candidate emerges",
+     "source": "PlanetF1",
+     "date": "2026-12-15T12:13:27Z",
+     "link": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement"
+    },
+    {
+     "title": "Who is Massimo Rivola? The surprise contender to replace Fred Vasseur",
+     "source": "PlanetF1",
+     "date": "2026-12-15T13:07:02Z",
+     "link": "https://www.planetf1.com/news/massimo-rivola-ferrari-f1-aprilia-minardi"
+    },
+    {
+     "title": "Ferrari chairman set for crucial talks with frontrunner to replace Fred Vasseur",
+     "source": "Crash.net",
+     "date": "2026-12-17T16:55:00Z",
+     "link": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur"
+    }
+   ],
+   "cards": [
+    "c9753ba31",
+    "cd1f9ef57"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-16T01:55:43Z",
+     "event": "created",
+     "detail": "First seen: PlanetF1 (2026-12-15); PlanetF1 (2026-12-15)",
+     "reason": "No known rumour covers Rivola or a Ferrari team principal replacement, so this is a new claim.",
+     "card": "Massimo Rivola emerges as leading candidate for Ferrari role"
+    },
+    {
+     "time": "2026-12-17T18:50:49Z",
+     "event": "new sources",
+     "detail": "1 new source(s): Crash.net (2026-12-17)",
+     "reason": "The card says Massimo Rivola is reportedly set to meet Ferrari chairman John Elkann as the frontrunner to replace Fred Vasseur, which is the same claim as the known rumour that Rivola is emerging as the leading candidate for the role.",
+     "card": "Ferrari chairman reportedly to meet Rivola over Vasseur successor"
+    },
+    {
+     "time": "2026-12-31T19:29:08Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -3708,22 +3780,8 @@
  ],
  "tracked_cards": {
   "ce287815d": "1|Confirmed",
-  "cbe1fcf68": "10|Reported",
-  "ce4e00d45": "1|Reported",
-  "c21c9cc99": "2|Confirmed",
-  "cf928dd86": "2|Reported",
-  "cae1674b2": "1|Reported",
-  "c691af43f": "1|Reported",
-  "cc7e1e5b9": "1|Reported",
-  "c4d70f2a3": "1|Reported",
-  "c5df9dc48": "1|Reported",
-  "c19dfe13f": "1|Confirmed",
-  "c65c395a0": "2|Reported",
-  "c59867c7a": "2|Reported",
-  "c6b957a34": "1|Reported",
-  "cb526fd8b": "8|Reported",
-  "c37b5c108": "2|Confirmed",
-  "ca27fef5a": "1|Reported",
+  "cbe1fcf68": "9|Reported",
+  "cb526fd8b": "6|Reported",
   "c897cb98f": "1|Reported",
   "ce4e7d04d": "1|Reported",
   "c18794447": "1|Confirmed",
@@ -4547,7 +4605,7 @@
   "c195d3187": "1|Reported",
   "cdb08a8bf": "1|Reported",
   "cbe60a738": "1|Reported",
-  "cd67ae404": "1|Reported",
+  "cd67ae404": "2|Reported",
   "c8f125249": "1|Reported",
   "cb9469ef0": "2|Reported",
   "cd9a0966d": "1|Reported",
@@ -4562,10 +4620,20 @@
   "ced364259": "1|Reported",
   "c8c721dbb": "1|Reported",
   "cb2e95a29": "1|Reported",
-  "cb266981b": "7|Confirmed",
+  "cb266981b": "8|Confirmed",
   "c0436356f": "2|Rumour",
   "c12c0891b": "1|Reported",
   "c13353b6f": "1|Reported",
-  "c0013a324": "1|Reported"
+  "c0013a324": "1|Reported",
+  "c1d8b8f63": "1|Rumour",
+  "c3cbbf5b4": "1|Rumour",
+  "c99833537": "1|Reported",
+  "ca6fd4c67": "1|Confirmed",
+  "cb265cdcb": "1|Reported",
+  "cda296eef": "1|Reported",
+  "c359d6f1b": "1|Reported",
+  "c75875836": "1|Confirmed",
+  "ca28765e1": "2|Reported",
+  "c7b2c413c": "1|Reported"
  }
 }
