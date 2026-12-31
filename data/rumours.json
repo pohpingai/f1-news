@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-30T20:32:18Z",
+ "updated": "2026-12-31T02:08:10Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "r76d2ad75",
+   "claim": "Mercedes could reportedly face a large FIA bill for 2027 because Red Bull is expected to pay less in entry fees.",
+   "people": [
+    "Mercedes",
+    "Red Bull"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2026-12-30T20:45:00Z",
+   "last_seen": "2026-12-30T20:45:00Z",
+   "sources": [
+    {
+     "title": "Mercedes set for huge FIA bill as Red Bull pay millions less for 2027",
+     "source": "GPFans",
+     "date": "2026-12-30T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/"
+    }
+   ],
+   "cards": [
+    "cebc02907"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-31T02:08:10Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-30)",
+     "reason": "No known rumour covers FIA entry fee costs for 2027, so this is a new claim.",
+     "card": "Mercedes expected to face large FIA bill as Red Bull pays less for 2027"
+    }
+   ]
+  },
   {
    "id": "r2f80063f",
    "claim": "Hamilton reportedly got a power advantage from Ferrari over team-mate Leclerc in the closing rounds of 2026, so his win over Leclerc may not have been a fair comparison.",
@@ -3610,8 +3643,6 @@
  ],
  "tracked_cards": {
   "c34390d3c": "1|Reported",
-  "cfdc0482b": "1|Reported",
-  "ce328fa08": "1|Reported",
   "cbbd914fa": "1|Reported",
   "c1267811b": "1|Reported",
   "ced46e9ef": "1|Reported",
@@ -4472,6 +4503,11 @@
   "cd26271ef": "1|Reported",
   "cd3cf3682": "1|Reported",
   "cc265d1f3": "1|Reported",
-  "cf6d3169a": "1|Reported"
+  "cf6d3169a": "1|Reported",
+  "cebc02907": "1|Rumour",
+  "ced364259": "1|Reported",
+  "c8c721dbb": "1|Reported",
+  "cb2e95a29": "1|Reported",
+  "cb266981b": "1|Confirmed"
  }
 }

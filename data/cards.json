@@ -1,12 +1,69 @@
 {
- "updated": "2026-12-30T20:31:48Z",
+ "updated": "2026-12-31T02:08:00Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
   "date": "2026-12-31",
-  "text": "Hamilton sends his Ferrari staff a Christmas gift for a second year despite a difficult 2026 season, while Eddie Irvine and others weigh in on the Hamilton-Leclerc tension.",
-  "written": "2026-12-30T20:31:48Z"
+  "text": "Ferrari dominates the day's F1 news, with Eddie Irvine criticising the Hamilton-Leclerc rows and chairman John Elkann facing pressure over a looming Horner decision.",
+  "written": "2026-12-31T02:08:00Z"
  },
  "cards": [
+  {
+   "id": "cb266981b",
+   "created": "2026-12-31T02:08:00Z",
+   "stories": [
+    {
+     "title": "Norris, Bairstow feature on King's New Year's Honours list",
+     "source": "Sky Sports",
+     "date": "2026-12-30T22:30:00Z",
+     "link": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
+     "snippet": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Norris and Bairstow named on King's New Year's Honours list",
+   "summary": "Lando Norris and Jonny Bairstow are among several sports stars recognised on the King's New Year's Honours list. Sky Sports reported the honours.",
+   "disagreement": "",
+   "label": "Confirmed",
+   "updated": "2026-12-31T02:08:00Z"
+  },
+  {
+   "id": "cb2e95a29",
+   "created": "2026-12-31T02:08:00Z",
+   "stories": [
+    {
+     "title": "Kelly Piquet shares adorable holiday footage of Max Verstappen with daughter Lily",
+     "source": "GPFans",
+     "date": "2026-12-30T21:27:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094765/kelly-piquet-holiday-pictures-footage-max-verstappen-daughter-lily/",
+     "snippet": "Kelly Piquet has shared an adorable glimpse of life with F1 superstar Max Verstappen as the couple holiday in the Maldives."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Kelly Piquet shares holiday footage of Verstappen with daughter Lily",
+   "summary": "Kelly Piquet posted footage of Max Verstappen and their daughter Lily during a holiday in the Maldives. The post is a personal glimpse rather than F1 news.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-31T02:08:00Z"
+  },
+  {
+   "id": "cebc02907",
+   "created": "2026-12-31T02:08:00Z",
+   "stories": [
+    {
+     "title": "Mercedes set for huge FIA bill as Red Bull pay millions less for 2027",
+     "source": "GPFans",
+     "date": "2026-12-30T20:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/",
+     "snippet": "The 11 Formula 1 teams are expected to collectively pay over $27.6 million in entry fees to the FIA for the 2027 season with Mercedes left counting the cost of success."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Mercedes expected to face large FIA bill as Red Bull pays less for 2027",
+   "summary": "The 11 F1 teams are expected to pay over $27.6 million in collective 2027 entry fees to the FIA. Mercedes is reported to face a bigger bill than Red Bull.",
+   "disagreement": "",
+   "label": "Rumour",
+   "updated": "2026-12-31T02:08:00Z"
+  },
   {
    "id": "cf6d3169a",
    "created": "2026-12-30T20:31:48Z",
@@ -231,6 +288,25 @@
    "disagreement": "",
    "label": "Reported",
    "updated": "2026-12-30T20:31:48Z"
+  },
+  {
+   "id": "c8c721dbb",
+   "created": "2026-12-31T02:08:00Z",
+   "stories": [
+    {
+     "title": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers | Brief",
+     "source": "RaceFans",
+     "date": "2026-12-30T14:31:42Z",
+     "link": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
+     "snippet": "Alpine's new title sponsor calls customers 'cows' that it 'milks'"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Alpine's new title sponsor Gucci boss says it 'milks' customers",
+   "summary": "The boss of Alpine's new title sponsor Gucci called customers 'cows' that the brand 'milks'. RaceFans covered the comments in its Social Media brief.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-31T02:08:00Z"
   },
   {
    "id": "c737b1039",
@@ -715,6 +791,25 @@
    "updated": "2026-12-30T13:37:56Z"
   },
   {
+   "id": "ced364259",
+   "created": "2026-12-31T02:08:00Z",
+   "stories": [
+    {
+     "title": "Ben Sulayem warned drivers they could “lose their position” if they missed Middle East races | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-12-30T09:08:35Z",
+     "link": "https://www.racefans.net/2026/12/30/ben-sulayem-warned-drivers-they-could-lose-their-position-if-they-missed-middle-east-races/",
+     "snippet": "FIA president Mohammed Ben Sulayem told F1 drivers they would be risking their seats if they refused to race in the Middle East."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Ben Sulayem warns drivers they could lose seats over Middle East races",
+   "summary": "FIA president Mohammed Ben Sulayem told F1 drivers they would risk their positions if they refused to race in the Middle East. The warning is reported by RaceFans.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2026-12-31T02:08:00Z"
+  },
+  {
    "id": "ca618a84c",
    "created": "2026-12-30T13:37:56Z",
    "stories": [
@@ -808,6 +903,25 @@
    "disagreement": "",
    "label": "Reported",
    "updated": "2026-12-30T13:37:56Z"
+  },
+  {
+   "id": "c1e13b19b",
+   "created": "2026-12-31T02:08:00Z",
+   "stories": [
+    {
+     "title": "Alonso races on and no points for Cadillac: Our readers’ right and wrong 2026 predictions | Formula 1",
+     "source": "RaceFans",
+     "date": "2026-12-30T07:15:07Z",
+     "link": "https://www.racefans.net/2026/12/30/alonso-races-on-and-no-points-for-cadillac-our-readers-right-and-wrong-2026-predictions/",
+     "snippet": "How accurately did our readers predict the 2026 season before it started? Here's what you got right and wrong about this year."
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Readers' 2026 F1 predictions: what they got right and wrong",
+   "summary": "RaceFans asked readers to predict the 2026 season before it started. The article reviews which predictions turned out right and which were wrong.",
+   "disagreement": "",
+   "label": "Opinion",
+   "updated": "2026-12-31T02:08:00Z"
   },
   {
    "id": "cb0081150",
@@ -33642,44 +33756,6 @@
    "updated": "2026-12-01T09:14:19Z"
   },
   {
-   "id": "ce328fa08",
-   "created": "2026-12-01T09:14:19Z",
-   "stories": [
-    {
-     "title": "Toto Wolff tears into Cadillac owner over $3bn sale reports: 'All show, no substance'",
-     "source": "GPFans",
-     "date": "2026-11-30T21:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093609/toto-wolff-cadillac-f1-team-sale-reports-mark-walter-twg-global/",
-     "snippet": "Mercedes boss Toto Wolff has launched a scathing attack following reports that Mark Walter is looking to sell his stake in the Cadillac F1 team."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Wolff slams Cadillac owner over reported $3bn stake sale",
-   "summary": "Toto Wolff launched a scathing attack, calling it 'all show, no substance', after reports that Mark Walter is looking to sell his Cadillac F1 stake. The reports put the sale at $3bn.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
-   "id": "cfdc0482b",
-   "created": "2026-12-01T09:14:19Z",
-   "stories": [
-    {
-     "title": "Honda left red-faced after Aston Martin suffer THIRD retirement from same F1 issue",
-     "source": "GPFans",
-     "date": "2026-11-30T20:55:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1093614/honda-aston-martin-f1-retirement-qatar-grand-prix-battery-issue/",
-     "snippet": "Honda were left dealing with major embarrassment after Aston Martin were forced into an F1 retirement for the third time by a familiar problem."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Honda under fire as Aston Martin retire again from same issue",
-   "summary": "Aston Martin retired for the third time from the same familiar problem, which the report links to Honda. The report presents it as a major embarrassment for Honda.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-01T09:14:19Z"
-  },
-  {
    "id": "c715f5449",
    "created": "2026-11-30T18:57:54Z",
    "stories": [
@@ -39962,6 +40038,21 @@
     }
    ],
    "reason": "This is a different roundup covering a different day's news, so the two wraps are not the same event."
+  },
+  {
+   "time": "2026-12-31T02:08:00Z",
+   "items": [
+    {
+     "title": "Ben Sulayem warned drivers they could “lose their position” if they missed Middle East races | Formula 1",
+     "source": "RaceFans",
+     "link": "https://www.racefans.net/2026/12/30/ben-sulayem-warned-drivers-they-could-lose-their-position-if-they-missed-middle-east-races/"
+    },
+    {
+     "card": "cbd2b3156",
+     "title": "Ben Sulayem floats cap on F1 driver pay"
+    }
+   ],
+   "reason": "Both involve FIA president Ben Sulayem, but the Middle East race warning and the driver pay allowance are different topics and statements."
   }
  ],
  "processed": [
@@ -40537,9 +40628,7 @@
   "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
   "https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j",
   "https://www.formula1.com/en/latest/article/you-need-to-have-a-review-on-the-season-vasseur-reflects-on-ferraris-2026-campaign-after-abu-dhabi-gp.4pnaYOwaTvSkXBFbBzG2vn",
-  "https://www.gpfans.com/en/f1-news/1093609/toto-wolff-cadillac-f1-team-sale-reports-mark-walter-twg-global/",
   "https://www.gpfans.com/en/f1-news/1093610/ferrari-f1-lewis-hamilton-charles-leclerc-truce-questioned-italian-media/",
-  "https://www.gpfans.com/en/f1-news/1093614/honda-aston-martin-f1-retirement-qatar-grand-prix-battery-issue/",
   "https://www.gpfans.com/en/f1-news/1093619/sky-sports-f1-ted-kravitz-max-verstappen-gianpiero-lambiase-red-bull-partnership-already-over/",
   "https://www.gpfans.com/en/f1-news/1093620/f1-news-today-fernando-alonso-shocked-retirement-announcement-lewis-hamilton-heartbreaking-admission/",
   "https://www.gpfans.com/en/f1-news/1093622/f1-insider-will-buxton-destroys-toto-wolff-mercedes-claim-x-rated-rant/",
@@ -40915,6 +41004,8 @@
   "https://www.gpfans.com/en/f1-news/1094752/ferrari-f1-john-elkann-massive-mistakes-peter-windsor-analysis/",
   "https://www.gpfans.com/en/f1-news/1094756/f1-las-vegas-gp-2023-class-action-lawsuit-payout-fans/",
   "https://www.gpfans.com/en/f1-news/1094757/hamilton-vs-leclerc-comparison-doubt-ferrari-power-unit-revelation/",
+  "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/",
+  "https://www.gpfans.com/en/f1-news/1094765/kelly-piquet-holiday-pictures-footage-max-verstappen-daughter-lily/",
   "https://www.gpfans.com/en/f1-news/1094771/lewis-hamilton-shows-class-incredible-christmas-gesture-ferrari-workers/",
   "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -41831,6 +41922,9 @@
   "https://www.racefans.net/2026/12/28/stats-how-ocon-measured-up-against-his-six-formula-1-team-mates-2016-26/",
   "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
   "https://www.racefans.net/2026/12/29/spotlight-new-deals-for-key-red-bull-technical-staff-wache-and-hodgkinson/",
+  "https://www.racefans.net/2026/12/30/alonso-races-on-and-no-points-for-cadillac-our-readers-right-and-wrong-2026-predictions/",
+  "https://www.racefans.net/2026/12/30/ben-sulayem-warned-drivers-they-could-lose-their-position-if-they-missed-middle-east-races/",
+  "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
   "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
   "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
   "https://www.skysports.com/f1/live-blog/12433/13619456/f1-abu-dhabi-gp-live-friday-practice-updates-results-stream-highlights-from-final-2026-formula-1-race-weekend-at-yas-marina-circuit",
@@ -41885,6 +41979,7 @@
   "https://www.skysports.com/f1/news/12433/13624554/ferrari-receive-lots-of-approaches-to-succeed-frederic-vasseur-as-team-boss-as-benedetto-vigna-details-what-they-are-looking-for",
   "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
   "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
+  "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
   "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
   "https://www.skysports.com/football/news/12433/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
   "https://www.skysports.com/football/news/12433/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
