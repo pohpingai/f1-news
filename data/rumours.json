@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:16:27Z",
+ "updated": "2027-01-01T17:56:03Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
   {
@@ -601,7 +601,7 @@
     "McLaren"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-27T16:28:00Z",
    "last_seen": "2026-12-27T16:28:00Z",
    "sources": [
@@ -634,7 +634,7 @@
     "Lewis Hamilton"
    ],
    "status": "Active",
-   "trend": "steady",
+   "trend": "fading",
    "first_seen": "2026-12-27T11:28:00Z",
    "last_seen": "2026-12-27T11:28:00Z",
    "sources": [
@@ -1181,39 +1181,6 @@
      "detail": "1 new source(s): GPFans (2026-12-19)",
      "reason": "Both N1 snippets describe the axed Ferrari chief reportedly costing Lewis Hamilton a race win by convincing him to start on the wrong tyres, which is the same claim as the known rumour about the axed chief and the wrong tyres.",
      "card": "Axed Ferrari chief reportedly steered Hamilton onto wrong tyres"
-    }
-   ]
-  },
-  {
-   "id": "rd8071165",
-   "claim": "Ferrari reportedly made a formal team principal offer to a leading candidate to succeed Fred Vasseur.",
-   "people": [
-    "Ferrari",
-    "Fred Vasseur"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-18T17:45:00Z",
-   "last_seen": "2026-12-18T17:45:00Z",
-   "sources": [
-    {
-     "title": "Ferrari 'make F1 team principal offer' to leading candidate",
-     "source": "GPFans",
-     "date": "2026-12-18T17:45:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/"
-    }
-   ],
-   "cards": [
-    "c5feeb7cf"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-18T21:34:43Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-18)",
-     "reason": "The card describes a formal offer already made, which is a newer development than the known rumours about who is the leading candidate, and it does not name the candidate.",
-     "card": "Ferrari reportedly make formal team principal offer to leading candidate"
     }
    ]
   },
@@ -2043,6 +2010,45 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "rd8071165",
+   "claim": "Ferrari reportedly made a formal team principal offer to a leading candidate to succeed Fred Vasseur.",
+   "people": [
+    "Ferrari",
+    "Fred Vasseur"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-18T17:45:00Z",
+   "last_seen": "2026-12-18T17:45:00Z",
+   "sources": [
+    {
+     "title": "Ferrari 'make F1 team principal offer' to leading candidate",
+     "source": "GPFans",
+     "date": "2026-12-18T17:45:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/"
+    }
+   ],
+   "cards": [
+    "c5feeb7cf"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-18T21:34:43Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-18)",
+     "reason": "The card describes a formal offer already made, which is a newer development than the known rumours about who is the leading candidate, and it does not name the candidate.",
+     "card": "Ferrari reportedly make formal team principal offer to leading candidate"
+    },
+    {
+     "time": "2027-01-01T17:56:03Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -3779,7 +3785,7 @@
   }
  ],
  "tracked_cards": {
-  "cbe1fcf68": "9|Reported",
+  "cbe1fcf68": "8|Reported",
   "cb526fd8b": "6|Reported",
   "ca7002202": "7|Confirmed",
   "c08326431": "1|Confirmed",
@@ -3884,21 +3890,8 @@
   "c97106361": "6|Reported",
   "c8e1b21d5": "1|Reported",
   "c232ac5d5": "5|Confirmed",
-  "ce78a2cdc": "9|Confirmed",
-  "c75461ded": "1|Reported",
-  "cb0b0d6ce": "1|Reported",
-  "c817dd6a2": "1|Reported",
-  "c88545201": "1|Reported",
-  "cb70c47af": "1|Reported",
-  "c89f9e0de": "2|Confirmed",
-  "c81816e37": "1|Confirmed",
-  "c607a4171": "4|Reported",
-  "cc7b77cd4": "1|Reported",
-  "cd17a5a8e": "4|Confirmed",
-  "c5c6f88b2": "1|Reported",
-  "c3e2ee348": "1|Reported",
-  "c4b4db1b6": "2|Reported",
-  "c6f1350f0": "1|Confirmed",
+  "ce78a2cdc": "1|Confirmed",
+  "c607a4171": "2|Reported",
   "ca15da05f": "1|Reported",
   "cefd42ce4": "1|Reported",
   "c914b8705": "1|Reported",
@@ -4613,7 +4606,7 @@
   "ced364259": "1|Reported",
   "c8c721dbb": "1|Reported",
   "cb2e95a29": "1|Reported",
-  "cb266981b": "9|Confirmed",
+  "cb266981b": "10|Reported",
   "c0436356f": "2|Rumour",
   "c12c0891b": "1|Reported",
   "c13353b6f": "1|Reported",
@@ -4624,11 +4617,15 @@
   "ca6fd4c67": "1|Confirmed",
   "cb265cdcb": "1|Reported",
   "cda296eef": "1|Reported",
-  "c359d6f1b": "1|Reported",
+  "c359d6f1b": "3|Reported",
   "c75875836": "1|Confirmed",
   "ca28765e1": "2|Reported",
   "c7b2c413c": "1|Reported",
   "cb391b980": "1|Reported",
-  "ce64bb5f1": "2|Reported"
+  "ce64bb5f1": "2|Reported",
+  "c57946eb3": "1|Reported",
+  "c33064f98": "1|Reported",
+  "c5f79c6fc": "2|Reported",
+  "cc6a49dab": "1|Reported"
  }
 }
