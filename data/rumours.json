@@ -1,7 +1,73 @@
 {
- "updated": "2027-01-02T04:44:48Z",
+ "updated": "2027-01-02T12:58:50Z",
  "model": "anthropic/claude-haiku-5.5",
  "rumours": [
+  {
+   "id": "rd3d1db78",
+   "claim": "Christian Horner reportedly received a boost in Ferrari's team principal hiring process because of a crucial detail in that process.",
+   "people": [
+    "Christian Horner",
+    "Ferrari"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2027-01-02T11:49:00Z",
+   "last_seen": "2027-01-02T11:49:00Z",
+   "sources": [
+    {
+     "title": "Christian Horner gets Ferrari boost as Antonelli hits $24m jackpot - F1 News Today",
+     "source": "GPFans",
+     "date": "2027-01-02T11:49:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094801/f1-news-today-christian-horner-ferrari-boost-kimi-antonelli-jackpot-bonus/"
+    }
+   ],
+   "cards": [
+    "c8bd7fbab"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2027-01-02T12:58:50Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2027-01-02)",
+     "reason": "The card describes a specific hiring-process advantage for Horner, which is not the same claim as the known rumours that he is a candidate or is being linked with the job.",
+     "card": "Horner reportedly gets boost in Ferrari team principal hiring"
+    }
+   ]
+  },
+  {
+   "id": "rc11d5382",
+   "claim": "Ferrari reportedly is targeting a key Mercedes figure ahead of the 2027 season.",
+   "people": [
+    "Ferrari",
+    "Mercedes"
+   ],
+   "status": "Active",
+   "trend": "steady",
+   "first_seen": "2027-01-02T11:27:00Z",
+   "last_seen": "2027-01-02T11:27:00Z",
+   "sources": [
+    {
+     "title": "Ferrari F1 ‘poach’ key figure from Mercedes ahead of 2027 season",
+     "source": "GPFans",
+     "date": "2027-01-02T11:27:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094810/ferrari-f1-poach-mercedes-engineer-ettore-musu-2027-signing/"
+    }
+   ],
+   "cards": [
+    "c357a5d55"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2027-01-02T12:58:50Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2027-01-02)",
+     "reason": "No known rumour covers Ferrari pursuing a figure from Mercedes; the known Ferrari hiring rumours concern Horner, Stella, Rivola and others.",
+     "card": "Ferrari reportedly target key Mercedes figure before 2027"
+    }
+   ]
+  },
   {
    "id": "r05d9684b",
    "claim": "LEGO could release an F1 wind tunnel set featuring an Audi car in 2027.",
@@ -1139,52 +1205,6 @@
    ]
   },
   {
-   "id": "r34372c45",
-   "claim": "The axed Ferrari chief reportedly convinced Lewis Hamilton to start on the wrong tyres, costing him a race win.",
-   "people": [
-    "Lewis Hamilton",
-    "Ferrari"
-   ],
-   "status": "Active",
-   "trend": "fading",
-   "first_seen": "2026-12-18T19:51:00Z",
-   "last_seen": "2026-12-19T06:30:00Z",
-   "sources": [
-    {
-     "title": "Axed Ferrari F1 chief 'convinced Lewis Hamilton to start on the wrong tyres', costing him race win",
-     "source": "GPFans",
-     "date": "2026-12-18T19:51:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/"
-    },
-    {
-     "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
-     "source": "GPFans",
-     "date": "2026-12-19T06:30:00Z",
-     "link": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/"
-    }
-   ],
-   "cards": [
-    "cc40c485e"
-   ],
-   "proof": null,
-   "history": [
-    {
-     "time": "2026-12-18T21:34:43Z",
-     "event": "created",
-     "detail": "First seen: GPFans (2026-12-18)",
-     "reason": "No known rumour covers the claim that a Ferrari chief steered Hamilton onto the wrong tyres at a race.",
-     "card": "Axed Ferrari chief reportedly steered Hamilton onto wrong tyres"
-    },
-    {
-     "time": "2026-12-19T07:26:17Z",
-     "event": "new sources",
-     "detail": "1 new source(s): GPFans (2026-12-19)",
-     "reason": "Both N1 snippets describe the axed Ferrari chief reportedly costing Lewis Hamilton a race win by convincing him to start on the wrong tyres, which is the same claim as the known rumour about the axed chief and the wrong tyres.",
-     "card": "Axed Ferrari chief reportedly steered Hamilton onto wrong tyres"
-    }
-   ]
-  },
-  {
    "id": "r7d0951df",
    "claim": "Another key Ferrari figure reportedly is set to leave Maranello, following Fred Vasseur's departure and reportedly after disagreements involving Lewis Hamilton.",
    "people": [
@@ -2010,6 +2030,58 @@
      "detail": "Proof: \"Unanimous Agreement Reached on FIA’s 2030 Formula 1 Power Unit Framework\" (FIA (2026-11-20); Motorsport.com (2026-11-20); Crash.net (2026-11-20); PlanetF1 (2026-11-20); RaceFans (2026-11-20); Autosport (2026-11-20); The Race (2026-11-20); Sky Sports (2026-11-20); Formula1.com (2026-11-21); ESPN (2026-11-21); Motorsport.com (2026-11-20); Crash.net (2026-11-20); RaceFans (2026-11-20); BBC Sport (2026-11-20); ESPN (2026-11-20))",
      "reason": "The official FIA announcement says the key parties, including the teams, unanimously agreed the V8 power unit framework, which matches the rumoured manufacturer backing for the new V8 regulations, although the announcement did not specify Monday.",
      "card": "F1 teams agree in principle to return to V8 engines in 2030"
+    }
+   ]
+  },
+  {
+   "id": "r34372c45",
+   "claim": "The axed Ferrari chief reportedly convinced Lewis Hamilton to start on the wrong tyres, costing him a race win.",
+   "people": [
+    "Lewis Hamilton",
+    "Ferrari"
+   ],
+   "status": "Faded",
+   "trend": "fading",
+   "first_seen": "2026-12-18T19:51:00Z",
+   "last_seen": "2026-12-19T06:30:00Z",
+   "sources": [
+    {
+     "title": "Axed Ferrari F1 chief 'convinced Lewis Hamilton to start on the wrong tyres', costing him race win",
+     "source": "GPFans",
+     "date": "2026-12-18T19:51:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/"
+    },
+    {
+     "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
+     "source": "GPFans",
+     "date": "2026-12-19T06:30:00Z",
+     "link": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/"
+    }
+   ],
+   "cards": [
+    "cc40c485e"
+   ],
+   "proof": null,
+   "history": [
+    {
+     "time": "2026-12-18T21:34:43Z",
+     "event": "created",
+     "detail": "First seen: GPFans (2026-12-18)",
+     "reason": "No known rumour covers the claim that a Ferrari chief steered Hamilton onto the wrong tyres at a race.",
+     "card": "Axed Ferrari chief reportedly steered Hamilton onto wrong tyres"
+    },
+    {
+     "time": "2026-12-19T07:26:17Z",
+     "event": "new sources",
+     "detail": "1 new source(s): GPFans (2026-12-19)",
+     "reason": "Both N1 snippets describe the axed Ferrari chief reportedly costing Lewis Hamilton a race win by convincing him to start on the wrong tyres, which is the same claim as the known rumour about the axed chief and the wrong tyres.",
+     "card": "Axed Ferrari chief reportedly steered Hamilton onto wrong tyres"
+    },
+    {
+     "time": "2027-01-02T12:58:50Z",
+     "event": "faded",
+     "detail": "Nothing new for 14 days.",
+     "reason": ""
     }
    ]
   },
@@ -3785,28 +3857,18 @@
   }
  ],
  "tracked_cards": {
-  "cbe1fcf68": "8|Reported",
-  "cb526fd8b": "6|Reported",
-  "ca7002202": "7|Confirmed",
-  "c08326431": "1|Confirmed",
-  "cd33a43a8": "6|Reported",
-  "cdcb6e28b": "1|Reported",
-  "ce09b16c0": "1|Reported",
-  "ca830ec8d": "1|Confirmed",
-  "c4a4caed6": "1|Confirmed",
+  "cbe1fcf68": "3|Reported",
+  "cb526fd8b": "2|Reported",
+  "ca7002202": "1|Confirmed",
+  "cd33a43a8": "3|Reported",
   "cc1984277": "1|Rumour",
   "cbaceea44": "1|Rumour",
-  "cb7cdc689": "2|Confirmed",
-  "cf7170f39": "4|Reported",
-  "c868af8e9": "3|Confirmed",
-  "c7fdef0ef": "1|Reported",
-  "cfb68d6e0": "1|Confirmed",
-  "cbbc0755f": "4|Confirmed",
-  "c538221bf": "3|Reported",
-  "c8eeaa153": "9|Reported",
-  "c5f97a2ab": "17|Reported",
-  "c9c14f8df": "1|Reported",
-  "c81821e69": "1|Reported",
+  "cf7170f39": "2|Reported",
+  "c868af8e9": "1|Confirmed",
+  "cbbc0755f": "3|Confirmed",
+  "c538221bf": "2|Reported",
+  "c8eeaa153": "4|Reported",
+  "c5f97a2ab": "14|Reported",
   "c87a96210": "4|Confirmed",
   "cfc8f8172": "1|Reported",
   "cd43016ac": "1|Reported",
@@ -3890,10 +3952,6 @@
   "c97106361": "6|Reported",
   "c8e1b21d5": "1|Reported",
   "c232ac5d5": "5|Confirmed",
-  "c607a4171": "1|Reported",
-  "cb65304c4": "1|Reported",
-  "c460d474b": "1|Confirmed",
-  "c28f8f6c1": "1|Reported",
   "c88c4ae6a": "77|Confirmed",
   "c282bc2e6": "1|Confirmed",
   "cdabda844": "1|Reported",
@@ -3994,7 +4052,6 @@
   "c61415573": "1|Rumour",
   "ce578c4ec": "1|Rumour",
   "ce9631447": "1|Rumour",
-  "cb3dca505": "1|Reported",
   "c0294d5cf": "1|Reported",
   "c81324a71": "4|Reported",
   "cf2b55f9e": "1|Confirmed",
@@ -4620,12 +4677,25 @@
   "ce64bb5f1": "2|Reported",
   "c57946eb3": "1|Reported",
   "c33064f98": "1|Reported",
-  "c5f79c6fc": "2|Reported",
+  "c5f79c6fc": "3|Confirmed",
   "cc6a49dab": "1|Reported",
   "c90021e57": "1|Reported",
   "cd700f8ad": "1|Reported",
   "ce13145df": "1|Reported",
   "c2ddf5b40": "1|Reported",
-  "c18e8a5f6": "1|Reported"
+  "c18e8a5f6": "1|Reported",
+  "c357a5d55": "1|Rumour",
+  "c8bd7fbab": "1|Rumour",
+  "ca55e5197": "1|Reported",
+  "cb8988aef": "1|Reported",
+  "cd55778ce": "1|Reported",
+  "c86609780": "1|Reported",
+  "c793a8e9c": "1|Reported",
+  "cc3f7305e": "1|Reported",
+  "c485ab2db": "1|Confirmed",
+  "c4d5a7395": "2|Reported",
+  "c6c0c9e08": "1|Confirmed",
+  "c61e9e179": "1|Reported",
+  "c16020a73": "1|Reported"
  }
 }
