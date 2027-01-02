@@ -1,12 +1,50 @@
 {
- "updated": "2027-01-01T23:14:00Z",
+ "updated": "2027-01-02T04:44:43Z",
  "model": "anthropic/claude-haiku-5.5",
  "headline_of_the_day": {
   "date": "2027-01-02",
-  "text": "Kimi Antonelli says his early title win dented his late-season focus, while FIA's Nikolas Tombazis predicts the 2027 powertrain tweaks will add over 40bhp.",
-  "written": "2027-01-01T23:14:00Z"
+  "text": "FIA's Nikolas Tombazis says 2027 powertrain tweaks will be noticeable, with teams expected to find over 40bhp based on early driver feedback.",
+  "written": "2027-01-02T04:44:43Z"
  },
  "cards": [
+  {
+   "id": "c18e8a5f6",
+   "created": "2027-01-02T04:44:43Z",
+   "stories": [
+    {
+     "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+     "source": "Motorsport.com",
+     "date": "2027-01-02T03:00:03Z",
+     "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Before Charles Leclerc ever pulled on Ferrari red, Jules Bianchi made sure Maranello knew his name. Appearing on the Il Fienile podcast with host Luca Zaia, former Ferrari Driver Academy director…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Ex-Ferrari academy boss recalls Bianchi's tip-off on Leclerc",
+   "summary": "Former Ferrari Driver Academy director recalled how Jules Bianchi alerted Ferrari to Charles Leclerc before his rise. The comments came on the Il Fienile podcast and covered the 2017 F2 shootout.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2027-01-02T04:44:43Z"
+  },
+  {
+   "id": "c2ddf5b40",
+   "created": "2027-01-02T04:44:43Z",
+   "stories": [
+    {
+     "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+     "source": "Motorsport.com",
+     "date": "2027-01-02T01:00:02Z",
+     "link": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "snippet": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership. After a bruising second season alongside Lewis Hamilton, Charles Leclerc is drawing a…"
+    }
+   ],
+   "merge_reasons": [],
+   "title": "Leclerc reflects on sharing a Ferrari garage with Lewis Hamilton",
+   "summary": "Charles Leclerc opened up about racing alongside seven-time world champion Lewis Hamilton at Ferrari after a difficult second season together. He also spoke about racing inspiration from his childhood.",
+   "disagreement": "",
+   "label": "Reported",
+   "updated": "2027-01-02T04:44:43Z"
+  },
   {
    "id": "ce13145df",
    "created": "2027-01-01T23:14:00Z",
@@ -32770,25 +32808,6 @@
    "updated": "2026-12-06T18:29:19Z"
   },
   {
-   "id": "c4f692e6c",
-   "created": "2026-12-06T18:29:19Z",
-   "stories": [
-    {
-     "title": "Charles Leclerc confirms Ferrari investigation after Qatar Grand Prix",
-     "source": "PlanetF1",
-     "date": "2026-12-03T02:02:08Z",
-     "link": "https://www.planetf1.com/news/charles-leclerc-ferrari-investigation-qatar-grand-prix-pace",
-     "snippet": "Charles Leclerc confirmed that Ferrari will hold a \"big review\" after Qatar..."
-    }
-   ],
-   "merge_reasons": [],
-   "title": "Leclerc confirms Ferrari will hold a review after Qatar",
-   "summary": "Charles Leclerc has confirmed that Ferrari will hold a 'big review' after the Qatar Grand Prix. The review follows the team's Qatar performance.",
-   "disagreement": "",
-   "label": "Reported",
-   "updated": "2026-12-06T18:29:19Z"
-  },
-  {
    "id": "c715f5449",
    "created": "2026-11-30T18:57:54Z",
    "stories": [
@@ -39141,6 +39160,22 @@
     }
    ],
    "reason": "Both mention Kimi Antonelli's season, but the existing card is a comparison with Hamilton and Verstappen, while S6 is Antonelli's own comments about his focus after winning the title."
+  },
+  {
+   "time": "2027-01-02T04:44:43Z",
+   "items": [
+    {
+     "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+     "source": "Motorsport.com",
+     "link": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    },
+    {
+     "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+     "source": "Motorsport.com",
+     "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+    }
+   ],
+   "reason": "Both mention Charles Leclerc, but one is about his time alongside Lewis Hamilton at Ferrari and the other is a podcast recollection of his early career, so they are different stories."
   }
  ],
  "processed": [
@@ -40091,6 +40126,7 @@
   "https://www.motorsport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -40115,6 +40151,7 @@
   "https://www.motorsport.com/f1/news/end-of-school-vibes-abu-dhabi-2026-meandering-f1-season-comes-to-a-close/10880303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -40508,7 +40545,6 @@
   "https://www.planetf1.com/news/charles-leclerc-ferrari-abu-dhabi-grand-prix-2026-qualifying-reaction",
   "https://www.planetf1.com/news/charles-leclerc-ferrari-fired-lewis-hamilton-clash-jody-scheckter",
   "https://www.planetf1.com/news/charles-leclerc-ferrari-investigation-qatar-grand-prix-issue",
-  "https://www.planetf1.com/news/charles-leclerc-ferrari-investigation-qatar-grand-prix-pace",
   "https://www.planetf1.com/news/charles-leclerc-fred-vasseur-ferrari-departure",
   "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-abu-dhabi-battle",
   "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-tension-normal",
